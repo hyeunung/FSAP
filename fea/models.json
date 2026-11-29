@@ -1869,9 +1869,10 @@
     "value": "운전 SF 3, 오조작 SF 2(A5052 195 · E 70 GPa · G 26.3 GPa, S45C 343). 과사양 = 필요치 3배(note). 처짐 6-2 미정(D-08) — 과제 기준: 바퀴 접지점 처짐 합 < 0.5, 스톱 받침 처짐 < 플로팅 조인트 옆 뜸 0.5",
     "source": "요구서 6-1(M-09 기본값), 과제 RX-19 완료 판정"
    },
-   "status": "손계산 fea/results/mech_RX-19_handcalc.json. FEA 못 함 — 환경 없음(D-16). 러그 SF 25.1/7.74, 받침 기둥 VM SF 5.71/1.71(오조작 미달 디테일 RX19-FEA-D1), 받침 처짐 운전 0.197 · 오조작 0.66(> 뜸 0.5, RX19-FEA-D2) | RX-DC-C1(v2.30.5): 선반 윗면 (X -280.5 · Y 78.25)에 M4 막힌 탭(밑구멍 Ø3.3 Z 240~250) — 세움 받침 앞 누름 볼트 CB4-12, 오조작 +Y 당김 2,243 N(보수) 암나사 전단 SF 2.21(A5052 195 · 물림 9, fea/results/mech_RX-DC-C1_fea3_bolt_M4_le9.json). T2_2 탭 벽 1.89(RXDCC1-D7)",
-   "step": "tools/out/mech_RX-19/stepout/P_RX19_BLOCK.step",
-   "version": "v2.29.0"
+   "status": "손계산 fea/results/mech_RX-19_handcalc.json. FEA 못 함 — 환경 없음(D-16). 러그 SF 25.1/7.74, 받침 기둥 VM SF 5.71/1.71(오조작 미달 디테일 RX19-FEA-D1), 받침 처짐 운전 0.197 · 오조작 0.66(> 뜸 0.5, RX19-FEA-D2) | RX-DC-C1(v2.30.5): 선반 윗면 (X -280.5 · Y 78.25)에 M4 막힌 탭(밑구멍 Ø3.3 Z 240~250) — 세움 받침 앞 누름 볼트 CB4-12, 오조작 +Y 당김 2,243 N(보수) 암나사 전단 SF 2.21(A5052 195 · 물림 9, fea/results/mech_RX-DC-C1_fea3_bolt_M4_le9.json). T2_2 탭 벽 1.89(RXDCC1-D7) | REG(v2.33.3): -X 끝 U6 받침 턱(X -330~-318 · Y ±16 · Z 226~236) · 옛 M5 탭 2 걷음(힘 길 아님), 선반 t14에 M5 관통 탭 2(X -218 · -202, Y 20.5 — 관 안내 CB5-16 x2, 물림 8.0). 그 밖 원통 24 · 평면 같음(STEP 전 · 후 차이). 새 탭 단면: 기둥 + 다리 모멘트(오조작 79687 · 운전 23505 N·mm)가 모두 탭 줄 띠 42(3t)를 지난다고 본 보수 모델에서 구멍 2 뺀 단면 오조작 2.56 · 운전 8.67(탭 전 3.36 · 11.38), SF 2가 되는 띠 폭 35.0. 넓게(105) 오조작 7.59. 조임 암나사 전단 3.68(1.5 N·m). 기둥 오조작 1.71(FEA-07 보류, C-55)은 그대로. 손계산 fea/results/detail_REG_handcalc.json. FEA 못 함(D-16)",
+   "step": "tools/out/detail/REG/stepout/P_RX19_BLOCK_밀링.step",
+   "version": "v2.33.3",
+   "note_detail_REG": "2026-11-29 REG(v2.33.3, 서명 20671be21ddbfc52) 손계산 fea/results/detail_REG_handcalc.json · 형상 detail_REG_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 케이스 cases/detail_REG_handcalc.py(선반 새 탭 단면) — 고정 · 접촉 · 하중 표는 mech_RX-19 그대로"
   },
   "P_RX19_SWING_밀링": {
    "case": "cases/mech_RX-19_handcalc.py",
@@ -2263,17 +2264,27 @@
    "status_fix1": "2026-11-29 DP-3 수정 1회차(v2.31.1, 서명 587fb3c7f3bb4b2a) 손계산 fea/results/detail_DP-3_fea1_handcalc.json · 형상 detail_DP-3_fea1_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 한도 2173.6 N 그대로. 조임 암나사 전단 — K 0.2: 1.0 N·m 2.17 · 1.5 N·m 1.45 / K 0.14(나사 고정제 윤활 가정): 1.0 N·m 1.52 · 1.5 N·m 1.01(기준 1.0의 +1 % — 상한선). 1.0 N·m에서 분리 SF 40.0(손 100 N), 마찰로 덮개 잡기 10.0(자중 3 g). 볼트 끝 나옴 4.8(불완전 나사부 2피치 가정 뒤 3.2 남음). 손 100 N 웹 SF 8.77 그대로"
   },
   "P_M08_TUBE_BRKT_U6": {
-   "case": "cases/detail_DP-4_handcalc.py",
-   "fixed": "밑판 X -338~-330(t8) · Y -16~16 · Z 222~272가 블록 P_RX19_BLOCK_밀링 -X 면(X -330)에 CB5-16_M08_PX x2(Y ±8, Z 236, 블록 M5 탭 물림 8.0). 받침점 = 밑판 밑 끝 Z 222(-X 당김) ",
-   "contact": "관 턱 X -356~-338 · Y -10~10 · Z 252~272의 Ø6.5 구멍(축 Y, X -347 · Z 262)에 관 TU0604(U6) 1줄이 끼워져 지남",
-   "load": "운전: 압력 펴짐 6.3 N(0.5 MPa x Ø4) + 관 몫 30 g x 3 g. 오조작: 관 1줄 손 당김 50 N(임시, D-38 전) — -X(볼트 줄 위 외팔 26) · Z(턱 뿌리 팔 9) 가운데 불리한 쪽",
+   "case": "cases/detail_REG_handcalc.py",
+   "fixed": "v2.33.3: ㄴ 단면을 X로 32 민 한 덩어리(PET-CF, 층 XY). 발 X -226~-194 · Y -6~26.5 · Z 250~258(t8)이 블록 P_RX19_BLOCK_밀링 선반 윗면(Z 250)에 얹히고 CB5-16_M08_PX :4 · :5(X -218 · -202, Y 20.5, 축 -Z, 선반 M5 관통 탭 물림 8.0)로 눌림. 받침점: +Z 당김 = 발 -Y 끝 Y -6(보수 = 머리 -Y 끝 Y 16.25), +Y 당김 = 세움 +Y 끝 Y 38, X 당김 = 발 X 끝. 자리는 J_U4_X 0(캐리지와 같이 -X로 0~95 움직임)",
+   "contact": "세움 Y 26.5~38 · Z 250~270의 Ø7.0 구멍(축 X, Y 32 · Z 262, 입구 C0.5)에 고정 관 TU0604_M08P_U6 1줄이 틈 0.5로 지나며 미끄러짐. 구멍 벽 -Y 2.0 · +Y 2.5 · 지붕 4.5 · 바닥 8.5(선반까지 속 참). 관이 벽을 미는 자리는 구멍 어귀(유효 폭 = 관 지름 6 + 벽 두께)",
+   "load": "운전: 압력 펴짐 6.3 N(0.5 MPa x Ø4) + 관 몫 30 g x 3 g = 7.18 N(표 그대로 — 지금은 곧은 구간이라 보수). 오조작: 관 1줄 손 당김 50 N(임시, D-38 전) — ±Y · +Z(구멍 벽 국부 굽힘, 발 볼트 줄, 세움 뿌리) · X(미끄럼 방향, 관이 걸렸을 때) 가운데 불리한 쪽",
    "criteria": {
-    "value": "운전 SF 3, 오조작 SF 2(PET-CF 항복 60 · 층간 0.5배 30 MPa로 판정, E 5 GPa — handcalc 표 · DP-3과 같은 가정). 좌면 한계 60 MPa -> 조임 1.5 N·m",
-    "source": "요구서 6-1(M-09 기본값), M-13 \"하중은 M-09(재질이 바뀌면 다시 본다)\""
+    "value": "운전 SF 3, 오조작 SF 2(PET-CF 항복 60 · 층간 0.5배 30 MPa, E 5 GPa — handcalc 표 · DP-3 · DP-4와 같은 가정). SF < 1.2 = 동작. 좌면 한계 60 MPa -> 조임 1.5 N·m",
+    "source": "요구서 6-1(M-09 기본값), M-05 \"층을 가로질러 당기면 해석 SF를 층 방향 강도로 본다\""
    },
-   "status": "2026-11-29 DP-4(v2.31.2, 서명 3cecf9e76dccace8) 손계산 fea/results/detail_DP-4_handcalc.json · 형상 detail_DP-4_stepgeo.json. FEA 못 함 — 환경 없음(D-16). A5052 -> PET-CF(형상 그대로). 오조작 층간 SF 5.17(60 MPa로 10.34, 옛 A5052 33.6) · 운전 35.98. 볼트 당김 71.4 N/개. 좌면 SF 4.5 N·m 0.44(안 됨) · 1.5 N·m 1.32 -> 조임 1.5 N·m 지정(PET-CF 좌면 볼트 41 + 2 = 43)",
-   "step": "tools/out/detail/stepout/P_M08_TUBE_BRKT_U6.step",
-   "version": "v2.31.2"
+   "status": "2026-11-29 REG(v2.33.3, 서명 20671be21ddbfc52) 손계산 fea/results/detail_REG_handcalc.json · 형상 detail_REG_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 지배 = 관 구멍 -Y 벽 2.0 국부 굽힘(-Y 당김, 층간): 오조작 3.66 · 운전 25.46. 가정 폭: 폭 6이면 2.74, 위 끝 핀이면 2.93, 둘 다면 2.19, 고르게(32) 14.63. 발 볼트 줄 23.37 · 세움 뿌리 62.24 · +Y 벽 6.07 · +Z 지붕-벽 4.03. 볼트 당김 35.8 N/개(보수 92.6), 분리 16.2, 암나사 전단 59.54, 좌면 1.5 N·m 1.32(4.5 N·m 0.44 — 안 됨) -> 조임 1.5 N·m + 나사 고정제 유지. 전(DP-4 형상) 오조작 5.17",
+   "step": "tools/out/detail/REG/stepout/P_M08_TUBE_BRKT_U6.step",
+   "version": "v2.33.3",
+   "_이전(v2.31.2, DP-4)": {
+    "case": "cases/detail_DP-4_handcalc.py",
+    "fixed": "밑판 X -338~-330(t8) · Y -16~16 · Z 222~272가 블록 P_RX19_BLOCK_밀링 -X 면(X -330)에 CB5-16_M08_PX x2(Y ±8, Z 236, 블록 M5 탭 물림 8.0). 받침점 = 밑판 밑 끝 Z 222(-X 당김) ",
+    "contact": "관 턱 X -356~-338 · Y -10~10 · Z 252~272의 Ø6.5 구멍(축 Y, X -347 · Z 262)에 관 TU0604(U6) 1줄이 끼워져 지남",
+    "load": "운전: 압력 펴짐 6.3 N(0.5 MPa x Ø4) + 관 몫 30 g x 3 g. 오조작: 관 1줄 손 당김 50 N(임시, D-38 전) — -X(볼트 줄 위 외팔 26) · Z(턱 뿌리 팔 9) 가운데 불리한 쪽",
+    "status": "2026-11-29 DP-4(v2.31.2, 서명 3cecf9e76dccace8) 손계산 fea/results/detail_DP-4_handcalc.json · 형상 detail_DP-4_stepgeo.json. FEA 못 함 — 환경 없음(D-16). A5052 -> PET-CF(형상 그대로). 오조작 층간 SF 5.17(60 MPa로 10.34, 옛 A5052 33.6) · 운전 35.98. 볼트 당김 71.4 N/개. 좌면 SF 4.5 N·m 0.44(안 됨) · 1.5 N·m 1.32 -> 조임 1.5 N·m 지정(PET-CF 좌면 볼트 41 + 2 = 43)",
+    "step": "tools/out/detail/stepout/P_M08_TUBE_BRKT_U6.step",
+    "version": "v2.31.2",
+    "바꾼 이유": "디테일링 끝 범위 회귀의 동작 문제(받침이 J_U4_X 5~15에서 고정 관을 가로지름) -> 받침을 선반 윗면 미끄럼 안내로 다시 그림 — 설계 변경(해석 모델 선택을 바꾼 것이 아님). 옛 표 식 3개를 새 형상에 푼 값 11.69(층간 30), 새 국부 벽 식을 옛 형상에 푼 값 47.81"
+   }
   },
   "P_RXDC03_RISER_BRKT_밀링": {
    "case": "cases/detail_DP-4_fix1_handcalc.py (옛 판금 품번: cases/mech_RX-DC-C1_fea3_handcalc.py)",
