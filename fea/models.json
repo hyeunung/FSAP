@@ -1464,17 +1464,21 @@
    "_RX-12-C2": "R2 브래킷은 +175 옮겨 (1312, -20, 15), 받침은 HFS8-4080-140_RX12C2 윗면. 브래킷 자체 모델·하중 그대로"
   },
   "P_RX12C2_LBRK_COL": {
-   "case": "cases/mech_RX-12-C2_handcalc.py",
-   "step": "tools/out/mech_RX-12-C2/stepout/P_RX12C2_LBRK_COL.step",
-   "version": "v2.25.2 후보",
-   "fixed": "세운 다리가 기둥 80160 -Y 면(Y 120)에 CB5-16 + HNTT8-5 (1290, Z -230 위 / -350 아래). 누운 다리는 HFS8-4080-140_RX12C2 윗/밑면에 (1305, Y 100). 140 +Y 끝면이 기둥 면에 맞대 받침(모서리 Z -330 / -250이 지렛대 받침점, 볼트 줄까지 100)",
-   "contact": "140 끝면-기둥 면 압축만. 세운 다리는 볼트 줄(Z -230)에서 꺾임(Z -250)까지 외팔 20(볼트 중심, 보수)",
+   "case": "cases/detail_DP-6_handcalc.py",
+   "step": [
+    "tools/out/detail/DP-6/stepout/P_RX12C2_LBRK_COL_U.step",
+    "tools/out/detail/DP-6/stepout/P_RX12C2_LBRK_COL_L.step"
+   ],
+   "version": "v2.33.1",
+   "fixed": "v2.33.1(t6 R6, 40 x 65 x 45, _U · _L 거울 짝): 세운 다리(Y 114~120)가 기둥 80160 -Y 면에 CB5-16 + HNTT8-5 (1290, Z -220 위 / -360 아래). 누운 다리는 HFS8-4080-140_RX12C2 윗/밑면에 CB5-16 x2 (1305, Y 93 · 67). 140 +Y 끝면이 기둥 면에 맞대 받침(모서리 Z -330 / -250, 볼트 줄까지 110)",
+   "contact": "140 끝면-기둥 면 압축만. 세운 다리는 볼트 줄(Z -220)에서 꺾임(Z -250)까지 외팔 30(볼트 중심, 보수)",
    "load": "P_RX14_R2_BRKT 칸 그대로: 테이프 16.0 N at 핀 (1312, -20, 15) / 손 100 N Y(오조작). R2 브래킷 0.77 kg + 롤러·핀 0.2 kg(가정) + 140 0.38 kg(2.7 kg/m 가정) x 3 g. 140 외팔 140",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2(SUS304 항복 205, E 193 GPa). SF < 1.2 = 동작. 처짐은 6-2 미정(D-08) -> 기록",
     "source": "요구서 6-1(M-09 기본값)"
    },
-   "status": "손계산 fea/results/mech_RX-12-C2_handcalc.json. FEA 못 함 — 환경 없음(D-16). 위 L 세운 다리 운전 SF 7.93, 오조작(손 -Y 당김) SF 1.67(볼트 머리 좌면 끝 기준 what-if 2.12) — 디테일. 아래 L 3.02. 볼트 운전 SF 8.65(암나사 전단). what-if 손 100 N X 옆: Z축 돌림 14,000 N·mm / 마찰 5,600 = 2.5배 — 디테일 기록"
+   "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). t4 -> t6 · 볼트 구석에서 20 -> 30. 위 L 세운 다리 오조작(손 -Y) 2.7(전 1.67, 굽힘 구석 고정 모델로는 5.25) · 운전 12.81, 아래 L 4.96. 옆 손 100 N 돌림: 볼트 2개 짝힘 538.5 N(전단 16.74), 세운 다리 비틀림 3.67",
+   "note_detail_DP-6_fix1": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 형상 그대로(STEP 해시 · 서명 같음). 같은 식으로 다시 판정 — 값 같음"
   },
   "P_RX14_DUCT_STRIP": {
    "case": "cases/mech_RX-14_fea2_handcalc.py",
@@ -1684,24 +1688,37 @@
    "note_detail_DP-2": "2026-11-28 DP-2(v2.30.7) 손계산 fea/results/detail_DP-2_handcalc.json · 형상 detail_DP-2_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 고정 · 하중 그대로, 단면만 STEP 탭 자리 순단면(나사 Ø5)으로. 윗 탭 5곳 10 → 15. 가운데 탭(414, −750)이 충격 굽힘 최대 자리와 겹침: Z_min 2158.1 → 2109.5. 옛 모델(전체 단면 Z 2700 · Kt 2) 5.13 · 3.41 그대로, 순단면 × Kt 2는 4.01 · 2.66, 순단면 × Ktn 2.377은 3.37 · 2.24(기준 +12 %)"
   },
   "P_RX12C1_GS_PIN_P": {
-   "case": "cases/mech_RX-DC-02_fea_handcalc.py",
-   "fixed": "[RX-DC-02 v2.29.3] 귀판 t6(Y -1230~-1224) 구멍에 외팔, 핀 Ø8 Y -1249~-1222. 팔 = 귀판 가운데 ~ 몸통 눈 가운데 15(3 + SPACER_P 7 + 5). 전 RX-12-C1 팔 8",
-   "contact": "몸통 눈 Ø8.2(Y -1247~-1237)",
+   "case": "cases/detail_DP-6_handcalc.py",
+   "fixed": "[DP-6 v2.33.1] 귀판 2장(안 Y -1230~-1224 · 바깥 Y -1260~-1254) 구멍에 양쪽 받침, 핀 Ø8 Y -1260~-1222. 받침 간격 30(귀판 두께 가운데), 하중점 = 몸통 눈 가운데 Y -1242(한가운데)",
+   "contact": "몸통 눈 Ø8.2(Y -1247~-1237), 양옆 고리 SPACER_P · _PO(t7)",
    "load": "가스 스프링 힘(r2_gasspring.json, 눈 중심 간 271.76~320.51은 RX-12-C1과 같음): 운전 최대 1,573 N 압축(-90, 공차 끝 F1 1,232 · L_ext 327). 오조작 [RX-DC-02] 펴는 중 손 놓침 -> 펴짐 끝 감쇠 순 인장 2,034 N(E 20.34 J / 감쇠 15 mm x 최고/평균 1.5, 임시 D-231)",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 과사양 = 필요치 3배. A5052 σy 195 · E 70.3 GPa, SUS304·SUS303 205, SCM435 785, POM 60",
     "source": "요구서 6-1(M-09 기본값)"
-   }
+   },
+   "_old": {
+    "fixed": "[RX-DC-02 v2.29.3] 귀판 t6(Y -1230~-1224) 구멍에 외팔, 핀 Ø8 Y -1249~-1222. 팔 = 귀판 가운데 ~ 몸통 눈 가운데 15(3 + SPACER_P 7 + 5). 전 RX-12-C1 팔 8",
+    "contact": "몸통 눈 Ø8.2(Y -1247~-1237)"
+   },
+   "model_change": "2026-11-29 DP-6: 외팔(팔 15) -> 단순 받침 간격 30 가운데 한 점. 이유: 바깥 귀판이 생겨 받침이 둘이 됐다(형상 변경). 옛 모델(외팔 15) 값 1.67 / 1.29는 옛 형상 값이다",
+   "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 굽힘 운전 3.34 · 오조작 2.59(눈 폭에 고르게 보면 4.01 · 3.1), 전단 28.95. 빠짐 막음 없음(검도 D3)",
+   "step": "tools/out/detail/DP-6/stepout/P_RX12C1_GS_PIN_P.step",
+   "version": "v2.33.1",
+   "note_detail_DP-6_fix1": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 형상 그대로(STEP 해시 · 서명 같음). 같은 식으로 다시 판정 — 값 같음"
   },
   "P_RX12C1_GS_LUG": {
-   "case": "cases/mech_RX-DC-02_fea_handcalc.py",
-   "fixed": "팔 블록 −Y 면에 CB5-12 ×2",
+   "case": "cases/detail_DP-6_handcalc.py",
+   "fixed": "[DP-6 v2.33.1] 팔 블록 -Y 면에 맞춤 핀 Ø5 x2(X 1046 · 1074, Z -19, 팔 블록 깊이 9) + CB5-45 x2(X 1048 · 1072, Z -28, 팔 블록 M5 탭 물림 9) — 바깥 귀판 · 사이 블록과 한 묶음",
    "contact": "핀 지압",
-   "load": "가스 스프링 힘(r2_gasspring.json, 눈 중심 간 271.76~320.51은 RX-12-C1과 같음): 운전 최대 1,573 N 압축(-90, 공차 끝 F1 1,232 · L_ext 327). 오조작 [RX-DC-02] 펴는 중 손 놓침 -> 펴짐 끝 감쇠 순 인장 2,034 N(E 20.34 J / 감쇠 15 mm x 최고/평균 1.5, 임시 D-231). 눈 치우침 15(전 8)의 면 밖 굽힘, 지압은 평균(선형 모서리 지압은 참고만)",
+   "load": "가스 스프링 힘(r2_gasspring.json, 눈 중심 간 271.76~320.51은 RX-12-C1과 같음): 운전 최대 1,573 N 압축(-90, 공차 끝 F1 1,232 · L_ext 327). 오조작 [RX-DC-02] 펴는 중 손 놓침 -> 펴짐 끝 감쇠 순 인장 2,034 N(E 20.34 J / 감쇠 15 mm x 최고/평균 1.5, 임시 D-231). 핀 P가 양쪽 받침이라 귀판은 면 안 힘 F/2만 받는다(면 밖 굽힘 없음). 지압은 평균. 핀 P가 양쪽 받침이라 귀판은 면 안 힘 F/2만 받는다(면 밖 굽힘 없음). 지압은 평균",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 과사양 = 필요치 3배. A5052 σy 195 · E 70.3 GPa, SUS304·SUS303 205, SCM435 785, POM 60",
     "source": "요구서 6-1(M-09 기본값)"
-   }
+   },
+   "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 핀 P 구멍 지압 12.51, 맞춤 핀 구멍 지압 3.22(운전, 필요 3)",
+   "step": "tools/out/detail/DP-6/stepout/P_RX12C1_GS_LUG.step",
+   "version": "v2.33.1",
+   "note_detail_DP-6_fix1": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 형상 그대로(STEP 해시 · 서명 같음). 같은 식으로 다시 판정 — 값 같음"
   },
   "P_RX12C1_GS_ARM_BLK": {
    "case": "cases/mech_RX-12-C1_handcalc.py",
@@ -1712,7 +1729,8 @@
     "value": "운전 SF 3, 오조작 SF 2, 과사양 = 필요치 3배. A5052 σy 195 · E 70.3 GPa, SUS304·SUS303 205, SCM435 785, POM 60",
     "source": "요구서 6-1(M-09 기본값)"
    },
-   "note_detail_DP-2": "2026-11-28 DP-2(v2.30.7) 손계산 fea/results/detail_DP-2_handcalc.json · 형상 detail_DP-2_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 고정 · 하중 그대로, 단면만 STEP 탭 자리 순단면(나사 Ø5)으로. 윗 탭 2 · 옆 탭 2 밑구멍 10 → 15, 볼트 CB5-12 → CB5-16(물림 7 → 11 · 6 → 10). 나사 전단 운전 6.13 → 9.64 · 5.26 → 8.76, 조임(4.5 N·m) 암나사 1.07 → 1.68 · 0.92 → 1.53. 귀판 볼트 미끄럼 0.76은 그대로(FEA-05)"
+   "note_detail_DP-2": "2026-11-28 DP-2(v2.30.7) 손계산 fea/results/detail_DP-2_handcalc.json · 형상 detail_DP-2_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 고정 · 하중 그대로, 단면만 STEP 탭 자리 순단면(나사 Ø5)으로. 윗 탭 2 · 옆 탭 2 밑구멍 10 → 15, 볼트 CB5-12 → CB5-16(물림 7 → 11 · 6 → 10). 나사 전단 운전 6.13 → 9.64 · 5.26 → 8.76, 조임(4.5 N·m) 암나사 1.07 → 1.68 · 0.92 → 1.53. 귀판 볼트 미끄럼 0.76은 그대로(FEA-05)",
+   "note_detail_DP-6": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). -Y 면에 맞춤 핀 구멍 Ø5 깊이 10 x2 · M5 탭 깊이 15 x2(CB5-45 물림 9). 귀판 볼트 미끄럼 0.76(FEA-05)은 맞춤 핀 전단으로 바뀜 — 그 줄. 윗 탭 · 옆 탭 하중은 그대로(스프링 작용점 그대로)"
   },
   "P_RX12C1_GS_CLEVIS": {
    "case": "cases/mech_RX-DC-02_fea_handcalc.py",
@@ -1747,12 +1765,16 @@
   "P_RX12C1_UPSTOP_BLK": {
    "case": "cases/mech_RX-12-C1_handcalc.py",
    "fixed": "기둥 B +Y 면 CB5-16 ×2",
-   "contact": "CB6-20 M6 탭 물림 9.06",
+   "contact": "CB5-20 M5 탭(1128, -1120) 깊이 12 · 물림 8.12. 조임 슬릿 폭 1(X 1128~1145, Z -54~-40) + 가로 CB5-20(1138, Z -46, 물림 7.5)",
    "load": "혀와 같음",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 과사양 = 필요치 3배. A5052 σy 195 · E 70.3 GPa, SUS304·SUS303 205, SCM435 785, POM 60",
     "source": "요구서 6-1(M-09 기본값)"
-   }
+   },
+   "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). M6 -> M5: 멈춤 597 N 암나사 전단 8.77(전 16.18). 가로 조임 암나사 1.15. 슬릿 닫힘 0.023 mm — 나사를 무는 힘은 기대하기 어렵다(기록). 블록 미끄럼 2.01은 그대로",
+   "step": "tools/out/detail/DP-6/stepout/P_RX12C1_UPSTOP_BLK.step",
+   "version": "v2.33.1",
+   "note_detail_DP-6_fix1": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 형상 그대로(STEP 해시 · 서명 같음). 같은 식으로 다시 판정 — 값 같음"
   },
   "P_RX12C1_LATCH_ROD_A·B": {
    "case": "cases/mech_RX-12-C1_handcalc.py",
@@ -1797,12 +1819,19 @@
   "P_RX12C1_BUMP_BRKT_A·B": {
    "case": "cases/mech_RX-12-C1_fea1_handcalc.py",
    "fixed": "세움 X 380~390이 HFS8-4080-1255_M04 +X 면 X 380에 CB5-12 ×2(Z −112·−152, 자리파기 Ø9.5 깊이 6) → HNTT8-5. 지렛대 받침 = 접촉면 윗끝 Z −20",
-   "contact": "턱 밑면 Z −31이 패드 윗면과 압축만(0°에서 틈 0.3)",
+   "contact": "턱 밑면 Z -28(턱 두께 8, 전 11)이 패드 윗면 Z -28.3과 압축만(0°에서 틈 0.3)",
    "load": "빗장 뺀 채 판이 올라와 패드가 턱을 침: 운전 = 감쇠 도착 로드 20 mm/s(D-231 상한) 한쪽 204 N, 오조작 = 31 mm/s(혀 닿기 직전) 한쪽 307 N · 판 끝 손 100 N 위로 한쪽 72 N(한쪽 몫 60 %). 패드 가운데 X 398 → 턱 팔 8, 세움 중립축 팔 13",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 과사양 = 필요치 3배. A5052 σy 195 · E 70.3 GPa, SCM435 785, Urethane A70 압축 변형률 되풀이 ≤ 0.25 · 한 번 ≤ 0.40",
     "source": "요구서 6-1(M-09 기본값), 우레탄 변형률은 일반 설계 지침"
-   }
+   },
+   "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 턱 뿌리(두께 8, Kt 2.5) 운전 16.91 · 오조작 11.34. 세움 · 볼트는 형상 그대로이고 힘이 줄어(147.6 · 220.1 N) 다시 풀지 않음",
+   "step": [
+    "tools/out/detail/DP-6/stepout/P_RX12C1_BUMP_BRKT_A.step",
+    "tools/out/detail/DP-6/stepout/P_RX12C1_BUMP_BRKT_B.step"
+   ],
+   "version": "v2.33.1",
+   "note_detail_DP-6_fix1": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 패드가 10 x 16으로 바뀌어 한쪽 힘 204 · 307 -> 213.3 · 321.1 N. 턱 뿌리 11.7 · 7.77, 세움 순단면 [15.75, 10.46], 볼트 미끄럼 [6.33, 4.2](형상 그대로 — 힘 비례)"
   },
   "P_RX12C1_BUMP_LUG_A·B": {
    "case": "cases/mech_RX-12-C1_fea1_handcalc.py",
@@ -1812,17 +1841,24 @@
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 과사양 = 필요치 3배. A5052 σy 195 · E 70.3 GPa, SCM435 785, Urethane A70 압축 변형률 되풀이 ≤ 0.25 · 한 번 ≤ 0.40",
     "source": "요구서 6-1(M-09 기본값), 우레탄 변형률은 일반 설계 지침"
-   }
+   },
+   "note_detail_DP-6_fix1": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 패드 힘 213.3 · 321.1 N: 볼트 줄 순단면 [4.45, 2.96], 모서리 [7.52, 5.0], 막대 굽힘 [4.9, 3.26](형상 그대로 — 힘 비례)"
   },
   "P_RX12C1_BUMP_PAD_A·B": {
-   "case": "cases/mech_RX-12-C1_fea1_handcalc.py",
+   "case": "cases/detail_DP-6_handcalc1.py",
    "fixed": "러그 세움 윗면에 접착",
    "contact": "윗면–브래킷 턱 압축만",
-   "load": "BUMP_BRKT와 같음. 강성 Gent 식 E 5.54 · 형상계수 0.5 → 한 개 130.6 N/mm(fix1 손계산)",
+   "load": "BUMP_BRKT와 같음. 강성 Gent 식 E 5.54 · 형상계수 = 넓이 ÷ (둘레 x 두께): 10 x 16 t8 -> 0.385, 143.7 N/mm(한 개). 전 Ø10 t8 0.3125 · 65.1. 힘은 fix1 식(도착 속도 · 순 올림 모멘트 · 패드 강성)",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 과사양 = 필요치 3배. A5052 σy 195 · E 70.3 GPa, SCM435 785, Urethane A70 압축 변형률 되풀이 ≤ 0.25 · 한 번 ≤ 0.40",
     "source": "요구서 6-1(M-09 기본값), 우레탄 변형률은 일반 설계 지침"
-   }
+   },
+   "status": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 10 x 16 t8: 변형률 운전 0.186(한도 0.25) · 오조작 0.279(0.40) · 손 0.063. 한쪽 힘 213.3 · 321.1 N, 면압 2.01 MPa. 전 Ø10 t8 0.284 · 0.423",
+   "step": [
+    "tools/out/detail/DP-6/stepout/P_RX12C1_BUMP_PAD_A.step",
+    "tools/out/detail/DP-6/stepout/P_RX12C1_BUMP_PAD_B.step"
+   ],
+   "version": "v2.33.2"
   },
   "P_RX19_BLOCK_밀링": {
    "case": "cases/mech_RX-19_handcalc.py",
@@ -1948,16 +1984,21 @@
    "contact_v2.31.2": "선반 Y 68~112 · Z 602.5~606.5(폭 14, t4, 윗면 Z 606.5 그대로) 위에 구름 고리(J_U4_X 95에서 틈 0.25로 얹힘). 선반에 묶는 구멍 없음(위로 당김은 전해지지 않는다)"
   },
   "P_M08_LC_BRKT_FR_SM_1·_2": {
-   "fixed": "레일 쪽 다리(Y -1524~-1520, X 300~360)가 HFS8-4080-2680_M07 · -2555_M04 -Y 면에 CB5-12 x2(X 315, Z 간격 40). 굽힘 구석 t+R 고정 외팔(M07-K1과 같은 모델, Kt 1.3)",
-   "contact": "기둥 쪽 다리(X 356~360, Y -1595~-1520)가 기둥 HFS8-4080-1175_M08_FR -X 면에 CB5-12 x2(Y -1580)",
+   "fixed": "v2.33.1(t6 R6): 레일 쪽 다리(Y -1526~-1520, X 300~360)가 HFS8-4080-2680_M07 · -2555_M04 -Y 면에 CB5-16 x2(X 315, Z 간격 40). 굽힘 구석 t+R 고정 외팔(M07-K1과 같은 모델, Kt 1.3)",
+   "contact": "기둥 쪽 다리(X 354~360, Y -1595~-1520)가 기둥 HFS8-4080-1175_M08_FR -X 면에 CB5-16 x2(Y -1580)",
    "load": "기둥 꼭대기 Z 805에 기대는 손 100 N(D-38 임시) X·Y 각각. 두 단(Z -290 · -52, 간격 238) 반력 360.1 · 460.1 N",
-   "status": "손계산 fea/results/detail_2026-11-28_handcalc.json. FEA 못 함 — 환경 없음(D-16). 형상은 tools/out/detail/stepout STEP 꼭짓점 + signatures bbox(v2.30.6). t4: X 기댐 SM_2 1.38 · SM_1 1.96, -Y 당김 2.01(오조작 기준 2 미달). t6면 3.38 · 4.80 · 5.15",
-   "case": "cases/detail_2026-11-28_handcalc.py",
+   "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). t4 -> t6: X 기댐 SM_2 3.38 · SM_1 4.8, -Y 당김 5.15(전 [1.38, 1.96, 2.01]). 레일 쪽 볼트 홈 방향 마찰 2.61",
+   "case": "cases/detail_DP-6_handcalc.py",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 3배 넘으면 과사양. 처짐은 6-2 미정(D-08) -> 기록",
     "source": "요구서 6-1(M-09 기본값)"
    },
-   "version": "v2.30.6"
+   "version": "v2.33.1",
+   "step": [
+    "tools/out/detail/DP-6/stepout/P_M08_LC_BRKT_FR_SM_1.step",
+    "tools/out/detail/DP-6/stepout/P_M08_LC_BRKT_FR_SM_2.step"
+   ],
+   "note_detail_DP-6_fix1": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 형상 그대로. 같은 식으로 다시 판정 — 값 같음(T너트 물림만 검도 실측 7.5로)"
   },
   "P_M08_LBRK_R1~R3_SM": {
    "fixed": "다리 하나가 HFS8-80160-1090_M07 -Y 면에 CB5-16 x1(구석에서 20)",
@@ -1972,40 +2013,58 @@
    "version": "v2.30.6"
   },
   "P_M08_LBRK_H1·H2_SM + HNTT8-5(HMI 팔 뿌리)": {
-   "fixed": "세운 다리가 받침판 P_M08_HMI_MOUNT_ML(Y 110)에 CB5-16 x1(구석에서 30), 누운 다리가 팔 HFS8-4080-570_M08_HMI 윗면·밑면 홈에 CB5-16 x1 + HNTT8-5(구석에서 25)",
-   "contact": "팔 끝면(Y 110)이 받침판에 맞닿음(누르기만). 받침점 팔 밑 모서리 Z 400, 위 홈 Z 480(레버 80). 홈이 팔 축(Y)과 나란해 당김은 T너트 마찰(예압 4 kN x 0.15 = 600 N, D-54)만 받는다",
-   "load": "패널 2.0 kg(설계안 임시 — 모델 U8_HMI_PANEL 4.28 kg은 기본 재질이라 뺌) + 판 1.156 + 팔 1.716 kg. 운전 x3 g / 운전 1 g + 누름 30 N / 오조작 1 g + 손 100 N(패널 끝 Y -522)",
-   "status": "손계산 fea/results/detail_2026-11-28_handcalc.json. FEA 못 함 — 환경 없음(D-16). 형상은 tools/out/detail/stepout STEP 꼭짓점 + signatures bbox(v2.30.6). 위 브래킷 당김 864.6 / 525.2 / 1,078.2 N -> T너트 미끄럼 SF 0.69 / 1.14 / 0.56, 세운 다리 t6 2.39 / 3.93 / 1.91(t4면 0.82 / 1.35 / 0.66)",
-   "case": "cases/detail_2026-11-28_handcalc.py",
+   "fixed": "v2.33.2: H형 L 2(세운 다리 받침판 CB5-16 x1, 누운 다리 팔 윗 · 밑 홈 CB5-16 + HNTT8-5 Y 85) 그대로 + 높이 80 한 장 L P_M08_HMI_LBRK_RT_SM(그 줄). T형 L P_M07_LBRKT_PX_PZ :10 · :11은 없어짐",
+   "contact": "팔 끝면(Y 110)이 받침판에 맞닿음(누르기만), 받침점 팔 밑 모서리 Z 400. 홈은 모두 팔 축(Y) 방향 — Y 당김은 T너트 5개 마찰(H1 Z 480 · 한 장 L Z 460 x2 · 420 x2, 600 N/개 D-54), Z 힘은 옆 홈 벽(형상)",
+   "load": "패널 2.0 kg(설계안 임시) + 판 2.913 + 팔 1.692 + 캡 0.008 kg -> 1 g 33,136 N·mm. 운전 x3 g / 운전 1 g + 누름 30 N / 오조작 1 g + 손 100 N(패널 끝 Y -522)",
+   "status": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 형상 길(한 장 L 혼자) 3 g 2.75 · 손 2.84 · 누름 5.25(필요 2 · 2 · 3). 마찰만 [1.09, 1.45] · [1.12, 1.49]. H형 L은 형상 길에서 힘 0",
+   "case": "cases/detail_DP-6_handcalc1.py",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 3배 넘으면 과사양. 처짐은 6-2 미정(D-08) -> 기록",
     "source": "요구서 6-1(M-09 기본값)"
    },
-   "version": "v2.30.6"
+   "version": "v2.33.2",
+   "_old": {
+    "fixed": "세운 다리가 받침판 P_M08_HMI_MOUNT_ML(Y 110)에 CB5-16 x1(구석에서 30), 누운 다리가 팔 HFS8-4080-570_M08_HMI 윗면·밑면 홈에 CB5-16 x1 + HNTT8-5(구석에서 25)",
+    "contact": "팔 끝면(Y 110)이 받침판에 맞닿음(누르기만). 받침점 팔 밑 모서리 Z 400, 위 홈 Z 480(레버 80). 홈이 팔 축(Y)과 나란해 당김은 T너트 마찰(예압 4 kN x 0.15 = 600 N, D-54)만 받는다",
+    "load": "패널 2.0 kg(설계안 임시 — 모델 U8_HMI_PANEL 4.28 kg은 기본 재질이라 뺌) + 판 1.156 + 팔 1.716 kg. 운전 x3 g / 운전 1 g + 누름 30 N / 오조작 1 g + 손 100 N(패널 끝 Y -522)",
+    "status": "손계산 fea/results/detail_2026-11-28_handcalc.json. FEA 못 함 — 환경 없음(D-16). 형상은 tools/out/detail/stepout STEP 꼭짓점 + signatures bbox(v2.30.6). 위 브래킷 당김 864.6 / 525.2 / 1,078.2 N -> T너트 미끄럼 SF 0.69 / 1.14 / 0.56, 세운 다리 t6 2.39 / 3.93 / 1.91(t4면 0.82 / 1.35 / 0.66)",
+    "version": "v2.30.6"
+   },
+   "model_change": "2026-11-29 DP-6 수정 1회차: 형상 길이 T형 L 2(짧은 다리 비틀림) -> 한 장 L(짧은 다리 굽힘, P_M08_HMI_LBRK_RT_SM 줄)로 바뀌었다(형상 변경). 옛 길 값 0.54 · 0.51은 옛 형상 값이라 지금 형상에는 풀 수 없다(T형 L이 없다). 마찰만 보는 옛 모델을 지금 형상에 푼 값: 3 g [1.09, 1.45] · 손 [1.12, 1.49](맨 위부터 · 다섯 다)",
+   "_old_v2.33.1": {
+    "fixed": "v2.33.1: H형 L 2(세운 다리 받침판 CB5-16 x1 구석에서 30, 누운 다리 팔 윗 · 밑 홈 CB5-16 + HNTT8-5 Y 85) 그대로 + T형 L P_M07_LBRKT_PX_PZ x2(:10 Z 405~435 · :11 Z 445~475): 긴 다리(X 1205~1211, Y 35~110)가 팔 +X 면 옆 홈(Z 420 · 460)에 CB5-16 + HNTT8-5 x1(Y 50), 짧은 다리(Y 104~110, X 1205~1250)가 받침판 M5 탭(X 1235)에 CB5-16 x1",
+    "contact": "팔 끝면(Y 110)이 받침판에 맞닿음(누르기만), 받침점 팔 밑 모서리 Z 400. 홈은 모두 팔 축(Y) 방향 — Y 당김은 T너트 3개 마찰(H1 Z 480 · T형 L Z 460 · 420, 600 N/개 D-54), Z 힘은 옆 홈 벽(형상)",
+    "load": "패널 2.0 kg(설계안 임시) + 판 2.301 + 팔 1.707 kg. 운전 x3 g / 운전 1 g + 누름 30 N / 오조작 1 g + 손 100 N(패널 끝 Y -522)",
+    "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 3 g M 88896 N·mm · 손 92832. T형 L 하나 R 1207.0 · 1269.0 N ↔ 받을 수 있는 힘 [653, 1046, 1053](탄성 · 소성 · 벌어짐). 형상 길만 0.54 · 0.51, 마찰 + 형상(탄성 한도) 1.64 · 1.57(필요 2 — 미달), 소성까지 1.95 · 1.87. H2 누운 다리 1.45(짝 힘을 볼트 당김으로 다). 고칠 안: 높이 80 한 장 L(팔 쪽 볼트 4, 받침판 쪽 2) 또는 팔 끝면 탭",
+    "model_change": "2026-11-29 DP-6 해석부: 형상 길(T형 L 세로 힘 R, 짝 = H형 L 볼트 줄 Y 85)을 더하고 L 자체의 전달을 본다 — 세로 힘은 L 굽힘 선과 나란해서 긴 다리 면 안 굽힘(R x 48)이 짧은 다리의 길이 방향 비틀림(R x 57, 30 x t6, β 0.291)으로 넘어간다. 이유: 모델링부 식(볼트 전단 8.2)은 L이 모멘트를 받침판에 넘기는 길을 보지 않는다(E-18 \"손계산은 형상 가정을 그대로 믿어 … 좁은 단면을 못 본다\"). 옛 모델(마찰만)을 같은 형상에 푼 값: 3 g [0.88, 1.08] · 손 [0.84, 1.03](맨 위부터 · 셋 다)",
+    "version": "v2.33.1"
+   }
   },
   "P_M08_HMI_PLATE_SM": {
-   "fixed": "플랜지(X 1163~1165, Y -465~-400)가 팔 -X 면에 CB5-12 x2(Y -431, Z 420 · 460) + HNTT8-5",
-   "contact": "세운 판(Y -465~-463, X 1163~1442)에 HMI 패널. 팔 끝면과는 틈 3",
-   "load": "운전: 화면 누름 30 N(설계안 임시) 가운데 X 1306 · 먼 끝 X 1442. 오조작: 손 100 N 같은 자리. 굽힘선 Kt 1.3, 플랜지 유효 폭 100(볼트 2 + 45도)",
-   "status": "손계산 fea/results/detail_2026-11-28_handcalc.json. FEA 못 함 — 환경 없음(D-16). 형상은 tools/out/detail/stepout STEP 꼭짓점 + signatures bbox(v2.30.6). t2: 누름 30 N 5.24 / 2.69(플랜지 3.19 / 1.63), 손 100 N 1.57 / 0.81(플랜지 0.96 / 0.49). t4면 손 먼 끝 3.23(플랜지 1.96)",
-   "case": "cases/detail_2026-11-28_handcalc.py",
+   "fixed": "v2.33.2(t5 R5): 플랜지(X 1160~1165, Y -455~-395, Z 343~557)가 팔 HFS8-4080-562_M08_HMI -X 면(Z 400~480만, 팔 끝 Y -452)에 CB5-16 x4(Y -429 · -409 x Z 420 · 460) + HNTT8-5. 굽힘 안쪽 끝 Y -455, 첫 줄까지 26",
+   "contact": "세운 판(Y -465~-460, X 1160~1442)에 HMI 패널(X 1170~). 팔 끝(Y -452)과 굽힘 끝 사이 3은 마감캡 판(하중 길 아님)",
+   "load": "운전: 화면 누름 30 N(설계안 임시) 가운데 X 1306 · 먼 끝 X 1442. 오조작: 손 100 N 같은 자리(밀기 · 당기기 둘 다 — 플랜지 볼트 줄 식은 당김에서 선다). 굽힘선 Kt 1.3(폭 214), 플랜지 유효 폭 = 볼트 2 + 45도(굽힘 끝 ~ 첫 줄 거리 x: 8.5 + 2x 를 볼트마다, 겹치면 이어 붙임) — 모멘트 전부가 첫 줄을 지난다",
+   "status": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 손 100 N 먼 끝: 굽힘 구석 5.03 · 플랜지 첫 줄 3.071(폭 100.5). 누름 30 N: 16.77 · 10.238. 전(t4 · 첫 줄 11) 3.23 · 1.195. 참고(표 밖): 폭을 팔 높이 80으로 막으면 2.44, 누름 방향 팔 끝 모서리 선(폭 86) 2.63(Kt 1.3 얹으면 2.02), 팔 구역 몫 모형 3.46. 처짐 손 먼 끝 1.69 mm",
+   "case": "cases/detail_DP-6_handcalc1.py",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 3배 넘으면 과사양. 처짐은 6-2 미정(D-08) -> 기록",
     "source": "요구서 6-1(M-09 기본값)"
    },
-   "version": "v2.30.6"
+   "version": "v2.33.2",
+   "step": "tools/out/detail/DP-6/stepout/P_M08_HMI_PLATE_SM.step"
   },
   "P_M08_HMI_MOUNT_ML": {
-   "fixed": "보 앞면 Y 120에 CB5-16 x4(물림 8)",
+   "fixed": "v2.33.2(X 1160~1255, A5052 t10): 보 앞면 Y 120에 CB5-20 x4(X 1170 · 1210, Z 350 · 530). M5 탭 4 — H형 L(1185, Z 370 · 510), 한 장 L(1231, Z 412 · 468)",
    "contact": "팔 끝면·L 브래킷",
    "load": "팔 뿌리 모멘트(위와 같음)",
-   "status": "손계산 fea/results/detail_2026-11-28_handcalc.json. FEA 못 함 — 환경 없음(D-16). 형상은 tools/out/detail/stepout STEP 꼭짓점 + signatures bbox(v2.30.6). 볼트 당김 240 N/개, 암나사 전단 28.9 · 분리 16.7. 판은 보 면에 맞닿아 굽힘 없음",
-   "case": "cases/detail_2026-11-28_handcalc.py",
+   "status": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 한 장 L 탭 당김 1409 N(3 g) -> 탭 나사 최소 3.19, 조임 암나사 1.53. 판 굽힘 어림(보 볼트 Z 350~530 사이, 폭 65 가정) 52.9 MPa -> 3.69. 보 볼트 (1210, 530) 당김 842 N(분리 4.75)",
+   "case": "cases/detail_DP-6_handcalc1.py",
    "criteria": {
     "value": "운전 SF 3, 오조작 SF 2, 3배 넘으면 과사양. 처짐은 6-2 미정(D-08) -> 기록",
     "source": "요구서 6-1(M-09 기본값)"
    },
-   "version": "v2.30.6"
+   "version": "v2.33.2",
+   "step": "tools/out/detail/DP-6/stepout/P_M08_HMI_MOUNT_ML.step"
   },
   "P_M08_LC2F_BRKT_SM_1·_2": {
    "fixed": "긴 다리(X -2303~-2300)가 기둥 HFS8-4080-1650_M08_FL -X 면에 CB5-12 x1(Y -1580)",
@@ -2256,6 +2315,70 @@
    "status": "2026-11-29 DP-5(v2.32.0, 서명 1b901cbc1b3040f2) 손계산 fea/results/detail_DP-5_handcalc.json · 형상 detail_DP-5_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 새 부품. 몸 압축 59.7 MPa SF 3.43, 웨브 맞댐 3.07, 안쪽 고리 맞댐 81.2 MPa — 한계 면압 기준 4.93, 항복 기준 2.52(디테일: 바깥 Ø15면 3.56, S45C면 4.25)",
    "step": "tools/out/detail/DP-5/stepout/P_M03_IDLER_SPACER.step",
    "version": "v2.32.0"
+  },
+  "P_RX12C1_GS_LUG_O": {
+   "case": "cases/detail_DP-6_handcalc.py",
+   "step": "tools/out/detail/DP-6/stepout/P_RX12C1_GS_LUG_O.step",
+   "version": "v2.33.1",
+   "fixed": "안 귀판과 같은 형상(E-19 한 묶음). 사이 블록 -Y 면(Y -1254)에 맞춤 핀 2 + CB5-45 2",
+   "contact": "핀 P 지압, 고리 SPACER_PO",
+   "load": "가스 스프링 힘(r2_gasspring.json, 눈 중심 간 271.76~320.51은 RX-12-C1과 같음): 운전 최대 1,573 N 압축(-90, 공차 끝 F1 1,232 · L_ext 327). 오조작 [RX-DC-02] 펴는 중 손 놓침 -> 펴짐 끝 감쇠 순 인장 2,034 N(E 20.34 J / 감쇠 15 mm x 최고/평균 1.5, 임시 D-231). 핀 P가 양쪽 받침이라 귀판은 면 안 힘 F/2만 받는다(면 밖 굽힘 없음). 지압은 평균 의 절반(F/2), 면 안",
+   "criteria": {
+    "value": "운전 SF 3, 오조작 SF 2, 3배 넘으면 과사양. SF < 1.2 = 동작. A5052 195 · SUS304 205 · SCM435 785 · S45C 345(맞춤 핀 임시)",
+    "source": "요구서 6-1(M-09 기본값)"
+   },
+   "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 면 안 굽힘(사이 블록 밑 모서리에서 13) 32.08. 안 귀판과 같은 값"
+  },
+  "P_RX12C1_GS_SPC_BLK": {
+   "case": "cases/detail_DP-6_handcalc.py",
+   "step": "tools/out/detail/DP-6/stepout/P_RX12C1_GS_SPC_BLK.step",
+   "version": "v2.33.1",
+   "fixed": "두 귀판 사이(Y -1254~-1230, Z -35~-13)에 CB5-45 x2 · 맞춤 핀 x2로 끼움",
+   "contact": "양 면 눌림(예압 4.5 kN x2). 바깥 귀판의 F/2가 만드는 모멘트는 예압이 닫아 받는다 — 받침 모서리 윗 Z -13(볼트까지 15) / 밑 Z -35(볼트까지 7)",
+   "load": "가스 스프링 힘(r2_gasspring.json, 눈 중심 간 271.76~320.51은 RX-12-C1과 같음): 운전 최대 1,573 N 압축(-90, 공차 끝 F1 1,232 · L_ext 327). 오조작 [RX-DC-02] 펴는 중 손 놓침 -> 펴짐 끝 감쇠 순 인장 2,034 N(E 20.34 J / 감쇠 15 mm x 최고/평균 1.5, 임시 D-231). 핀 P가 양쪽 받침이라 귀판은 면 안 힘 F/2만 받는다(면 밖 굽힘 없음). 지압은 평균",
+   "criteria": {
+    "value": "운전 SF 3, 오조작 SF 2, 3배 넘으면 과사양. SF < 1.2 = 동작. A5052 195 · SUS304 205 · SCM435 785 · S45C 345(맞춤 핀 임시)",
+    "source": "요구서 6-1(M-09 기본값)"
+   },
+   "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 벌어짐: 운전 0도 5.9 · -90도 6.36, 오조작 팔 블록 면 3.69 · 사이 블록 면(팔 7) 2.29. CB5-45 조임 암나사 1.38"
+  },
+  "P_RXDC02_GS_SPACER_PO": {
+   "case": "cases/detail_DP-6_handcalc.py",
+   "step": "tools/out/detail/DP-6/stepout/P_RXDC02_GS_SPACER_PO.step",
+   "version": "v2.33.1",
+   "fixed": "핀 P에 끼움, Y -1254~-1247, 몸통 눈과 바깥 귀판 사이",
+   "contact": "양 끝면",
+   "load": "SPACER_P와 같은 치수 · 같은 하중 계통(E-19 묶음)",
+   "criteria": {
+    "value": "운전 SF 3, 오조작 SF 2, 3배 넘으면 과사양. SF < 1.2 = 동작. A5052 195 · SUS304 205 · SCM435 785 · S45C 345(맞춤 핀 임시)",
+    "source": "요구서 6-1(M-09 기본값)"
+   },
+   "status": "2026-11-29 DP-6(v2.33.1, 서명 947b15bb3d7b095f) 손계산 fea/results/detail_DP-6_handcalc.json · 형상 detail_DP-6_stepgeo.json. FEA 못 함 — 환경 없음(D-16). 하중 길 아님(길이만 채움)"
+  },
+  "STEP대기_MSTH5-45_DP6 x2(귀판 맞춤 핀 Ø5)": {
+   "case": "cases/detail_DP-6_handcalc1.py",
+   "version": "v2.33.2",
+   "fixed": "귀판 2 · 사이 블록 관통, 팔 블록 구멍 깊이 9. X 1046 · 1074(간격 28), Z -19",
+   "contact": "안 귀판 ↔ 팔 블록 면(Y -1224) 한 면 전단. 마찰 · 볼트(Ø5.5 구멍)는 빼고 핀만",
+   "load": "가스 스프링 힘(r2_gasspring.json, 눈 중심 간 271.76~320.51은 RX-12-C1과 같음): 운전 최대 1,573 N 압축(-90, 공차 끝 F1 1,232 · L_ext 327). 오조작 [RX-DC-02] 펴는 중 손 놓침 -> 펴짐 끝 감쇠 순 인장 2,034 N(E 20.34 J / 감쇠 15 mm x 최고/평균 1.5, 임시 D-231). 핀 P가 양쪽 받침이라 귀판은 면 안 힘 F/2만 받는다(면 밖 굽힘 없음). 지압은 평균. 힘 전부 + 핀 P(1055, -48)가 핀 묶음 가운데(1060, -19)에서 치우친 돌림. 플랩 각마다 힘 방향을 플랩 좌표로 돌려 가장 불리한 각",
+   "criteria": {
+    "value": "운전 SF 3, 오조작 SF 2. 핀 항복 = 구매 사양 하한 505 MPa(형번 · 재질 확인 전 — 모델 재질 SUJ2 임시). SF < 1.2 = 동작",
+    "source": "요구서 6-1(M-09 기본값), DP-6 수정 1회차 지시"
+   },
+   "status": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 모델 재질 SUJ2(임시). 항복 505 MPa(사양 하한)로 운전 -90도 핀 하나 1908 N · 97.2 MPa · SF 3.0, 오조작 3.82. 사양 하한은 SF 3에서 거꾸로 낸 값이라 여유 0 — +10 % 여유는 항복 556.0 MPa부터. S45C(345)면 2.05. 형번 · 재질 · 경도는 카탈로그 확인 전"
+  },
+  "P_M08_HMI_LBRK_RT_SM": {
+   "case": "cases/detail_DP-6_handcalc1.py",
+   "step": "tools/out/detail/DP-6/stepout/P_M08_HMI_LBRK_RT_SM.step",
+   "version": "v2.33.2",
+   "fixed": "SUS304 t6 R6 판금, 높이 80(Z 400~480). 긴 다리(X 1205~1211, Y 35~110)가 팔 HFS8-4080-562_M08_HMI +X 면 옆 홈 2줄(Z 420 · 460)에 CB5-16 + HNTT8-5 x4(Y 50 · 84). 짧은 다리(Y 104~110, X 1205~1250)가 받침판 P_M08_HMI_MOUNT_ML M5 탭 x2(X 1231 = 구석에서 26, Z 412 · 468, 관통 10)에 CB5-16. 굽힘 축 (1217, 98)",
+   "contact": "짧은 다리–받침판 면 압축, 팔 끝면–받침판 압축(받침점 팔 밑 모서리 Z 400 — 팔 뿌리 줄과 같음). 긴 다리–팔 면: 세로(Z) 힘은 T너트 목 ↔ 옆 홈 턱(형상), Y 힘은 마찰(D-54)",
+   "load": "팔 뿌리 모멘트(팔 뿌리 줄)를 이 L 혼자 받는다고 본다(H형 L · 마찰 0 — 보수). 팔 쪽 볼트 줄 세로 힘 짝: F(Y 50) = (M - V x 26) / 34, 볼트 2개씩. 굽힘 선에서 위는 당김 · 아래는 누름 -> 받침판 쪽 윗 볼트 당김 T = M x 68 / (68² + 12²). 짧은 다리 = 표의 판금 L 줄과 같은 식(굽힘 구석 고정 외팔, 팔 = 구멍 26 - (t + R) 12 - 머리 반지름 4.25 = 9.75, Kt 1.3), 폭 = 볼트 하나 몫 40(높이 80 ÷ 2 — EC3 앵글 클리트 유효 길이 0.5 b와 같다)",
+   "criteria": {
+    "value": "3 g · 손 100 N SF ≥ 2(완료 판정 \"팔 뿌리 미끄럼 ≥ 2, 형상 받침\"), 1 g + 누름 30 N SF ≥ 3. SUS304 항복 205. SF < 1.2 = 동작",
+    "source": "요구서 6-1(M-09 기본값), DP-6 완료 판정"
+   },
+   "status": "2026-11-29 DP-6 수정 1회차(v2.33.2, 서명 811473a2e1618cdc) 손계산 fea/results/detail_DP-6_handcalc1.json · 형상 detail_DP-6_stepgeo1.json. FEA 못 함 — 환경 없음(D-16). 짧은 다리 굽힘 3 g 74.4 MPa -> 2.75 · 손 2.84 · 누름 5.25. 윗 볼트 당김 1409 N. 긴 다리 순단면 12.46, 볼트 전단 6.5(세로 힘 1387 N/개), 구멍 지압 4.43. 폭 · 받침 가정을 바꿔 본 값(판정 아님): 윗 볼트 혼자 2.59, 팔 끝면 맞닿음 빼면 2.15, 폭을 볼트 + 45도 26으로 1.79, 구석 핀 가운데 단면 2.39, 구석 틀 모형 3.13, EC3 탄성 [4.59, 2.3]. 접촉 모형 FEA로 확인할 자리(환경 없음 D-16)"
   }
  },
  "_바꿀 때": "모델을 바꿔야 하면 이유를 보고서 맨 위에 적고, 옛 모델도 같은 형상으로 풀어 차이를 남긴다."
