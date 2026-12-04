@@ -1,0 +1,1 @@
+{"case": "detail_2026-11-29_handcalc.py", "args": "", "steps": ["P_M07_BEAM.step", "P_M07_SPLICE_PX.step", "P_M07_SEAT_PX.step", "P_M08_HMI_LBRK_RT_SM.step", "P_M08_HMI_PLATE_SM.step", "P_RX12C1_FLAP_BAR_XN.step"], "source": "fea/results/detail_2026-11-29_handcalc.json"}

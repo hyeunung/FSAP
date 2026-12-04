@@ -1,5 +1,1 @@
-{
- "base": "3D_Modeling/FSAP_v2.6.7.sc",
- "result": "3D_Modeling/FSAP_v2.6.8.sc",
- "generator": "tools/gen_v2_stepswap_r4.py (MCP batch, STEPSWAP r4)"
-}
+{"base":"3D_Modeling/FSAP_v2.30.2.sc","result":null,"note":"r10 no change: STEP-wait HFS8-80160-1090 already swapped (v2.5.6); live bodies checked on v2.30.2"}

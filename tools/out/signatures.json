@@ -2,8 +2,8 @@
  "date": "2026-11-28",
  "pose": "REST step 0",
  "source": "RGSEE 모델링부 저장본 FSAP_v2.30.6 전수 측정(SolidCraft 0.50.0 헤드리스 inspect.measure, 3,759바디)",
- "doc": "C:\\Users\\hyeun\\OneDrive\\Documents\\workspace\\FSAP\\3D_Modeling\\FSAP_v2.31.3.sc",
- "doc_hash": "8729f3cd46400f8b",
+ "doc": "C:\\Users\\hyeun\\OneDrive\\Documents\\workspace\\FSAP\\3D_Modeling\\FSAP_v2.33.3.sc",
+ "doc_hash": "20671be21ddbfc52",
  "parts": {
   "U1_FRAME/REF_NEEDLE_AXIS_MARK": {
    "name": "REF_NEEDLE_AXIS_MARK",
@@ -586,15 +586,15 @@
    "unit": "U5_WHEEL_F",
    "component": "U5_WHEEL_F",
    "bbox": [
-    -397.0,
-    -383.0,
-    90.0,
-    115.0,
-    383.0,
-    397.0
+    -396.5,
+    -383.5,
+    90.5,
+    118.0,
+    383.5,
+    396.5
    ],
-   "volume": 1884.893,
-   "mass": 14.796,
+   "volume": 2156.169,
+   "mass": 16.926,
    "material": "S45C",
    "bolt": false,
    "spec": ""
@@ -631,24 +631,6 @@
    ],
    "volume": 871.203,
    "mass": 6.909,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": ""
-  },
-  "U5_WHEEL_F/P_M03_IDLER_WASHER_I": {
-   "name": "P_M03_IDLER_WASHER_I",
-   "unit": "U5_WHEEL_F",
-   "component": "U5_WHEEL_F",
-   "bbox": [
-    -396.5,
-    -383.5,
-    115.0,
-    118.0,
-    383.5,
-    396.5
-   ],
-   "volume": 271.257,
-   "mass": 2.151,
    "material": "SUS304",
    "bolt": false,
    "spec": ""
@@ -773,8 +755,8 @@
     -330.0,
     -250.0
    ],
-   "volume": 40715.796,
-   "mass": 322.876,
+   "volume": 59495.641,
+   "mass": 471.8,
    "material": "SUS304",
    "bolt": false,
    "spec": ""
@@ -791,8 +773,8 @@
     -88.0,
     -16.0
    ],
-   "volume": 36606.203,
-   "mass": 290.287,
+   "volume": 53489.057,
+   "mass": 424.168,
    "material": "SUS304",
    "bolt": false,
    "spec": ""
@@ -893,14 +875,14 @@
    "component": "U8_PNEU",
    "bbox": [
     1160.0,
-    1225.0,
+    1255.0,
     110.0,
     120.0,
     340.0,
     540.0
    ],
-   "volume": 128772.58,
-   "mass": 345.111,
+   "volume": 188495.491,
+   "mass": 505.168,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -1036,15 +1018,15 @@
    "unit": "U8_PNEU",
    "component": "P_M08_HMI_PLATE_SM",
    "bbox": [
-    1163.0,
+    1160.0,
     1442.0,
     -465.0,
-    -400.0,
+    -395.0,
     343.0,
     557.0
    ],
-   "volume": 145729.869,
-   "mass": 1155.638,
+   "volume": 367370.475,
+   "mass": 2913.248,
    "material": "SUS304",
    "bolt": false,
    "spec": ""
@@ -1218,13 +1200,13 @@
    "bbox": [
     -1950.0,
     -1910.0,
-    80.0,
+    78.0,
     275.0,
     420.0,
-    848.0
+    850.0
    ],
-   "volume": 75194.9,
-   "mass": 596.296,
+   "volume": 141747.06,
+   "mass": 1124.054,
    "material": "SUS304",
    "bolt": false,
    "spec": ""
@@ -1259,8 +1241,8 @@
     160.0,
     420.0
    ],
-   "volume": 681867.436,
-   "mass": 1827.405,
+   "volume": 681391.673,
+   "mass": 1826.13,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -2464,78 +2446,6 @@
     262.25,
     642.0,
     659.0
-   ],
-   "volume": 476.463,
-   "mass": 3.74,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-12"
-  },
-  "U5_CAR/CB5-12_M03_3": {
-   "name": "CB5-12_M03_3",
-   "unit": "U5_WHEEL_F",
-   "component": "U5_CAR",
-   "bbox": [
-    -1944.25,
-    -1935.75,
-    83.75,
-    92.25,
-    411.0,
-    428.0
-   ],
-   "volume": 476.463,
-   "mass": 3.74,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-12"
-  },
-  "U5_CAR/CB5-12_M03_4": {
-   "name": "CB5-12_M03_4",
-   "unit": "U5_WHEEL_F",
-   "component": "U5_CAR",
-   "bbox": [
-    -1924.25,
-    -1915.75,
-    83.75,
-    92.25,
-    411.0,
-    428.0
-   ],
-   "volume": 476.463,
-   "mass": 3.74,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-12"
-  },
-  "U5_CAR/CB5-12_M03_5": {
-   "name": "CB5-12_M03_5",
-   "unit": "U5_WHEEL_F",
-   "component": "U5_CAR",
-   "bbox": [
-    -1944.25,
-    -1935.75,
-    210.75,
-    219.25,
-    836.0,
-    853.0
-   ],
-   "volume": 476.463,
-   "mass": 3.74,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-12"
-  },
-  "U5_CAR/CB5-12_M03_6": {
-   "name": "CB5-12_M03_6",
-   "unit": "U5_WHEEL_F",
-   "component": "U5_CAR",
-   "bbox": [
-    -1944.25,
-    -1935.75,
-    253.75,
-    262.25,
-    836.0,
-    853.0
    ],
    "volume": 476.463,
    "mass": 3.74,
@@ -4180,78 +4090,6 @@
    "material": "Default",
    "bolt": false,
    "spec": ""
-  },
-  "U5_LIFT/CB6-20_M03_LIFT": {
-   "name": "CB6-20_M03_LIFT",
-   "unit": "U5_LIFT",
-   "component": "U5_LIFT",
-   "bbox": [
-    -1964.0,
-    -1954.0,
-    41.0,
-    51.0,
-    144.0,
-    170.0
-   ],
-   "volume": 956.513,
-   "mass": 1.234,
-   "material": "Default",
-   "bolt": true,
-   "spec": "CB6-20"
-  },
-  "U5_LIFT/CB6-20_M03_LIFT (U5_LIFT:1/CB6-20_M03_LIFT:2)": {
-   "name": "CB6-20_M03_LIFT (U5_LIFT:1/CB6-20_M03_LIFT:2)",
-   "unit": "U5_LIFT",
-   "component": "U5_LIFT",
-   "bbox": [
-    -1886.0,
-    -1876.0,
-    41.0,
-    51.0,
-    144.0,
-    170.0
-   ],
-   "volume": 956.513,
-   "mass": 1.234,
-   "material": "Default",
-   "bolt": true,
-   "spec": "CB6-20"
-  },
-  "U5_LIFT/CB6-16_M03_LIFT": {
-   "name": "CB6-16_M03_LIFT",
-   "unit": "U5_LIFT",
-   "component": "U5_LIFT",
-   "bbox": [
-    -1964.0,
-    -1954.0,
-    67.0,
-    77.0,
-    150.0,
-    172.0
-   ],
-   "volume": 843.416,
-   "mass": 6.621,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB6-16"
-  },
-  "U5_LIFT/CB6-16_M03_LIFT (U5_LIFT:1/CB6-16_M03_LIFT:2)": {
-   "name": "CB6-16_M03_LIFT (U5_LIFT:1/CB6-16_M03_LIFT:2)",
-   "unit": "U5_LIFT",
-   "component": "U5_LIFT",
-   "bbox": [
-    -1886.0,
-    -1876.0,
-    67.0,
-    77.0,
-    150.0,
-    172.0
-   ],
-   "volume": 843.416,
-   "mass": 6.621,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB6-16"
   },
   "U5_LIFT/LHFR16_F01_N": {
    "name": "LHFR16_F01_N",
@@ -7521,10 +7359,10 @@
     42.5,
     253.0,
     247.0,
-    827.0
+    831.0
    ],
-   "volume": 22129.295,
-   "mass": 28.547,
+   "volume": 22256.564,
+   "mass": 28.711,
    "material": "Default",
    "bolt": false,
    "spec": ""
@@ -7541,8 +7379,8 @@
     187.5,
     815.0
    ],
-   "volume": 24939.622,
-   "mass": 32.172,
+   "volume": 24840.431,
+   "mass": 32.044,
    "material": "Default",
    "bolt": false,
    "spec": ""
@@ -7554,8 +7392,8 @@
    "bbox": [
     -1942.0,
     -1932.0,
-    72.0,
-    98.0,
+    70.5,
+    96.5,
     192.0,
     202.0
    ],
@@ -7572,8 +7410,8 @@
    "bbox": [
     -1942.0,
     -1932.0,
-    72.0,
-    98.0,
+    70.5,
+    96.5,
     236.0,
     246.0
    ],
@@ -7590,8 +7428,8 @@
    "bbox": [
     -1908.0,
     -1898.0,
-    72.0,
-    98.0,
+    70.5,
+    96.5,
     192.0,
     202.0
    ],
@@ -7608,8 +7446,8 @@
    "bbox": [
     -1908.0,
     -1898.0,
-    72.0,
-    98.0,
+    70.5,
+    96.5,
     236.0,
     246.0
    ],
@@ -7668,8 +7506,8 @@
     416.0
    ],
    "volume": 13008.938,
-   "mass": 34.864,
-   "material": "A5052",
+   "mass": 17.562,
+   "material": "PET-CF",
    "bolt": false,
    "spec": ""
   },
@@ -7680,8 +7518,8 @@
    "bbox": [
     -1961.0,
     -1940.0,
-    87.75,
-    96.25,
+    95.75,
+    104.25,
     607.75,
     616.25
    ],
@@ -7698,8 +7536,8 @@
    "bbox": [
     -1961.0,
     -1940.0,
-    87.75,
-    96.25,
+    95.75,
+    104.25,
     631.75,
     640.25
    ],
@@ -7717,13 +7555,13 @@
     -1990.0,
     -1950.0,
     46.0,
-    100.0,
+    106.0,
     604.0,
     644.0
    ],
-   "volume": 20847.971,
-   "mass": 55.873,
-   "material": "A5052",
+   "volume": 22287.971,
+   "mass": 30.089,
+   "material": "PET-CF",
    "bolt": false,
    "spec": ""
   },
@@ -7776,8 +7614,8 @@
     836.0
    ],
    "volume": 17615.971,
-   "mass": 47.211,
-   "material": "A5052",
+   "mass": 23.782,
+   "material": "PET-CF",
    "bolt": false,
    "spec": ""
   },
@@ -8444,24 +8282,6 @@
    "volume": 6346.218,
    "mass": 8.187,
    "material": "Default",
-   "bolt": false,
-   "spec": ""
-  },
-  "U8_PNEU/HFS8-4080-570_M08_HMI": {
-   "name": "HFS8-4080-570_M08_HMI",
-   "unit": "U8_PNEU",
-   "component": "HFS8-4080-570_M08_HMI",
-   "bbox": [
-    1165.0,
-    1205.0,
-    -460.0,
-    110.0,
-    400.0,
-    480.0
-   ],
-   "volume": 635656.538,
-   "mass": 1716.273,
-   "material": "Aluminum",
    "bolt": false,
    "spec": ""
   },
@@ -9149,42 +8969,6 @@
    "bolt": false,
    "spec": ""
   },
-  "U8_PNEU/CB5-12_M08_PX_HMI": {
-   "name": "CB5-12_M08_PX_HMI",
-   "unit": "U8_PNEU",
-   "component": "CB5-12_M08_PX_HMI",
-   "bbox": [
-    1158.0,
-    1175.0,
-    -435.75,
-    -427.25,
-    415.75,
-    424.25
-   ],
-   "volume": 476.463,
-   "mass": 3.74,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-12"
-  },
-  "U8_PNEU/CB5-12_M08_PX_HMI (U8_PNEU:1/CB5-12_M08_PX_HMI:2)": {
-   "name": "CB5-12_M08_PX_HMI (U8_PNEU:1/CB5-12_M08_PX_HMI:2)",
-   "unit": "U8_PNEU",
-   "component": "CB5-12_M08_PX_HMI",
-   "bbox": [
-    1158.0,
-    1175.0,
-    -435.75,
-    -427.25,
-    455.75,
-    464.25
-   ],
-   "volume": 476.463,
-   "mass": 3.74,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-12"
-  },
   "U8_PNEU/HNTT8-5_M08_PX_PZ_LC": {
    "name": "HNTT8-5_M08_PX_PZ_LC",
    "unit": "U8_PNEU",
@@ -9300,8 +9084,8 @@
    "bbox": [
     1167.5,
     1176.5,
-    -440.0,
-    -423.0,
+    -437.5,
+    -420.5,
     411.5,
     428.5
    ],
@@ -9318,8 +9102,8 @@
    "bbox": [
     1167.5,
     1176.5,
-    -440.0,
-    -423.0,
+    -437.5,
+    -420.5,
     451.5,
     468.5
    ],
@@ -12029,24 +11813,6 @@
    "bolt": true,
    "spec": "CB5-12"
   },
-  "SFB5-12_M03_IDL/SFB5-12_M03_IDL": {
-   "name": "SFB5-12_M03_IDL",
-   "unit": "U5_WHEEL_F",
-   "component": "SFB5-12_M03_IDL",
-   "bbox": [
-    -395.0,
-    -385.0,
-    106.0,
-    118.0,
-    385.0,
-    395.0
-   ],
-   "volume": 299.441,
-   "mass": 2.351,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "SFB5-12"
-  },
   "U5_WHEEL_F/2400.05.075.0_U5_LINK_L": {
    "name": "2400.05.075.0_U5_LINK_L",
    "unit": "U5_WHEEL_F",
@@ -14446,12 +14212,12 @@
    "unit": "U4_WHEEL_N",
    "component": "CB5-16_M08_PX",
    "bbox": [
-    -343.0,
-    -322.0,
-    -12.25,
-    -3.75,
-    231.75,
-    240.25
+    -222.25,
+    -213.75,
+    16.25,
+    24.75,
+    242.0,
+    263.0
    ],
    "volume": 555.003,
    "mass": 4.357,
@@ -14464,12 +14230,12 @@
    "unit": "U4_WHEEL_N",
    "component": "CB5-16_M08_PX",
    "bbox": [
-    -343.0,
-    -322.0,
-    3.75,
-    12.25,
-    231.75,
-    240.25
+    -206.25,
+    -197.75,
+    16.25,
+    24.75,
+    242.0,
+    263.0
    ],
    "volume": 555.003,
    "mass": 4.357,
@@ -14482,15 +14248,15 @@
    "unit": "U4_WHEEL_N",
    "component": "P_M08_TUBE_BRKT_U6",
    "bbox": [
-    -356.0,
-    -330.0,
-    -16.0,
-    16.0,
-    222.0,
-    272.0
+    -226.0,
+    -194.0,
+    -6.0,
+    38.0,
+    250.0,
+    270.0
    ],
-   "volume": 18956.206,
-   "mass": 25.591,
+   "volume": 14078.055,
+   "mass": 19.005,
    "material": "PET-CF",
    "bolt": false,
    "spec": ""
@@ -43336,8 +43102,8 @@
    "unit": "U1_FRAME",
    "component": "STEP대기_LEVELER_M8_M07",
    "bbox": [
-    1170.0,
-    1210.0,
+    1290.0,
+    1330.0,
     140.0,
     180.0,
     -900.0,
@@ -43354,8 +43120,8 @@
    "unit": "U1_FRAME",
    "component": "STEP대기_LEVELER_M8_M07",
    "bbox": [
-    1170.0,
-    1210.0,
+    1290.0,
+    1330.0,
     220.0,
     260.0,
     -900.0,
@@ -43372,8 +43138,8 @@
    "unit": "U1_FRAME",
    "component": "STEP대기_LEVELER_M8_M07",
    "bbox": [
-    1170.0,
-    1210.0,
+    1290.0,
+    1330.0,
     280.0,
     320.0,
     -900.0,
@@ -55490,11 +55256,11 @@
     -420.0,
     27.0,
     120.0,
-    290.0,
+    286.0,
     520.0
    ],
-   "volume": 1117300.856,
-   "mass": 2994.366,
+   "volume": 1101056.998,
+   "mass": 2950.833,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -55506,13 +55272,13 @@
    "bbox": [
     -2160.0,
     -440.0,
-    100.0,
+    99.0,
     150.0,
-    247.0,
+    248.0,
     261.0
    ],
-   "volume": 293899.441,
-   "mass": 787.651,
+   "volume": 203660.971,
+   "mass": 545.811,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -55529,8 +55295,8 @@
     468.0,
     478.0
    ],
-   "volume": 65988.827,
-   "mass": 176.85,
+   "volume": 65742.527,
+   "mass": 176.19,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -55565,8 +55331,8 @@
     468.0,
     478.0
    ],
-   "volume": 65988.827,
-   "mass": 176.85,
+   "volume": 65742.527,
+   "mass": 176.19,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -55601,8 +55367,8 @@
     292.0,
     302.0
    ],
-   "volume": 170926.231,
-   "mass": 458.082,
+   "volume": 170449.102,
+   "mass": 456.804,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -55637,8 +55403,8 @@
     261.0,
     271.0
    ],
-   "volume": 171230.231,
-   "mass": 458.897,
+   "volume": 170753.102,
+   "mass": 457.618,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -55796,8 +55562,8 @@
     -2135.75,
     135.75,
     144.25,
-    242.0,
-    259.0
+    243.0,
+    260.0
    ],
    "volume": 476.463,
    "mass": 3.74,
@@ -55814,8 +55580,8 @@
     -1855.75,
     135.75,
     144.25,
-    242.0,
-    259.0
+    243.0,
+    260.0
    ],
    "volume": 476.463,
    "mass": 3.74,
@@ -55832,8 +55598,8 @@
     -1575.75,
     135.75,
     144.25,
-    242.0,
-    259.0
+    243.0,
+    260.0
    ],
    "volume": 476.463,
    "mass": 3.74,
@@ -55850,8 +55616,8 @@
     -1295.75,
     135.75,
     144.25,
-    242.0,
-    259.0
+    243.0,
+    260.0
    ],
    "volume": 476.463,
    "mass": 3.74,
@@ -55868,8 +55634,8 @@
     -1015.75,
     135.75,
     144.25,
-    242.0,
-    259.0
+    243.0,
+    260.0
    ],
    "volume": 476.463,
    "mass": 3.74,
@@ -55886,8 +55652,8 @@
     -735.75,
     135.75,
     144.25,
-    242.0,
-    259.0
+    243.0,
+    260.0
    ],
    "volume": 476.463,
    "mass": 3.74,
@@ -55904,338 +55670,14 @@
     -455.75,
     135.75,
     144.25,
-    242.0,
-    259.0
+    243.0,
+    260.0
    ],
    "volume": 476.463,
    "mass": 3.74,
    "material": "SCM435",
    "bolt": true,
    "spec": "CB5-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B3": {
-   "name": "CB4-12_RX05_B3",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B3",
-   "bbox": [
-    -2163.5,
-    -2156.5,
-    23.0,
-    39.0,
-    293.5,
-    300.5
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:2)": {
-   "name": "CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:2)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B3",
-   "bbox": [
-    -1948.5,
-    -1941.5,
-    23.0,
-    39.0,
-    293.5,
-    300.5
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:3)": {
-   "name": "CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:3)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B3",
-   "bbox": [
-    -1733.5,
-    -1726.5,
-    23.0,
-    39.0,
-    293.5,
-    300.5
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:4)": {
-   "name": "CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:4)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B3",
-   "bbox": [
-    -1518.5,
-    -1511.5,
-    23.0,
-    39.0,
-    293.5,
-    300.5
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:5)": {
-   "name": "CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:5)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B3",
-   "bbox": [
-    -1303.5,
-    -1296.5,
-    23.0,
-    39.0,
-    293.5,
-    300.5
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:6)": {
-   "name": "CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:6)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B3",
-   "bbox": [
-    -1088.5,
-    -1081.5,
-    23.0,
-    39.0,
-    293.5,
-    300.5
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:7)": {
-   "name": "CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:7)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B3",
-   "bbox": [
-    -873.5,
-    -866.5,
-    23.0,
-    39.0,
-    293.5,
-    300.5
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:8)": {
-   "name": "CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:8)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B3",
-   "bbox": [
-    -658.5,
-    -651.5,
-    23.0,
-    39.0,
-    293.5,
-    300.5
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:9)": {
-   "name": "CB4-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B3:9)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B3",
-   "bbox": [
-    -443.5,
-    -436.5,
-    23.0,
-    39.0,
-    293.5,
-    300.5
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B4": {
-   "name": "CB4-12_RX05_B4",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B4",
-   "bbox": [
-    -2143.5,
-    -2136.5,
-    101.5,
-    108.5,
-    254.0,
-    270.0
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:2)": {
-   "name": "CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:2)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B4",
-   "bbox": [
-    -1933.5,
-    -1926.5,
-    101.5,
-    108.5,
-    254.0,
-    270.0
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:3)": {
-   "name": "CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:3)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B4",
-   "bbox": [
-    -1723.5,
-    -1716.5,
-    101.5,
-    108.5,
-    254.0,
-    270.0
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:4)": {
-   "name": "CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:4)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B4",
-   "bbox": [
-    -1513.5,
-    -1506.5,
-    101.5,
-    108.5,
-    254.0,
-    270.0
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:5)": {
-   "name": "CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:5)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B4",
-   "bbox": [
-    -1303.5,
-    -1296.5,
-    101.5,
-    108.5,
-    254.0,
-    270.0
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:6)": {
-   "name": "CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:6)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B4",
-   "bbox": [
-    -1093.5,
-    -1086.5,
-    101.5,
-    108.5,
-    254.0,
-    270.0
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:7)": {
-   "name": "CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:7)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B4",
-   "bbox": [
-    -883.5,
-    -876.5,
-    101.5,
-    108.5,
-    254.0,
-    270.0
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:8)": {
-   "name": "CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:8)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B4",
-   "bbox": [
-    -673.5,
-    -666.5,
-    101.5,
-    108.5,
-    254.0,
-    270.0
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
-  },
-  "U5_GCOV/CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:9)": {
-   "name": "CB4-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB4-12_RX05_B4:9)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-12_RX05_B4",
-   "bbox": [
-    -463.5,
-    -456.5,
-    101.5,
-    108.5,
-    254.0,
-    270.0
-   ],
-   "volume": 285.33,
-   "mass": 2.24,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-12"
   },
   "STEP대기_SS5Y3-20-09_M08/STEP대기_SS5Y3-20-09_M08": {
    "name": "STEP대기_SS5Y3-20-09_M08",
@@ -59538,10 +58980,10 @@
    "bbox": [
     1300.75,
     1309.25,
-    95.75,
-    104.25,
-    -262.0,
-    -241.0
+    88.75,
+    97.25,
+    -260.0,
+    -239.0
    ],
    "volume": 555.003,
    "mass": 4.357,
@@ -59556,8 +58998,8 @@
    "bbox": [
     1296.5,
     1313.5,
-    91.5,
-    108.5,
+    84.5,
+    101.5,
     -261.5,
     -252.5
    ],
@@ -59574,10 +59016,10 @@
    "bbox": [
     1285.75,
     1294.25,
-    111.0,
-    132.0,
-    -234.25,
-    -225.75
+    109.0,
+    130.0,
+    -224.25,
+    -215.75
    ],
    "volume": 555.003,
    "mass": 4.357,
@@ -59594,8 +59036,8 @@
     1298.5,
     122.5,
     131.5,
-    -238.5,
-    -221.5
+    -228.5,
+    -211.5
    ],
    "volume": 1895.989,
    "mass": 14.884,
@@ -59610,10 +59052,10 @@
    "bbox": [
     1300.75,
     1309.25,
-    95.75,
-    104.25,
-    -339.0,
-    -318.0
+    88.75,
+    97.25,
+    -341.0,
+    -320.0
    ],
    "volume": 555.003,
    "mass": 4.357,
@@ -59628,8 +59070,8 @@
    "bbox": [
     1296.5,
     1313.5,
-    91.5,
-    108.5,
+    84.5,
+    101.5,
     -327.5,
     -318.5
    ],
@@ -59646,10 +59088,10 @@
    "bbox": [
     1285.75,
     1294.25,
-    111.0,
-    132.0,
-    -354.25,
-    -345.75
+    109.0,
+    130.0,
+    -364.25,
+    -355.75
    ],
    "volume": 555.003,
    "mass": 4.357,
@@ -59666,8 +59108,8 @@
     1298.5,
     122.5,
     131.5,
-    -358.5,
-    -341.5
+    -368.5,
+    -351.5
    ],
    "volume": 1895.989,
    "mass": 14.884,
@@ -59681,16 +59123,16 @@
    "material": "SUS304",
    "bolt": false,
    "spec": "",
-   "mass": 94.922,
-   "volume": 11969.934,
+   "mass": 187.19,
+   "volume": 23605.271,
    "name": "P_RX12C2_LBRK_COL_U",
    "bbox": [
     1278.0,
     1318.0,
-    80.0,
+    55.0,
     120.0,
     -250.0,
-    -210.0
+    -205.0
    ]
   },
   "U1_FRAME/P_RX12C2_LBRK_COL_L": {
@@ -59699,15 +59141,15 @@
    "material": "SUS304",
    "bolt": false,
    "spec": "",
-   "mass": 94.922,
-   "volume": 11969.934,
+   "mass": 187.19,
+   "volume": 23605.271,
    "name": "P_RX12C2_LBRK_COL_L",
    "bbox": [
     1278.0,
     1318.0,
-    80.0,
+    55.0,
     120.0,
-    -370.0,
+    -375.0,
     -330.0
    ]
   },
@@ -59723,8 +59165,8 @@
     468.0,
     478.0
    ],
-   "volume": 84579.784,
-   "mass": 226.674,
+   "volume": 84271.908,
+   "mass": 225.849,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -59759,8 +59201,8 @@
     468.0,
     478.0
    ],
-   "volume": 84579.784,
-   "mass": 226.674,
+   "volume": 84271.908,
+   "mass": 225.849,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -59782,654 +59224,6 @@
    "material": "Nylon",
    "bolt": false,
    "spec": ""
-  },
-  "U5_GCOV/CB4-20_RX05_TOP": {
-   "name": "CB4-20_RX05_TOP",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -2018.5,
-    -2011.5,
-    34.0,
-    41.0,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05": {
-   "name": "STEP대기_NFPS-M4-1_RX05",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -2018.95,
-    -2011.05,
-    33.55,
-    41.45,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:2)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:2)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -2018.5,
-    -2011.5,
-    92.5,
-    99.5,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:2)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:2)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -2018.95,
-    -2011.05,
-    92.05,
-    99.95,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:3)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:3)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1831.0,
-    -1824.0,
-    34.0,
-    41.0,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:3)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:3)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1831.45,
-    -1823.55,
-    33.55,
-    41.45,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:4)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:4)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1831.0,
-    -1824.0,
-    92.5,
-    99.5,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:4)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:4)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1831.45,
-    -1823.55,
-    92.05,
-    99.95,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:5)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:5)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1643.5,
-    -1636.5,
-    34.0,
-    41.0,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:5)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:5)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1643.95,
-    -1636.05,
-    33.55,
-    41.45,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:6)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:6)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1643.5,
-    -1636.5,
-    92.5,
-    99.5,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:6)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:6)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1643.95,
-    -1636.05,
-    92.05,
-    99.95,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:7)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:7)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1456.0,
-    -1449.0,
-    34.0,
-    41.0,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:7)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:7)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1456.45,
-    -1448.55,
-    33.55,
-    41.45,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:8)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:8)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1456.0,
-    -1449.0,
-    92.5,
-    99.5,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:8)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:8)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1456.45,
-    -1448.55,
-    92.05,
-    99.95,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:9)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:9)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1268.5,
-    -1261.5,
-    34.0,
-    41.0,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:9)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:9)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1268.95,
-    -1261.05,
-    33.55,
-    41.45,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:10)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:10)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1268.5,
-    -1261.5,
-    92.5,
-    99.5,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:10)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:10)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1268.95,
-    -1261.05,
-    92.05,
-    99.95,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:11)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:11)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1081.0,
-    -1074.0,
-    34.0,
-    41.0,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:11)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:11)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1081.45,
-    -1073.55,
-    33.55,
-    41.45,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:12)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:12)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -1081.0,
-    -1074.0,
-    92.5,
-    99.5,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:12)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:12)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -1081.45,
-    -1073.55,
-    92.05,
-    99.95,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:13)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:13)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -893.5,
-    -886.5,
-    34.0,
-    41.0,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:13)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:13)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -893.95,
-    -886.05,
-    33.55,
-    41.45,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:14)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:14)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -893.5,
-    -886.5,
-    92.5,
-    99.5,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:14)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:14)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -893.95,
-    -886.05,
-    92.05,
-    99.95,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:15)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:15)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -706.0,
-    -699.0,
-    34.0,
-    41.0,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:15)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:15)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -706.45,
-    -698.55,
-    33.55,
-    41.45,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:16)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:16)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -706.0,
-    -699.0,
-    92.5,
-    99.5,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:16)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:16)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -706.45,
-    -698.55,
-    92.05,
-    99.95,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:17)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:17)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -518.5,
-    -511.5,
-    34.0,
-    41.0,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:17)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:17)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -518.95,
-    -511.05,
-    33.55,
-    41.45,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
-  },
-  "U5_GCOV/CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:18)": {
-   "name": "CB4-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB4-20_RX05_TOP:18)",
-   "unit": "U5_WHEEL_F",
-   "component": "CB4-20_RX05_TOP",
-   "bbox": [
-    -518.5,
-    -511.5,
-    92.5,
-    99.5,
-    458.0,
-    482.0
-   ],
-   "volume": 385.861,
-   "mass": 3.029,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB4-20"
-  },
-  "U5_GCOV/STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:18)": {
-   "name": "STEP대기_NFPS-M4-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M4-1_RX05:18)",
-   "unit": "U5_WHEEL_F",
-   "component": "STEP대기_NFPS-M4-1_RX05",
-   "bbox": [
-    -518.95,
-    -511.05,
-    92.05,
-    99.95,
-    464.0,
-    468.0
-   ],
-   "volume": 109.626,
-   "mass": 0.869,
-   "material": "SUS304",
-   "bolt": false,
-   "spec": "NFPS-M4-1"
   },
   "U2_TABLE/P_RX12C1_TAB_PL": {
    "name": "P_RX12C1_TAB_PL",
@@ -60569,8 +59363,8 @@
     -90.0,
     -40.0
    ],
-   "volume": 33140.725,
-   "mass": 88.817,
+   "volume": 32578.359,
+   "mass": 87.31,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -60695,8 +59489,8 @@
     -43.0,
     -13.0
    ],
-   "volume": 51968.735,
-   "mass": 139.276,
+   "volume": 51576.036,
+   "mass": 138.224,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -60713,8 +59507,8 @@
     -63.0,
     -13.0
    ],
-   "volume": 11413.308,
-   "mass": 90.508,
+   "volume": 11177.688,
+   "mass": 88.639,
    "material": "SUS304",
    "bolt": false,
    "spec": ""
@@ -60726,13 +59520,13 @@
    "bbox": [
     1051.0,
     1059.0,
-    -1249.0,
+    -1260.0,
     -1222.0,
     -52.0,
     -44.0
    ],
-   "volume": 1357.168,
-   "mass": 10.654,
+   "volume": 1910.088,
+   "mass": 14.994,
    "material": "SCM435",
    "bolt": false,
    "spec": ""
@@ -61961,24 +60755,6 @@
    "bolt": false,
    "spec": ""
   },
-  "U2_TABLE/CB5-12_M03_3 (U2_TABLE:1/U2_FLAP:1/CB5-12_M03_3:26)": {
-   "name": "CB5-12_M03_3 (U2_TABLE:1/U2_FLAP:1/CB5-12_M03_3:26)",
-   "unit": "U2_TABLE",
-   "component": "U2_FLAP",
-   "bbox": [
-    1091.0,
-    1108.0,
-    -339.25,
-    -330.75,
-    -32.25,
-    -23.75
-   ],
-   "volume": 476.463,
-   "mass": 3.74,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-12"
-  },
   "U2_TABLE/CB5-12_M03_3 (U2_TABLE:1/U2_FLAP:1/CB5-12_M03_3:27)": {
    "name": "CB5-12_M03_3 (U2_TABLE:1/U2_FLAP:1/CB5-12_M03_3:27)",
    "unit": "U2_TABLE",
@@ -62465,24 +61241,6 @@
    "bolt": false,
    "spec": ""
   },
-  "U2_TABLE/CB6-20_M03_LIFT (U2_TABLE:1/U2_FLAP_MOUNT:1/CB6-20_M03_LIFT:3)": {
-   "name": "CB6-20_M03_LIFT (U2_TABLE:1/U2_FLAP_MOUNT:1/CB6-20_M03_LIFT:3)",
-   "unit": "U2_TABLE",
-   "component": "U2_FLAP_MOUNT",
-   "bbox": [
-    1123.0,
-    1133.0,
-    -1125.0,
-    -1115.0,
-    -49.12,
-    -23.12
-   ],
-   "volume": 956.513,
-   "mass": 1.234,
-   "material": "Default",
-   "bolt": true,
-   "spec": "CB6-20"
-  },
   "U2_TABLE/P_M07_LBRKC_PZ_NX (U2_TABLE:1/U2_FLAP_MOUNT:1/P_M07_LBRKC_PZ_NX:3)": {
    "name": "P_M07_LBRKC_PZ_NX (U2_TABLE:1/U2_FLAP_MOUNT:1/P_M07_LBRKC_PZ_NX:3)",
    "unit": "U2_TABLE",
@@ -62930,8 +61688,8 @@
     -165.0,
     -20.0
    ],
-   "volume": 37191.347,
-   "mass": 99.673
+   "volume": 36255.347,
+   "mass": 97.164
   },
   "U2_TABLE/P_RX12C1_BUMP_LUG_A": {
    "name": "P_RX12C1_BUMP_LUG_A",
@@ -62961,13 +61719,13 @@
    "bbox": [
     393.0,
     403.0,
-    -453.0,
-    -443.0,
+    -456.0,
+    -440.0,
     -36.3,
-    -31.3
+    -28.3
    ],
-   "volume": 392.699,
-   "mass": 0.471
+   "volume": 1280.0,
+   "mass": 1.536
   },
   "U2_TABLE/P_RX12C1_BUMP_BRKT_B": {
    "name": "P_RX12C1_BUMP_BRKT_B",
@@ -62984,8 +61742,8 @@
     -165.0,
     -20.0
    ],
-   "volume": 37191.347,
-   "mass": 99.673
+   "volume": 36255.347,
+   "mass": 97.164
   },
   "U2_TABLE/P_RX12C1_BUMP_LUG_B": {
    "name": "P_RX12C1_BUMP_LUG_B",
@@ -63015,13 +61773,13 @@
    "bbox": [
     393.0,
     403.0,
-    -1057.0,
-    -1047.0,
+    -1060.0,
+    -1044.0,
     -36.3,
-    -31.3
+    -28.3
    ],
-   "volume": 392.699,
-   "mass": 0.471
+   "volume": 1280.0,
+   "mass": 1.536
   },
   "U2_TABLE/HNTT8-5_M04 (U2_TABLE:1/U2_FLAP_MOUNT:1/HNTT8-5_M04:130)": {
    "name": "HNTT8-5_M04 (U2_TABLE:1/U2_FLAP_MOUNT:1/HNTT8-5_M04:130)",
@@ -63341,8 +62099,8 @@
     121.0,
     482.0
    ],
-   "volume": 929925.557,
-   "mass": 2492.2,
+   "volume": 925960.867,
+   "mass": 2481.575,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -63894,8 +62652,8 @@
    "bbox": [
     310.75,
     319.25,
-    -1529.0,
-    -1508.0,
+    -1531.0,
+    -1510.0,
     -314.25,
     -305.75
    ],
@@ -63912,8 +62670,8 @@
    "bbox": [
     310.75,
     319.25,
-    -1529.0,
-    -1508.0,
+    -1531.0,
+    -1510.0,
     -274.25,
     -265.75
    ],
@@ -63930,8 +62688,8 @@
    "bbox": [
     310.75,
     319.25,
-    -1529.0,
-    -1508.0,
+    -1531.0,
+    -1510.0,
     -76.25,
     -67.75
    ],
@@ -63948,8 +62706,8 @@
    "bbox": [
     310.75,
     319.25,
-    -1529.0,
-    -1508.0,
+    -1531.0,
+    -1510.0,
     -36.25,
     -27.75
    ],
@@ -64036,8 +62794,8 @@
    "unit": "U8_PNEU",
    "component": "CB5-12_M08_PX",
    "bbox": [
-    351.0,
-    372.0,
+    349.0,
+    370.0,
     -1584.25,
     -1575.75,
     -314.25,
@@ -64054,8 +62812,8 @@
    "unit": "U8_PNEU",
    "component": "CB5-12_M08_PX",
    "bbox": [
-    351.0,
-    372.0,
+    349.0,
+    370.0,
     -1584.25,
     -1575.75,
     -274.25,
@@ -64072,8 +62830,8 @@
    "unit": "U8_PNEU",
    "component": "CB5-12_M08_PX",
    "bbox": [
-    351.0,
-    372.0,
+    349.0,
+    370.0,
     -1584.25,
     -1575.75,
     -76.25,
@@ -64090,8 +62848,8 @@
    "unit": "U8_PNEU",
    "component": "CB5-12_M08_PX",
    "bbox": [
-    351.0,
-    372.0,
+    349.0,
+    370.0,
     -1584.25,
     -1575.75,
     -36.25,
@@ -66767,42 +65525,6 @@
    "bolt": true,
    "spec": "CB5-16"
   },
-  "U2_TABLE/CB5-16_DP2 (U2_TABLE:1/U2_FLAP:1/CB5-16_DP2:26)": {
-   "name": "CB5-16_DP2 (U2_TABLE:1/U2_FLAP:1/CB5-16_DP2:26)",
-   "unit": "U2_TABLE",
-   "component": "U2_FLAP",
-   "bbox": [
-    1043.75,
-    1052.25,
-    -1235.0,
-    -1214.0,
-    -32.25,
-    -23.75
-   ],
-   "volume": 555.003,
-   "mass": 4.357,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-16"
-  },
-  "U2_TABLE/CB5-16_DP2 (U2_TABLE:1/U2_FLAP:1/CB5-16_DP2:27)": {
-   "name": "CB5-16_DP2 (U2_TABLE:1/U2_FLAP:1/CB5-16_DP2:27)",
-   "unit": "U2_TABLE",
-   "component": "U2_FLAP",
-   "bbox": [
-    1067.75,
-    1076.25,
-    -1235.0,
-    -1214.0,
-    -32.25,
-    -23.75
-   ],
-   "volume": 555.003,
-   "mass": 4.357,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-16"
-  },
   "U2_TABLE/CB5-16_DP2 (U2_TABLE:1/U2_FLAP:1/CB5-16_DP2:28)": {
    "name": "CB5-16_DP2 (U2_TABLE:1/U2_FLAP:1/CB5-16_DP2:28)",
    "unit": "U2_TABLE",
@@ -67846,6 +66568,1734 @@
    "material": "SCM435",
    "bolt": true,
    "spec": "CB5-16"
+  },
+  "U5_GCOV/CB5-12_RX05_B3": {
+   "name": "CB5-12_RX05_B3",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B3",
+   "bbox": [
+    -2164.25,
+    -2155.75,
+    22.0,
+    39.0,
+    292.75,
+    301.25
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:2)": {
+   "name": "CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:2)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B3",
+   "bbox": [
+    -1949.25,
+    -1940.75,
+    22.0,
+    39.0,
+    292.75,
+    301.25
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:3)": {
+   "name": "CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:3)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B3",
+   "bbox": [
+    -1734.25,
+    -1725.75,
+    22.0,
+    39.0,
+    292.75,
+    301.25
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:4)": {
+   "name": "CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:4)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B3",
+   "bbox": [
+    -1519.25,
+    -1510.75,
+    22.0,
+    39.0,
+    292.75,
+    301.25
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:5)": {
+   "name": "CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:5)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B3",
+   "bbox": [
+    -1304.25,
+    -1295.75,
+    22.0,
+    39.0,
+    292.75,
+    301.25
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:6)": {
+   "name": "CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:6)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B3",
+   "bbox": [
+    -1089.25,
+    -1080.75,
+    22.0,
+    39.0,
+    292.75,
+    301.25
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:7)": {
+   "name": "CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:7)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B3",
+   "bbox": [
+    -874.25,
+    -865.75,
+    22.0,
+    39.0,
+    292.75,
+    301.25
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:8)": {
+   "name": "CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:8)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B3",
+   "bbox": [
+    -659.25,
+    -650.75,
+    22.0,
+    39.0,
+    292.75,
+    301.25
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:9)": {
+   "name": "CB5-12_RX05_B3 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B3:9)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B3",
+   "bbox": [
+    -444.25,
+    -435.75,
+    22.0,
+    39.0,
+    292.75,
+    301.25
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B4": {
+   "name": "CB5-12_RX05_B4",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B4",
+   "bbox": [
+    -2144.25,
+    -2135.75,
+    100.75,
+    109.25,
+    254.0,
+    271.0
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:2)": {
+   "name": "CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:2)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B4",
+   "bbox": [
+    -1934.25,
+    -1925.75,
+    100.75,
+    109.25,
+    254.0,
+    271.0
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:3)": {
+   "name": "CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:3)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B4",
+   "bbox": [
+    -1724.25,
+    -1715.75,
+    100.75,
+    109.25,
+    254.0,
+    271.0
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:4)": {
+   "name": "CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:4)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B4",
+   "bbox": [
+    -1514.25,
+    -1505.75,
+    100.75,
+    109.25,
+    254.0,
+    271.0
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:5)": {
+   "name": "CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:5)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B4",
+   "bbox": [
+    -1304.25,
+    -1295.75,
+    100.75,
+    109.25,
+    254.0,
+    271.0
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:6)": {
+   "name": "CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:6)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B4",
+   "bbox": [
+    -1094.25,
+    -1085.75,
+    100.75,
+    109.25,
+    254.0,
+    271.0
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:7)": {
+   "name": "CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:7)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B4",
+   "bbox": [
+    -884.25,
+    -875.75,
+    100.75,
+    109.25,
+    254.0,
+    271.0
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:8)": {
+   "name": "CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:8)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B4",
+   "bbox": [
+    -674.25,
+    -665.75,
+    100.75,
+    109.25,
+    254.0,
+    271.0
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:9)": {
+   "name": "CB5-12_RX05_B4 (U5_WHEEL_F:1/U5_GCOV:1/CB5-12_RX05_B4:9)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-12_RX05_B4",
+   "bbox": [
+    -464.25,
+    -455.75,
+    100.75,
+    109.25,
+    254.0,
+    271.0
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP": {
+   "name": "CB5-20_RX05_TOP",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -2019.25,
+    -2010.75,
+    34.0,
+    42.5,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05": {
+   "name": "STEP대기_NFPS-M5-1_RX05",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -2019.35,
+    -2010.65,
+    33.9,
+    42.6,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:2)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:2)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -2019.25,
+    -2010.75,
+    91.5,
+    100.0,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:2)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:2)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -2019.35,
+    -2010.65,
+    91.4,
+    100.1,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:3)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:3)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1831.75,
+    -1823.25,
+    34.0,
+    42.5,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:3)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:3)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1831.85,
+    -1823.15,
+    33.9,
+    42.6,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:4)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:4)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1831.75,
+    -1823.25,
+    91.5,
+    100.0,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:4)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:4)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1831.85,
+    -1823.15,
+    91.4,
+    100.1,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:5)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:5)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1644.25,
+    -1635.75,
+    34.0,
+    42.5,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:5)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:5)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1644.35,
+    -1635.65,
+    33.9,
+    42.6,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:6)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:6)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1644.25,
+    -1635.75,
+    91.5,
+    100.0,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:6)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:6)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1644.35,
+    -1635.65,
+    91.4,
+    100.1,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:7)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:7)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1456.75,
+    -1448.25,
+    34.0,
+    42.5,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:7)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:7)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1456.85,
+    -1448.15,
+    33.9,
+    42.6,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:8)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:8)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1456.75,
+    -1448.25,
+    91.5,
+    100.0,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:8)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:8)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1456.85,
+    -1448.15,
+    91.4,
+    100.1,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:9)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:9)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1269.25,
+    -1260.75,
+    34.0,
+    42.5,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:9)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:9)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1269.35,
+    -1260.65,
+    33.9,
+    42.6,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:10)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:10)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1269.25,
+    -1260.75,
+    91.5,
+    100.0,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:10)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:10)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1269.35,
+    -1260.65,
+    91.4,
+    100.1,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:11)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:11)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1081.75,
+    -1073.25,
+    34.0,
+    42.5,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:11)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:11)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1081.85,
+    -1073.15,
+    33.9,
+    42.6,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:12)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:12)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -1081.75,
+    -1073.25,
+    91.5,
+    100.0,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:12)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:12)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -1081.85,
+    -1073.15,
+    91.4,
+    100.1,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:13)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:13)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -894.25,
+    -885.75,
+    34.0,
+    42.5,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:13)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:13)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -894.35,
+    -885.65,
+    33.9,
+    42.6,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:14)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:14)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -894.25,
+    -885.75,
+    91.5,
+    100.0,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:14)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:14)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -894.35,
+    -885.65,
+    91.4,
+    100.1,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:15)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:15)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -706.75,
+    -698.25,
+    34.0,
+    42.5,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:15)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:15)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -706.85,
+    -698.15,
+    33.9,
+    42.6,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:16)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:16)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -706.75,
+    -698.25,
+    91.5,
+    100.0,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:16)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:16)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -706.85,
+    -698.15,
+    91.4,
+    100.1,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:17)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:17)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -519.25,
+    -510.75,
+    34.0,
+    42.5,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:17)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:17)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -519.35,
+    -510.65,
+    33.9,
+    42.6,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_GCOV/CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:18)": {
+   "name": "CB5-20_RX05_TOP (U5_WHEEL_F:1/U5_GCOV:1/CB5-20_RX05_TOP:18)",
+   "unit": "U5_WHEEL_F",
+   "component": "CB5-20_RX05_TOP",
+   "bbox": [
+    -519.25,
+    -510.75,
+    91.5,
+    100.0,
+    458.0,
+    483.0
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U5_GCOV/STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:18)": {
+   "name": "STEP대기_NFPS-M5-1_RX05 (U5_WHEEL_F:1/U5_GCOV:1/STEP대기_NFPS-M5-1_RX05:18)",
+   "unit": "U5_WHEEL_F",
+   "component": "STEP대기_NFPS-M5-1_RX05",
+   "bbox": [
+    -519.35,
+    -510.65,
+    91.4,
+    100.1,
+    464.0,
+    468.0
+   ],
+   "volume": 127.816,
+   "mass": 1.014,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": "NFPS-M5-1"
+  },
+  "U5_WHEEL_F/P_M03_IDLER_SPACER": {
+   "name": "P_M03_IDLER_SPACER",
+   "unit": "U5_WHEEL_F",
+   "component": "U5_WHEEL_F",
+   "bbox": [
+    -397.0,
+    -383.0,
+    94.0,
+    97.0,
+    383.0,
+    397.0
+   ],
+   "volume": 226.195,
+   "mass": 1.794,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": ""
+  },
+  "U5_CAR/CB5-16_M03_ARM_3": {
+   "name": "CB5-16_M03_ARM_3",
+   "unit": "U5_WHEEL_F",
+   "component": "U5_CAR",
+   "bbox": [
+    -1944.25,
+    -1935.75,
+    83.75,
+    92.25,
+    409.0,
+    430.0
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U5_CAR/CB5-16_M03_ARM_4": {
+   "name": "CB5-16_M03_ARM_4",
+   "unit": "U5_WHEEL_F",
+   "component": "U5_CAR",
+   "bbox": [
+    -1924.25,
+    -1915.75,
+    83.75,
+    92.25,
+    409.0,
+    430.0
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U5_CAR/CB5-16_M03_ARM_5": {
+   "name": "CB5-16_M03_ARM_5",
+   "unit": "U5_WHEEL_F",
+   "component": "U5_CAR",
+   "bbox": [
+    -1944.25,
+    -1935.75,
+    210.75,
+    219.25,
+    834.0,
+    855.0
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U5_CAR/CB5-16_M03_ARM_6": {
+   "name": "CB5-16_M03_ARM_6",
+   "unit": "U5_WHEEL_F",
+   "component": "U5_CAR",
+   "bbox": [
+    -1944.25,
+    -1935.75,
+    253.75,
+    262.25,
+    834.0,
+    855.0
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U2_TABLE/CB5-12_M03_3": {
+   "name": "CB5-12_M03_3",
+   "unit": "U2_TABLE",
+   "component": "U2_FLAP",
+   "bbox": [
+    1091.0,
+    1108.0,
+    -339.25,
+    -330.75,
+    -32.25,
+    -23.75
+   ],
+   "volume": 476.463,
+   "mass": 3.74,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-12"
+  },
+  "U5_LIFT/CB6-20_M03_LIFT_TOP": {
+   "name": "CB6-20_M03_LIFT_TOP",
+   "unit": "U5_LIFT",
+   "component": "U5_LIFT",
+   "bbox": [
+    -1964.0,
+    -1954.0,
+    67.0,
+    77.0,
+    150.0,
+    176.0
+   ],
+   "volume": 956.513,
+   "mass": 7.509,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB6-20"
+  },
+  "U5_LIFT/CB6-20_M03_LIFT_TOP (U5_LIFT:1/CB6-20_M03_LIFT_TOP:2)": {
+   "name": "CB6-20_M03_LIFT_TOP (U5_LIFT:1/CB6-20_M03_LIFT_TOP:2)",
+   "unit": "U5_LIFT",
+   "component": "U5_LIFT",
+   "bbox": [
+    -1886.0,
+    -1876.0,
+    67.0,
+    77.0,
+    150.0,
+    176.0
+   ],
+   "volume": 956.513,
+   "mass": 7.509,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB6-20"
+  },
+  "U5_LIFT/CB6-20_M03_LIFT_TOP (U5_LIFT:1/CB6-20_M03_LIFT_TOP:3)": {
+   "name": "CB6-20_M03_LIFT_TOP (U5_LIFT:1/CB6-20_M03_LIFT_TOP:3)",
+   "unit": "U5_LIFT",
+   "component": "U5_LIFT",
+   "bbox": [
+    -1964.0,
+    -1954.0,
+    41.0,
+    51.0,
+    150.0,
+    176.0
+   ],
+   "volume": 956.513,
+   "mass": 7.509,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB6-20"
+  },
+  "U5_LIFT/CB6-20_M03_LIFT_TOP (U5_LIFT:1/CB6-20_M03_LIFT_TOP:4)": {
+   "name": "CB6-20_M03_LIFT_TOP (U5_LIFT:1/CB6-20_M03_LIFT_TOP:4)",
+   "unit": "U5_LIFT",
+   "component": "U5_LIFT",
+   "bbox": [
+    -1886.0,
+    -1876.0,
+    41.0,
+    51.0,
+    150.0,
+    176.0
+   ],
+   "volume": 956.513,
+   "mass": 7.509,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB6-20"
+  },
+  "U1_FRAME/CB5-16_M07K_NZ (U1_FRAME:1/CB5-16_M07K_NZ:30)": {
+   "name": "CB5-16_M07K_NZ (U1_FRAME:1/CB5-16_M07K_NZ:30)",
+   "unit": "U1_FRAME",
+   "component": "U1_FRAME",
+   "bbox": [
+    1300.75,
+    1309.25,
+    62.75,
+    71.25,
+    -260.0,
+    -239.0
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U1_FRAME/CB5-16_M07K_NZ (U1_FRAME:1/CB5-16_M07K_NZ:31)": {
+   "name": "CB5-16_M07K_NZ (U1_FRAME:1/CB5-16_M07K_NZ:31)",
+   "unit": "U1_FRAME",
+   "component": "U1_FRAME",
+   "bbox": [
+    1300.75,
+    1309.25,
+    62.75,
+    71.25,
+    -341.0,
+    -320.0
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/CB5-16_M08_PX_DP2 (U8_PNEU:1/CB5-16_M08_PX_DP2:10)": {
+   "name": "CB5-16_M08_PX_DP2 (U8_PNEU:1/CB5-16_M08_PX_DP2:10)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1195.0,
+    1216.0,
+    45.75,
+    54.25,
+    455.75,
+    464.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/CB5-16_M08_PX_DP2 (U8_PNEU:1/CB5-16_M08_PX_DP2:9)": {
+   "name": "CB5-16_M08_PX_DP2 (U8_PNEU:1/CB5-16_M08_PX_DP2:9)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1195.0,
+    1216.0,
+    45.75,
+    54.25,
+    415.75,
+    424.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/CB5-16_M08_PX_HMI": {
+   "name": "CB5-16_M08_PX_HMI",
+   "unit": "U8_PNEU",
+   "component": "CB5-16_M08_PX_HMI",
+   "bbox": [
+    1155.0,
+    1176.0,
+    -433.25,
+    -424.75,
+    415.75,
+    424.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/CB5-16_M08_PX_HMI (U8_PNEU:1/CB5-16_M08_PX_HMI:2)": {
+   "name": "CB5-16_M08_PX_HMI (U8_PNEU:1/CB5-16_M08_PX_HMI:2)",
+   "unit": "U8_PNEU",
+   "component": "CB5-16_M08_PX_HMI",
+   "bbox": [
+    1155.0,
+    1176.0,
+    -433.25,
+    -424.75,
+    455.75,
+    464.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/CB5-16_M08_PX_HMI (U8_PNEU:1/CB5-16_M08_PX_HMI:3)": {
+   "name": "CB5-16_M08_PX_HMI (U8_PNEU:1/CB5-16_M08_PX_HMI:3)",
+   "unit": "U8_PNEU",
+   "component": "CB5-16_M08_PX_HMI",
+   "bbox": [
+    1155.0,
+    1176.0,
+    -413.25,
+    -404.75,
+    415.75,
+    424.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/CB5-16_M08_PX_HMI (U8_PNEU:1/CB5-16_M08_PX_HMI:4)": {
+   "name": "CB5-16_M08_PX_HMI (U8_PNEU:1/CB5-16_M08_PX_HMI:4)",
+   "unit": "U8_PNEU",
+   "component": "CB5-16_M08_PX_HMI",
+   "bbox": [
+    1155.0,
+    1176.0,
+    -413.25,
+    -404.75,
+    455.75,
+    464.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/CB5-16_M08_PY (U8_PNEU:1/CB5-16_M08_PY:3)": {
+   "name": "CB5-16_M08_PY (U8_PNEU:1/CB5-16_M08_PY:3)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1226.75,
+    1235.25,
+    99.0,
+    120.0,
+    407.75,
+    416.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/CB5-16_M08_PY (U8_PNEU:1/CB5-16_M08_PY:46)": {
+   "name": "CB5-16_M08_PY (U8_PNEU:1/CB5-16_M08_PY:46)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1226.75,
+    1235.25,
+    99.0,
+    120.0,
+    463.75,
+    472.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U2_TABLE/CB5-20_DP2 (U2_TABLE:1/U2_FLAP_MOUNT:1/CB5-20_DP2:11)": {
+   "name": "CB5-20_DP2 (U2_TABLE:1/U2_FLAP_MOUNT:1/CB5-20_DP2:11)",
+   "unit": "U2_TABLE",
+   "component": "U2_FLAP_MOUNT",
+   "bbox": [
+    1133.75,
+    1142.25,
+    -1128.0,
+    -1103.0,
+    -50.25,
+    -41.75
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U2_TABLE/CB5-20_RX12C1_UPSTOP": {
+   "name": "CB5-20_RX12C1_UPSTOP",
+   "unit": "U2_TABLE",
+   "component": "U2_FLAP_MOUNT",
+   "bbox": [
+    1123.75,
+    1132.25,
+    -1124.25,
+    -1115.75,
+    -48.12,
+    -23.12
+   ],
+   "volume": 633.542,
+   "mass": 4.973,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-20"
+  },
+  "U1_FRAME/HNTT8-5_M07K_PZ_PY (U1_FRAME:1/HNTT8-5_M07K_PZ_PY:19)": {
+   "name": "HNTT8-5_M07K_PZ_PY (U1_FRAME:1/HNTT8-5_M07K_PZ_PY:19)",
+   "unit": "U1_FRAME",
+   "component": "U1_FRAME",
+   "bbox": [
+    1296.5,
+    1313.5,
+    58.5,
+    75.5,
+    -261.5,
+    -252.5
+   ],
+   "volume": 1895.989,
+   "mass": 14.884,
+   "material": "Steel",
+   "bolt": false,
+   "spec": ""
+  },
+  "U1_FRAME/HNTT8-5_M07K_PZ_PY (U1_FRAME:1/HNTT8-5_M07K_PZ_PY:20)": {
+   "name": "HNTT8-5_M07K_PZ_PY (U1_FRAME:1/HNTT8-5_M07K_PZ_PY:20)",
+   "unit": "U1_FRAME",
+   "component": "U1_FRAME",
+   "bbox": [
+    1296.5,
+    1313.5,
+    58.5,
+    75.5,
+    -327.5,
+    -318.5
+   ],
+   "volume": 1895.989,
+   "mass": 14.884,
+   "material": "Steel",
+   "bolt": false,
+   "spec": ""
+  },
+  "U8_PNEU/HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:3)": {
+   "name": "HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:3)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1167.5,
+    1176.5,
+    -417.5,
+    -400.5,
+    411.5,
+    428.5
+   ],
+   "volume": 1895.989,
+   "mass": 14.884,
+   "material": "Steel",
+   "bolt": false,
+   "spec": ""
+  },
+  "U8_PNEU/HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:4)": {
+   "name": "HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:4)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1167.5,
+    1176.5,
+    -417.5,
+    -400.5,
+    451.5,
+    468.5
+   ],
+   "volume": 1895.989,
+   "mass": 14.884,
+   "material": "Steel",
+   "bolt": false,
+   "spec": ""
+  },
+  "U8_PNEU/HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:5)": {
+   "name": "HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:5)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1193.5,
+    1202.5,
+    41.5,
+    58.5,
+    411.5,
+    428.5
+   ],
+   "volume": 1895.989,
+   "mass": 14.884,
+   "material": "Steel",
+   "bolt": false,
+   "spec": ""
+  },
+  "U8_PNEU/HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:6)": {
+   "name": "HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:6)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1193.5,
+    1202.5,
+    41.5,
+    58.5,
+    451.5,
+    468.5
+   ],
+   "volume": 1895.989,
+   "mass": 14.884,
+   "material": "Steel",
+   "bolt": false,
+   "spec": ""
+  },
+  "U2_TABLE/P_RX12C1_GS_LUG_O": {
+   "name": "P_RX12C1_GS_LUG_O",
+   "unit": "U2_TABLE",
+   "component": "U2_FLAP",
+   "bbox": [
+    1040.0,
+    1080.0,
+    -1260.0,
+    -1254.0,
+    -63.0,
+    -13.0
+   ],
+   "volume": 11177.688,
+   "mass": 88.639,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": ""
+  },
+  "U2_TABLE/P_RX12C1_GS_SPC_BLK": {
+   "name": "P_RX12C1_GS_SPC_BLK",
+   "unit": "U2_TABLE",
+   "component": "U2_FLAP",
+   "bbox": [
+    1040.0,
+    1080.0,
+    -1254.0,
+    -1230.0,
+    -35.0,
+    -13.0
+   ],
+   "volume": 19037.124,
+   "mass": 51.019,
+   "material": "A5052",
+   "bolt": false,
+   "spec": ""
+  },
+  "U2_TABLE/P_RXDC02_GS_SPACER_PO": {
+   "name": "P_RXDC02_GS_SPACER_PO",
+   "unit": "U2_TABLE",
+   "component": "U2_FLAP",
+   "bbox": [
+    1048.0,
+    1062.0,
+    -1254.0,
+    -1247.0,
+    -55.0,
+    -41.0
+   ],
+   "volume": 707.895,
+   "mass": 5.614,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": ""
+  },
+  "U2_TABLE/STEP대기_CB5-45_DP6": {
+   "name": "STEP대기_CB5-45_DP6",
+   "unit": "U2_TABLE",
+   "component": "STEP대기_CB5-45_DP6",
+   "bbox": [
+    1043.75,
+    1052.25,
+    -1265.0,
+    -1215.0,
+    -32.25,
+    -23.75
+   ],
+   "volume": 1124.416,
+   "mass": 8.827,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-45"
+  },
+  "U2_TABLE/STEP대기_CB5-45_DP6 (U2_TABLE:1/U2_FLAP:1/STEP대기_CB5-45_DP6:2)": {
+   "name": "STEP대기_CB5-45_DP6 (U2_TABLE:1/U2_FLAP:1/STEP대기_CB5-45_DP6:2)",
+   "unit": "U2_TABLE",
+   "component": "STEP대기_CB5-45_DP6",
+   "bbox": [
+    1067.75,
+    1076.25,
+    -1265.0,
+    -1215.0,
+    -32.25,
+    -23.75
+   ],
+   "volume": 1124.416,
+   "mass": 8.827,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-45"
+  },
+  "U2_TABLE/STEP대기_MSTH5-45_DP6": {
+   "name": "STEP대기_MSTH5-45_DP6",
+   "unit": "U2_TABLE",
+   "component": "STEP대기_MSTH5-45_DP6",
+   "bbox": [
+    1043.5,
+    1048.5,
+    -1260.0,
+    -1215.0,
+    -21.5,
+    -16.5
+   ],
+   "volume": 883.573,
+   "mass": 6.918,
+   "material": "SUJ2",
+   "bolt": false,
+   "spec": ""
+  },
+  "U2_TABLE/STEP대기_MSTH5-45_DP6 (U2_TABLE:1/U2_FLAP:1/STEP대기_MSTH5-45_DP6:2)": {
+   "name": "STEP대기_MSTH5-45_DP6 (U2_TABLE:1/U2_FLAP:1/STEP대기_MSTH5-45_DP6:2)",
+   "unit": "U2_TABLE",
+   "component": "STEP대기_MSTH5-45_DP6",
+   "bbox": [
+    1071.5,
+    1076.5,
+    -1260.0,
+    -1215.0,
+    -21.5,
+    -16.5
+   ],
+   "volume": 883.573,
+   "mass": 6.918,
+   "material": "SUJ2",
+   "bolt": false,
+   "spec": ""
+  },
+  "U8_PNEU/CB5-16_M08_PX_DP2 (U8_PNEU:1/CB5-16_M08_PX_DP2:11)": {
+   "name": "CB5-16_M08_PX_DP2 (U8_PNEU:1/CB5-16_M08_PX_DP2:11)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1195.0,
+    1216.0,
+    79.75,
+    88.25,
+    415.75,
+    424.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/CB5-16_M08_PX_DP2 (U8_PNEU:1/CB5-16_M08_PX_DP2:12)": {
+   "name": "CB5-16_M08_PX_DP2 (U8_PNEU:1/CB5-16_M08_PX_DP2:12)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1195.0,
+    1216.0,
+    79.75,
+    88.25,
+    455.75,
+    464.25
+   ],
+   "volume": 555.003,
+   "mass": 4.357,
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "CB5-16"
+  },
+  "U8_PNEU/HFC8-4080-B_M04_S (U8_PNEU:1/HFC8-4080-B_M04_S:11)": {
+   "name": "HFC8-4080-B_M04_S (U8_PNEU:1/HFC8-4080-B_M04_S:11)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1165.0,
+    1205.0,
+    -455.0,
+    -444.0,
+    400.0,
+    480.0
+   ],
+   "volume": 6346.218,
+   "mass": 8.187,
+   "material": "Default",
+   "bolt": false,
+   "spec": ""
+  },
+  "U8_PNEU/HFS8-4080-562_M08_HMI": {
+   "name": "HFS8-4080-562_M08_HMI",
+   "unit": "U8_PNEU",
+   "component": "HFS8-4080-562_M08_HMI",
+   "bbox": [
+    1165.0,
+    1205.0,
+    -452.0,
+    110.0,
+    400.0,
+    480.0
+   ],
+   "volume": 626735.043,
+   "mass": 1692.185,
+   "material": "Aluminum",
+   "bolt": false,
+   "spec": ""
+  },
+  "U8_PNEU/HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:7)": {
+   "name": "HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:7)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1193.5,
+    1202.5,
+    75.5,
+    92.5,
+    411.5,
+    428.5
+   ],
+   "volume": 1895.989,
+   "mass": 14.884,
+   "material": "Steel",
+   "bolt": false,
+   "spec": ""
+  },
+  "U8_PNEU/HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:8)": {
+   "name": "HNTT8-5_M08_NX_PY_HMI (U8_PNEU:1/HNTT8-5_M08_NX_PY_HMI:8)",
+   "unit": "U8_PNEU",
+   "component": "U8_PNEU",
+   "bbox": [
+    1193.5,
+    1202.5,
+    75.5,
+    92.5,
+    451.5,
+    468.5
+   ],
+   "volume": 1895.989,
+   "mass": 14.884,
+   "material": "Steel",
+   "bolt": false,
+   "spec": ""
+  },
+  "U8_PNEU/P_M08_HMI_LBRK_RT_SM": {
+   "name": "P_M08_HMI_LBRK_RT_SM",
+   "unit": "U8_PNEU",
+   "component": "P_M08_HMI_LBRK_RT_SM",
+   "bbox": [
+    1205.0,
+    1250.0,
+    35.0,
+    110.0,
+    400.0,
+    480.0
+   ],
+   "volume": 52010.542,
+   "mass": 412.444,
+   "material": "SUS304",
+   "bolt": false,
+   "spec": ""
   }
  }
 }
