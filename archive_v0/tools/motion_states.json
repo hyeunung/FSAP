@@ -1,0 +1,1493 @@
+{
+ "doc": "3D_Modeling/FSAP_v0.8.0.sc",
+ "note": "준비부 2026-10-30. 동작 연구별 상태 -> 단계 표. 값은 임시(자료대기 D-01~D-07, D-10, D-13). 다시 만들기: tools/gen_motion_prep.py | T06 모델링부 2026-10-31(v0.5.0): 사이클 3개 ④ 이음매 뒤에 ④-0~④-7(43단계) 넣음, SCRAP -> SEAM·TAIL, J_T06_KNIFE 추가. 다시 만들기: tools/gen_t06_mech.py | T07 모델링부 2026-10-31(v0.6.0): 고정 가드틀 T07(BASE 아래, 새 조인트 0, 동작 연구 변경 0), 검사 상자 t07_zones | T09 모델링부 2026-11-01(v0.6.12): 칼 묶음 안내를 LHFR16+축에서 미니어처 LM 가이드 SSE2BZ12-120(레일 T06, 블록 T06_KNIFE)로, 실린더·로드 (108,-7.5)->(24,-89.5). J_T06_KNIFE 이름·한계 -30~0·flip·직선 Z·원점(72,-7.5,57, 점 스냅) 그대로(원점을 옮기려면 조인트를 다시 만들어야 하고, 그러면 8개 동작 연구의 키가 옛 id로 남아 끊김), 동작 연구 변경 0. 다시 만들기: tools/gen_t09_mech.py(+모서리는 mech_T09_model.md) | T09 수정 1회차 2026-11-01(v0.6.13): J_T06_KNIFE를 지우고 같은 이름·한계 -30~0·flip·직선 Z로 원점 (24,-62.5,45)에 다시 만듦(id 859 -> 2271), 8개 동작 연구 키를 같은 값으로 다시 넣음(스크립트 tools/out/mech_T09/r1/joint_fix.json). 행정·상태 변경 0 | 2026-11-01(v0.7.1): T12 옆·뒤 커버를 뺌 — v0.6.15와 같은 형상(파일 그대로 복사), J_T12_DOOR·T12_정비문·t12_zones 없음(결정로그 V071-01) | 2026-11-01(v0.7.2): T07 고정 가드틀(형재 8·캡 4·스커트 판 3, BASE와 리지드)을 뺌 — 기구 동작과 무관한 외장. t07_zones 지움(결정로그 V072-01) | T18 모델링부 2026-11-02(v0.8.0): X·Y 볼나사 구동 유닛(T18_Y·T18_XN = MAT_X 리지드, T18_YN = MAT_Y, T18_X = BASE). 새 조인트 0·행정 그대로. 검사용 연구 S18_XY(21x21 래스터 441)·S18_Y(J_X 620, J_Y -860->40, 181)·S18_X(J_Y 40, J_X -620->620, 249) 추가. 다시 만들기: tools/gen_t18_mech.py + tools/out/mech_T18/model/stage_g_studies.json | T17 모델링부 2026-11-02(v0.8.5): 진공관 경로 상자 t17_routes(이젝터 ZH10DSA x2 BASE -> MAT_Y 이동). 새 조인트 0·행정·동작 연구 변경 0. 다시 만들기: tools/gen_t17_mech.py",
+ "reset": {
+  "study": "대기",
+  "step": 0
+ },
+ "coordinates": "바늘점 = 원점, 침판 윗면 = 매트 밑면 = Z 0, 가장자리 바깥 법선 +Y, 매트 몸 -Y, 봉제는 매트 윤곽 반시계(J_MAT_ROT 0 -> -360)",
+ "joints": {
+  "J_MAT_X": "BASE-MAT_X 직선 X, mm, 한계 -900~900",
+  "J_MAT_Y": "MAT_X-MAT_Y 직선 Y, mm, 한계 -900~900",
+  "J_MAT_ROT": "MAT_Y-MAT_ROT 회전 Z, 도, 한계 -360~0(T11, v0.6.15: 관 묶음 꼬임 한계. 사이클 끝마다 되감기, 한 방향 연속 회전 금지)",
+  "J_HEAD_ROT": "BASE-HEAD 회전 Z, 도, -180~180, 모든 연구에서 0",
+  "J_PRESSER": "HEAD-PRESSER 직선 Z, mm, 0 내림 ~ 10 들림",
+  "J_NEEDLE": "HEAD-NEEDLE 직선 Z, mm, 0 위 ~ -30 내림",
+  "J_T06_KNIFE": "T06-T06_KNIFE 직선 Z, mm, 0 올림(대기·스프링) ~ -30 내림(절단·공기), 한계 -30~0 (v0.6.12: 안내 = LM 가이드 SSE2BZ12-120, 구동 = CJ2B16-30SZ 축 (24,-89.5); v0.6.13: 원점 (24,-62.5,45))"
+ },
+ "standby": {
+  "x": 0.0,
+  "y": -700.0,
+  "rot": 0.0,
+  "head": 0.0,
+  "presser": 10.0,
+  "needle": 0.0,
+  "knife": 0.0
+ },
+ "temp_values": {
+  "T_MAT": 10.0,
+  "TAPE_T": 1.0,
+  "TAPE_W": 10.0,
+  "SCRAP_L": 30.0,
+  "RC": 30.0,
+  "RCC": 10.0,
+  "G_W": 20.0,
+  "G_D": 100.0,
+  "STANDBY_GAP": 100.0,
+  "PRESSER_LIFT": 10.0,
+  "NEEDLE_DOWN": -30.0,
+  "DS": 20.0,
+  "DTH": 5.0,
+  "SHARP_R": 10.0
+ },
+ "mats": {
+  "LARGE": {
+   "L": 1200.0,
+   "W": 1200.0,
+   "label": "가장 큰 매트"
+  },
+  "SMALL": {
+   "L": 300.0,
+   "W": 200.0,
+   "label": "가장 작은 매트"
+  },
+  "GROOVE": {
+   "L": 1200.0,
+   "W": 1200.0,
+   "label": "가장 좁은 홈 매트"
+  }
+ },
+ "check_rule": "motion.interference: occurrences = 그 연구의 mat_occurrences(+움직이는 기구), against = 피해야 할 것. 다른 매트는 넣지 않는다(셋이 같은 자리에 겹쳐 있음, 정상 겹침). 매트 컴포넌트가 사슬로 중첩돼 있어(MAT_LARGE > _BOUND > _SEAM > MAT_SMALL > ... > MAT_GROOVE_SEAM) occurrence 단위 검사는 하위 매트 바디를 위 occurrence 이름으로 보고한다 -> 매트 판정은 바디 단위 inspect.clearance(그 매트 4바디만)로 한다(T06 모델링부 확인). SEAM(이음매 겹 층)은 사이클 연구의 ④-1a부터, TAIL(절단 꼬리)은 ④-6부터 유효, SCRAP은 없다(v0.5.0에서 지움). 상태_* 연구에서는 SEAM·TAIL을 빼고 본다. SEAM ↔ 같은 매트 BOUND 겹침 0(T06-X01). 바늘 <-> 매트·BOUND·SEAM 겹침은 봉제 기능(바늘이 재료를 뚫음). 사이클 연구는 budget_s를 주어야 끝까지 본다(기본 예산은 70~110 표본에서 끊김), truncated를 확인",
+ "studies": {
+  "사이클_큰매트": {
+   "mat_occurrences": [
+    "MAT_LARGE",
+    "MAT_LARGE_BOUND",
+    "MAT_LARGE_SEAM"
+   ],
+   "steps": 583,
+   "states": [
+    {
+     "state": "0 대기",
+     "from_step": 0,
+     "to_step": 0
+    },
+    {
+     "state": "① 로딩",
+     "from_step": 1,
+     "to_step": 1
+    },
+    {
+     "state": "② 시작점 찾기",
+     "from_step": 6,
+     "to_step": 6
+    },
+    {
+     "state": "② 바인더 물림",
+     "from_step": 7,
+     "to_step": 7
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 8,
+     "to_step": 37
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 38,
+     "to_step": 110
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 111,
+     "to_step": 168
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 169,
+     "to_step": 241
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 242,
+     "to_step": 299
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 300,
+     "to_step": 372
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 373,
+     "to_step": 430
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 431,
+     "to_step": 503
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 504,
+     "to_step": 533
+    },
+    {
+     "state": "④ 시작·끝 이음매(겹쳐 박기 시작 자세)",
+     "from_step": 534,
+     "to_step": 534
+    },
+    {
+     "state": "④-0 노루발 들기(겹 두께, J_PRESSER 0->2)",
+     "from_step": 535,
+     "to_step": 535
+    },
+    {
+     "state": "④-1a 가장자리 따라가기 목표 -1(J_MAT_Y Y4->Y4-1)",
+     "from_step": 536,
+     "to_step": 536
+    },
+    {
+     "state": "④-1 겹쳐 박기 L 30(J_MAT_X 0->30)",
+     "from_step": 537,
+     "to_step": 542
+    },
+    {
+     "state": "④-2 바늘 위·노루발 10, 헤드 실 절단(D-10)",
+     "from_step": 543,
+     "to_step": 543
+    },
+    {
+     "state": "④-3 끌어내기 D 30(J_MAT_X 30->60)",
+     "from_step": 544,
+     "to_step": 549
+    },
+    {
+     "state": "④-4 물러남 Δ 20(J_MAT_Y ->Y4-21)",
+     "from_step": 550,
+     "to_step": 553
+    },
+    {
+     "state": "④-5 T05 패드 P_hold(조인트 변화 없음)",
+     "from_step": 554,
+     "to_step": 554
+    },
+    {
+     "state": "④-6 칼 내림·절단(J_T06_KNIFE 0->-30)",
+     "from_step": 555,
+     "to_step": 560
+    },
+    {
+     "state": "④-7 칼 올림(J_T06_KNIFE -30->0)",
+     "from_step": 561,
+     "to_step": 566
+    },
+    {
+     "state": "④ X 되돌림(J_MAT_X 60->0, J_MAT_Y Y4-21, 옛 ④ 테이프·실 절단 자리)",
+     "from_step": 567,
+     "to_step": 578
+    },
+    {
+     "state": "⑤ 배출",
+     "from_step": 583,
+     "to_step": 583
+    }
+   ],
+   "joint_extent": {
+    "J_MAT_X": [
+     -570.0,
+     570.0
+    ],
+    "J_MAT_Y": [
+     -836.1,
+     -600.0
+    ],
+    "J_MAT_ROT": [
+     -360.0,
+     0.0
+    ],
+    "J_T06_KNIFE": [
+     -30.0,
+     0.0
+    ]
+   },
+   "bodies": [
+    "MAT_LARGE",
+    "MAT_LARGE_BOUND",
+    "MAT_LARGE_SEAM",
+    "MAT_LARGE_TAIL"
+   ],
+   "valid_from": {
+    "MAT_LARGE_SEAM": 536,
+    "MAT_LARGE_TAIL": 555
+   },
+   "y4": -600.0
+  },
+  "사이클_작은매트": {
+   "mat_occurrences": [
+    "MAT_SMALL",
+    "MAT_SMALL_BOUND",
+    "MAT_SMALL_SEAM"
+   ],
+   "steps": 298,
+   "states": [
+    {
+     "state": "0 대기",
+     "from_step": 0,
+     "to_step": 0
+    },
+    {
+     "state": "① 로딩",
+     "from_step": 1,
+     "to_step": 1
+    },
+    {
+     "state": "② 시작점 찾기",
+     "from_step": 31,
+     "to_step": 31
+    },
+    {
+     "state": "② 바인더 물림",
+     "from_step": 32,
+     "to_step": 32
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 33,
+     "to_step": 39
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 40,
+     "to_step": 76
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 77,
+     "to_step": 84
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 85,
+     "to_step": 121
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 122,
+     "to_step": 134
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 135,
+     "to_step": 171
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 172,
+     "to_step": 179
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 180,
+     "to_step": 216
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 217,
+     "to_step": 223
+    },
+    {
+     "state": "④ 시작·끝 이음매(겹쳐 박기 시작 자세)",
+     "from_step": 224,
+     "to_step": 224
+    },
+    {
+     "state": "④-0 노루발 들기(겹 두께, J_PRESSER 0->2)",
+     "from_step": 225,
+     "to_step": 225
+    },
+    {
+     "state": "④-1a 가장자리 따라가기 목표 -1(J_MAT_Y Y4->Y4-1)",
+     "from_step": 226,
+     "to_step": 226
+    },
+    {
+     "state": "④-1 겹쳐 박기 L 30(J_MAT_X 0->30)",
+     "from_step": 227,
+     "to_step": 232
+    },
+    {
+     "state": "④-2 바늘 위·노루발 10, 헤드 실 절단(D-10)",
+     "from_step": 233,
+     "to_step": 233
+    },
+    {
+     "state": "④-3 끌어내기 D 30(J_MAT_X 30->60)",
+     "from_step": 234,
+     "to_step": 239
+    },
+    {
+     "state": "④-4 물러남 Δ 20(J_MAT_Y ->Y4-21)",
+     "from_step": 240,
+     "to_step": 243
+    },
+    {
+     "state": "④-5 T05 패드 P_hold(조인트 변화 없음)",
+     "from_step": 244,
+     "to_step": 244
+    },
+    {
+     "state": "④-6 칼 내림·절단(J_T06_KNIFE 0->-30)",
+     "from_step": 245,
+     "to_step": 250
+    },
+    {
+     "state": "④-7 칼 올림(J_T06_KNIFE -30->0)",
+     "from_step": 251,
+     "to_step": 256
+    },
+    {
+     "state": "④ X 되돌림(J_MAT_X 60->0, J_MAT_Y Y4-21, 옛 ④ 테이프·실 절단 자리)",
+     "from_step": 257,
+     "to_step": 268
+    },
+    {
+     "state": "⑤ 배출",
+     "from_step": 298,
+     "to_step": 298
+    }
+   ],
+   "joint_extent": {
+    "J_MAT_X": [
+     -120.0,
+     120.0
+    ],
+    "J_MAT_Y": [
+     -700.0,
+     -100.0
+    ],
+    "J_MAT_ROT": [
+     -360.0,
+     0.0
+    ],
+    "J_T06_KNIFE": [
+     -30.0,
+     0.0
+    ]
+   },
+   "bodies": [
+    "MAT_SMALL",
+    "MAT_SMALL_BOUND",
+    "MAT_SMALL_SEAM",
+    "MAT_SMALL_TAIL"
+   ],
+   "valid_from": {
+    "MAT_SMALL_SEAM": 226,
+    "MAT_SMALL_TAIL": 245
+   },
+   "y4": -100.0
+  },
+  "사이클_홈매트": {
+   "mat_occurrences": [
+    "MAT_GROOVE",
+    "MAT_GROOVE_BOUND",
+    "MAT_GROOVE_SEAM"
+   ],
+   "steps": 1039,
+   "states": [
+    {
+     "state": "0 대기",
+     "from_step": 0,
+     "to_step": 0
+    },
+    {
+     "state": "① 로딩",
+     "from_step": 1,
+     "to_step": 1
+    },
+    {
+     "state": "② 시작점 찾기",
+     "from_step": 6,
+     "to_step": 6
+    },
+    {
+     "state": "② 바인더 물림",
+     "from_step": 7,
+     "to_step": 7
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 8,
+     "to_step": 29
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 30,
+     "to_step": 102
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 103,
+     "to_step": 109
+    },
+    {
+     "state": "③ 오목 모서리",
+     "from_step": 110,
+     "to_step": 183
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 184,
+     "to_step": 191
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 192,
+     "to_step": 264
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 265,
+     "to_step": 315
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 316,
+     "to_step": 388
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 389,
+     "to_step": 417
+    },
+    {
+     "state": "③ 홈 입구",
+     "from_step": 418,
+     "to_step": 491
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 492,
+     "to_step": 498
+    },
+    {
+     "state": "③ 홈 바닥 꺾임",
+     "from_step": 499,
+     "to_step": 644
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 645,
+     "to_step": 651
+    },
+    {
+     "state": "③ 홈 입구",
+     "from_step": 652,
+     "to_step": 725
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 726,
+     "to_step": 755
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 756,
+     "to_step": 828
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 829,
+     "to_step": 886
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 887,
+     "to_step": 959
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 960,
+     "to_step": 989
+    },
+    {
+     "state": "④ 시작·끝 이음매(겹쳐 박기 시작 자세)",
+     "from_step": 990,
+     "to_step": 990
+    },
+    {
+     "state": "④-0 노루발 들기(겹 두께, J_PRESSER 0->2)",
+     "from_step": 991,
+     "to_step": 991
+    },
+    {
+     "state": "④-1a 가장자리 따라가기 목표 -1(J_MAT_Y Y4->Y4-1)",
+     "from_step": 992,
+     "to_step": 992
+    },
+    {
+     "state": "④-1 겹쳐 박기 L 30(J_MAT_X 0->30)",
+     "from_step": 993,
+     "to_step": 998
+    },
+    {
+     "state": "④-2 바늘 위·노루발 10, 헤드 실 절단(D-10)",
+     "from_step": 999,
+     "to_step": 999
+    },
+    {
+     "state": "④-3 끌어내기 D 30(J_MAT_X 30->60)",
+     "from_step": 1000,
+     "to_step": 1005
+    },
+    {
+     "state": "④-4 물러남 Δ 20(J_MAT_Y ->Y4-21)",
+     "from_step": 1006,
+     "to_step": 1009
+    },
+    {
+     "state": "④-5 T05 패드 P_hold(조인트 변화 없음)",
+     "from_step": 1010,
+     "to_step": 1010
+    },
+    {
+     "state": "④-6 칼 내림·절단(J_T06_KNIFE 0->-30)",
+     "from_step": 1011,
+     "to_step": 1016
+    },
+    {
+     "state": "④-7 칼 올림(J_T06_KNIFE -30->0)",
+     "from_step": 1017,
+     "to_step": 1022
+    },
+    {
+     "state": "④ X 되돌림(J_MAT_X 60->0, J_MAT_Y Y4-21, 옛 ④ 테이프·실 절단 자리)",
+     "from_step": 1023,
+     "to_step": 1034
+    },
+    {
+     "state": "⑤ 배출",
+     "from_step": 1039,
+     "to_step": 1039
+    }
+   ],
+   "joint_extent": {
+    "J_MAT_X": [
+     -600.0,
+     600.0
+    ],
+    "J_MAT_Y": [
+     -836.1,
+     10.0
+    ],
+    "J_MAT_ROT": [
+     -360.0,
+     0.0
+    ],
+    "J_T06_KNIFE": [
+     -30.0,
+     0.0
+    ]
+   },
+   "bodies": [
+    "MAT_GROOVE",
+    "MAT_GROOVE_BOUND",
+    "MAT_GROOVE_SEAM",
+    "MAT_GROOVE_TAIL"
+   ],
+   "valid_from": {
+    "MAT_GROOVE_SEAM": 992,
+    "MAT_GROOVE_TAIL": 1011
+   },
+   "y4": -600.0
+  },
+  "상태_홈매트_홈": {
+   "mat_occurrences": [
+    "MAT_GROOVE",
+    "MAT_GROOVE_BOUND",
+    "MAT_GROOVE_SEAM"
+   ],
+   "steps": 461,
+   "states": [
+    {
+     "state": "③ 직선",
+     "from_step": 0,
+     "to_step": 0
+    },
+    {
+     "state": "③ 홈 입구",
+     "from_step": 1,
+     "to_step": 92
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 93,
+     "to_step": 139
+    },
+    {
+     "state": "③ 홈 바닥 꺾임",
+     "from_step": 140,
+     "to_step": 321
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 322,
+     "to_step": 368
+    },
+    {
+     "state": "③ 홈 입구",
+     "from_step": 369,
+     "to_step": 460
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 461,
+     "to_step": 461
+    }
+   ],
+   "joint_extent": {
+    "J_MAT_X": [
+     -600.1,
+     600.1
+    ],
+    "J_MAT_Y": [
+     -600.0,
+     10.0
+    ],
+    "J_MAT_ROT": [
+     -270.0,
+     -90.0
+    ]
+   },
+   "bodies": [
+    "MAT_GROOVE",
+    "MAT_GROOVE_BOUND",
+    "MAT_GROOVE_SEAM",
+    "MAT_GROOVE_TAIL"
+   ]
+  },
+  "상태_홈매트_오목모서리": {
+   "mat_occurrences": [
+    "MAT_GROOVE",
+    "MAT_GROOVE_BOUND",
+    "MAT_GROOVE_SEAM"
+   ],
+   "steps": 93,
+   "states": [
+    {
+     "state": "③ 직선",
+     "from_step": 0,
+     "to_step": 0
+    },
+    {
+     "state": "③ 오목 모서리",
+     "from_step": 1,
+     "to_step": 92
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 93,
+     "to_step": 93
+    }
+   ],
+   "joint_extent": {
+    "J_MAT_X": [
+     -460.0,
+     460.0
+    ],
+    "J_MAT_Y": [
+     -640.5,
+     -450.0
+    ],
+    "J_MAT_ROT": [
+     -90.0,
+     0.0
+    ]
+   },
+   "bodies": [
+    "MAT_GROOVE",
+    "MAT_GROOVE_BOUND",
+    "MAT_GROOVE_SEAM",
+    "MAT_GROOVE_TAIL"
+   ]
+  },
+  "상태_큰매트_볼록모서리": {
+   "mat_occurrences": [
+    "MAT_LARGE",
+    "MAT_LARGE_BOUND",
+    "MAT_LARGE_SEAM"
+   ],
+   "steps": 92,
+   "states": [
+    {
+     "state": "③ 직선",
+     "from_step": 0,
+     "to_step": 0
+    },
+    {
+     "state": "③ 볼록 모서리",
+     "from_step": 1,
+     "to_step": 91
+    },
+    {
+     "state": "③ 직선",
+     "from_step": 92,
+     "to_step": 92
+    }
+   ],
+   "joint_extent": {
+    "J_MAT_X": [
+     -570.0,
+     570.0
+    ],
+    "J_MAT_Y": [
+     -836.1,
+     -600.0
+    ],
+    "J_MAT_ROT": [
+     -90.0,
+     0.0
+    ]
+   },
+   "bodies": [
+    "MAT_LARGE",
+    "MAT_LARGE_BOUND",
+    "MAT_LARGE_SEAM",
+    "MAT_LARGE_TAIL"
+   ]
+  },
+  "S18_XY": {
+   "steps": 440,
+   "note": "T18 검사: J_MAT_X -620..620 21열 x J_MAT_Y -860..40 왕복 21점, ROT 0"
+  },
+  "S18_Y": {
+   "steps": 180,
+   "note": "T18 검사: J_MAT_X 620, J_MAT_Y -860->40(5 mm)"
+  },
+  "S18_X": {
+   "steps": 248,
+   "note": "T18 검사: J_MAT_Y 40, J_MAT_X -620->620(5 mm)"
+  }
+ },
+ "t11_routes": {
+  "note": "T11 모델링부 2026-11-01(v0.6.15). 링1·링2 실린더 공압관 TU0425 경로 상자(바디가 아님, E-10: 관·결속 밴드는 BOM만). 좌표는 세계 대기(회전 중심 (0,-700), mm, [x0,x1,y0,y1,z0,z1]). MAT_ROT 상자는 스파이더 1 틀(+Y = 90도) 값이고 스파이더 2·3은 회전 중심 Z축 둘레 +120·+240도 돌린 같은 자리(ring_copies). K_T11_F는 회전 대칭 원통. 규칙: 4개 연구 전 단계에서 다른 바디와 겹침 0(MAT_ROT 상자는 MAT_ROT에, MAT_Y 상자는 MAT_Y:1에 리지드로 묶어 검사). 검사 스크립트: tools/out/mech_T11_select/gen_sel.py와 같음(v0.6.14 확인: 4개 연구 모두 clear, truncated false). 관 길이(BOM): 스파이더당 R2 0.77 m + R1 0.54 m(꼬임 여유 10 포함), 3세트 약 3.9 m가 T11 구간이고 K_T11_T16 뒤는 T16. 결속 밴드: 스파이더 다리 Ø4 구멍 쌍 Y -400(R2 한 줄)·Y -560(R2+R1 두 줄) 2곳 ×3 = 6, Y판 Ø4.5 쌍 (±10,-590) 1, 합계 7(형번 미정, 자료대기). 제어 순서 제약(U-09): J_MAT_ROT 누적 -360~0, Y판 결속은 J_MAT_ROT -180에서 꼬이지 않게 조임(운전 꼬임 ±180).",
+  "ring_copies_deg": [
+   0,
+   120,
+   240
+  ],
+  "boxes": {
+   "K_T11_B2": {
+    "bbox": [
+     -3,
+     26.95,
+     -275,
+     -269,
+     -226,
+     -200
+    ],
+    "unit": "MAT_ROT",
+    "use": "R2 피팅 출구 → 위로 → +X 다리 안쪽(×3 회전)"
+   },
+   "K_T11_L2": {
+    "bbox": [
+     23,
+     26.95,
+     -598,
+     -269,
+     -206,
+     -200
+    ],
+    "unit": "MAT_ROT",
+    "use": "R2 관 다리 안쪽 길(×3)"
+   },
+   "K_T11_B1": {
+    "bbox": [
+     -3,
+     23,
+     -495,
+     -489,
+     -226,
+     -200
+    ],
+    "unit": "MAT_ROT",
+    "use": "R1 피팅 출구 → 위로 → +X(×3)"
+   },
+   "K_T11_L1": {
+    "bbox": [
+     19,
+     23,
+     -598,
+     -489,
+     -206,
+     -200
+    ],
+    "unit": "MAT_ROT",
+    "use": "R1 관 다리 안쪽 길(×3)"
+   },
+   "K_T11_D": {
+    "bbox": [
+     -3,
+     26.95,
+     -669.5,
+     -598,
+     -209,
+     -197
+    ],
+    "unit": "MAT_ROT",
+    "use": "S자 → X 0 위아래 두 줄 → 기둥 장공(×3)"
+   },
+   "K_T11_F": {
+    "cylinder": {
+     "center": [
+      0,
+      -700
+     ],
+     "r": 10,
+     "z": [
+      -351.5,
+      -203
+     ]
+    },
+    "unit": "MAT_ROT",
+    "use": "기둥 속 꼬임 묶음 Ø20(회전 대칭, 장공 Z -203 → 굽힘 시작 -351.5, L 148.5)"
+   },
+   "K_T11_GV": {
+    "bbox": [
+     -10,
+     10,
+     -710,
+     -685,
+     -369.95,
+     -351.55
+    ],
+    "unit": "MAT_Y",
+    "use": "기둥 밑 굽힘 세로 끝(R25, MAT_Y 쪽)"
+   },
+   "K_T11_GB": {
+    "bbox": [
+     -10,
+     10,
+     -710,
+     -590,
+     -391.5,
+     -370.05
+    ],
+    "unit": "MAT_Y",
+    "use": "Y판 밑 가로 → +Y, 결속 (±10,-590)"
+   },
+   "K_T11_T16": {
+    "bbox": [
+     -10,
+     10,
+     -590,
+     -450,
+     -385,
+     -370.05
+    ],
+    "unit": "MAT_Y",
+    "use": "T16(X·Y 이송 배관·케이블 캐리어) 시작 예약"
+   }
+  },
+  "studies": [
+   "사이클_큰매트",
+   "사이클_작은매트",
+   "사이클_홈매트",
+   "되감기"
+  ]
+ },
+ "t17_routes": {
+  "note": "T17 모델링부 2026-11-02(v0.8.5). 진공관 TU0604 Ø6/Ø4 경로 상자(바디가 아님, T11 선례: 관은 BOM 2 m). 좌표 세계 대기(J_X 0, J_Y -700, 회전 0, 링 0, 회전 중심 (0,-700)). 지시서 상자를 Y판 Ø10·기둥 Ø8·리브 C홈을 지나는 토막으로 나눔(mech_T17_model.md DEV-5). 규칙: 바디와 겹침 0(관이 끼워지는 C클립·안내 갈래·C홈 자리는 의도된 닿음). 검사 스크립트 tools/out/mech_T17/check/gen_cli.py(프로브는 Q17P_<유닛> 하위 컴포넌트, 저장본 CLI run --results, 저장 안 함). 관 길이: 원판 회로 약 0.63 m, 링1 회로 약 0.87 m, 여유 포함 BOM 2 m. 꼬임: J_MAT_ROT -360~0 누적(±180 운전), L198 늘음 8.36 <= 처짐 h15 여유 11.87. 굽힘 최소 R18(임시 TU0604 R15, 자료대기). SUP·EXH 길은 T16·디테일 몫. v0.8.6(T17 수정 1): 리브 뿌리 R2를 형상으로 냄에 따라 K_T17_LOOPA를 LOOPA1(Z -106~-96)·LOOPA2(r ≥ 33, Z -117.9~-106)로 나눔.",
+  "boxes": {
+   "K_T17_VAC1U": {
+    "bbox": [
+     106.6,
+     112.6,
+     -736,
+     -708,
+     -359.9,
+     -341
+    ],
+    "unit": "MAT_Y",
+    "use": "T1 VAC +Y 직선 5 -> R20 아래(Y판 위 굽힘)"
+   },
+   "K_T17_VAC1H": {
+    "bbox": [
+     106.6,
+     112.6,
+     -714.2,
+     -708.2,
+     -370,
+     -360
+    ],
+    "unit": "MAT_Y",
+    "use": "T1 관 Y판 Ø10 (109.6,-711.2) 통과"
+   },
+   "K_T17_VAC1D": {
+    "bbox": [
+     106.6,
+     112.6,
+     -714.2,
+     -708.2,
+     -423,
+     -370.1
+    ],
+    "unit": "MAT_Y",
+    "use": "T1 세로 Z -370~-400 + R20 시작"
+   },
+   "K_T17_VAC2U": {
+    "bbox": [
+     -112.6,
+     -106.6,
+     -714,
+     -686,
+     -359.9,
+     -341
+    ],
+    "unit": "MAT_Y",
+    "use": "T2 VAC -Y 직선 5 -> R20 아래"
+   },
+   "K_T17_VAC2H": {
+    "bbox": [
+     -112.6,
+     -106.6,
+     -714.2,
+     -708.2,
+     -370,
+     -360
+    ],
+    "unit": "MAT_Y",
+    "use": "T2 관 Y판 Ø10 (-109.6,-711.2) 통과"
+   },
+   "K_T17_VAC2D": {
+    "bbox": [
+     -112.6,
+     -106.6,
+     -714.2,
+     -708.2,
+     -423,
+     -370.1
+    ],
+    "unit": "MAT_Y",
+    "use": "T2 세로"
+   },
+   "K_T17_RUN1": {
+    "bbox": [
+     16.05,
+     106.6,
+     -729,
+     -708,
+     -423,
+     -400.1
+    ],
+    "unit": "MAT_Y",
+    "use": "원판 회로 Y판 밑 가로 Z -420(처짐 h15, 최소 Y -729) + R20 -> C클립(19.05,-711)"
+   },
+   "K_T17_RUN2": {
+    "bbox": [
+     -106.6,
+     -16.05,
+     -729,
+     -708,
+     -423,
+     -400.1
+    ],
+    "unit": "MAT_Y",
+    "use": "링1 회로 가로(-X)"
+   },
+   "K_T17_SUP1": {
+    "bbox": [
+     106.6,
+     112.6,
+     -758.4,
+     -752.4,
+     -325.5,
+     -268
+    ],
+    "unit": "MAT_Y",
+    "use": "T1 SUP Ø6 +Z(T16 인계 예약, Z<=-265에서 +X로)"
+   },
+   "K_T17_SUP2": {
+    "bbox": [
+     -112.6,
+     -106.6,
+     -669.6,
+     -663.6,
+     -325.5,
+     -268
+    ],
+    "unit": "MAT_Y",
+    "use": "T2 SUP(T16 인계 예약, -X로)"
+   },
+   "K_T17_PH": {
+    "bbox": [
+     -2.8,
+     2.8,
+     -733,
+     -718,
+     -102.8,
+     -97.2
+    ],
+    "unit": "MAT_ROT",
+    "use": "기둥 벽 Ø8 (θ270, Z -100) 속 관"
+   },
+   "K_T17_LOOPA1": {
+    "bbox": [
+     -3.5,
+     3.5,
+     -754.5,
+     -730.4,
+     -106,
+     -96
+    ],
+    "unit": "MAT_ROT",
+    "use": "Ø8 구멍 -> 가로 r30~33 -> R18 굽힘 위쪽(관 바깥 Z ≥ -103). v0.8.6에서 옛 K_T17_LOOPA를 나눔: 리브 뿌리 R2(r30~32, Z -118~-116)와 겹치지 않게"
+   },
+   "K_T17_LOOPA2": {
+    "bbox": [
+     -3.5,
+     3.5,
+     -754.5,
+     -733,
+     -117.9,
+     -106
+    ],
+    "unit": "MAT_ROT",
+    "use": "R18 굽힘 아래쪽 -> 리브 C홈 위끝(-118). Z ≤ -106에서 관 안쪽 가장자리 r ≥ 42(굽힘 중심 r33·Z -118, 관 반지름 3) → 상자 r ≥ 33"
+   },
+   "K_T17_LOOPB": {
+    "bbox": [
+     -3.5,
+     3.5,
+     -803.5,
+     -747.5,
+     -205,
+     -145.1
+    ],
+    "unit": "MAT_ROT",
+    "use": "리브 C홈 밑(-145) -> 굴림 U 고리 R24.5 바닥 -205"
+   },
+   "K_T17_LOOPM": {
+    "bbox": [
+     -3.5,
+     3.5,
+     -803.5,
+     -796.5,
+     -145.1,
+     -96
+    ],
+    "unit": "MAT_ROT",
+    "use": "움직 다리 r100 (U 고리 -> -96)"
+   },
+   "K_T17_MLEG": {
+    "bbox": [
+     -3.5,
+     3.5,
+     -803.5,
+     -796.5,
+     -96,
+     -28.6
+    ],
+    "unit": "RING1",
+    "use": "움직 다리 r100 -96 -> R1 피팅 -28.5(링1과 함께)"
+   },
+   "K_T17_TW1": {
+    "cylinder": {
+     "center": [
+      0,
+      -700
+     ],
+     "r": 25,
+     "z": [
+      -388,
+      -262
+     ]
+    },
+    "unit": "MAT_Y",
+    "use": "꼬임 구간 아래(r22, 2줄) — C클립 -388 -> 허브 밑"
+   },
+   "K_T17_TW2": {
+    "cylinder": {
+     "center": [
+      0,
+      -700
+     ],
+     "r": 18.5,
+     "z": [
+      -262,
+      -192
+     ]
+    },
+    "unit": "MAT_Y",
+    "use": "꼬임 구간 위(r15, 허브 r20 구멍 통과) -> 안내 갈래 (위끝 -192 = 안내 갈래 밑. 처음 -190으로 적어 갈래와 2 겹침 168.3 mm³ -> 고침)"
+   },
+   "K_T17_GD150": {
+    "cylinder": {
+     "center": [
+      -12.9904,
+      -692.5
+     ],
+     "r": 2.9,
+     "z": [
+      -192,
+      -182
+     ]
+    },
+    "unit": "MAT_ROT",
+    "use": "안내 갈래 150도(원판 회로) 속 관"
+   },
+   "K_T17_GD30": {
+    "cylinder": {
+     "center": [
+      12.9904,
+      -692.5
+     ],
+     "r": 2.9,
+     "z": [
+      -192,
+      -182
+     ]
+    },
+    "unit": "MAT_ROT",
+    "use": "안내 갈래 30도(링1 회로) 속 관"
+   }
+  },
+  "studies": [
+   "사이클_큰매트",
+   "사이클_작은매트",
+   "사이클_홈매트",
+   "되감기"
+  ]
+ },
+ "t16_routes": {
+  "note": "T16 모델링부 2026-11-02(v0.9.0, v0.9.1에서 YX 위 끝 -381.5). X·Y 이송 관·케이블 경로 상자(바디가 아님, T11-S06). 좌표 세계 대기(J_MAT_X 0, J_MAT_Y -700), [x0,x1,y0,y1,z0,z1]. MAT_Y 상자는 MAT_Y에, MAT_X 상자는 MAT_X에, BASE 상자는 BASE에 묶어 검사. 실을 것: 링 관 TU0425(밸브 4 A포트 -> 분기 KQ2T04 4 -> 링1·링2 실린더, D-46 임시 굽힘 R10), 공급 TU0604 1줄(밸브 매니폴드 P), 밸브 다심 8C Ø6, DGM 케이블 2(Ø7), Y 서보 동력·엔코더(Ø8/Ø7, X 캐리어만), 진공 2줄(T17 SUP1/2 -> 이젝터). Y 캐리어 HSP0320-2BN R50(내폭 30, 채움 28.6), X 캐리어 HSP0350-2BN R75(내폭 50, 채움 45.1). 검사 스크립트 tools/out/mech_T16/check/gen_cli.py(프로브 Q16P_<유닛>, 저장본 CLI run --results, 저장 안 함). 의도된 닿음: 이음·분기가 들어가는 MANFIT·TEE, 캐리어 끝 쇠로 들어가는 YX·MX1, Y판 구멍으로 이어지는 SUP1c/1d·SUP2a/2b, K_T17_SUP1/2와 이어지는 SUP1e·SUP2c, DGM 커넥터 출구 DGM1.",
+  "boxes": {
+   "K_T16_TEE": {
+    "bbox": [
+     -25,
+     25,
+     -585,
+     -500,
+     -396,
+     -371
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_R12a": {
+    "bbox": [
+     -44,
+     -34,
+     -686,
+     -560,
+     -397,
+     -372
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_R12b": {
+    "bbox": [
+     -44,
+     -34,
+     -686,
+     -670,
+     -452,
+     -372
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_R12c": {
+    "bbox": [
+     -100,
+     -34,
+     -810,
+     -670,
+     -452,
+     -440
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_MANFIT": {
+    "bbox": [
+     -117,
+     -67,
+     -825,
+     -757,
+     -456,
+     -438
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_SUP1a": {
+    "bbox": [
+     -67,
+     -57,
+     -762,
+     -745,
+     -452,
+     -372
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_SUP1b": {
+    "bbox": [
+     -67,
+     128,
+     -751,
+     -745,
+     -397,
+     -372
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_SUP1c": {
+    "bbox": [
+     122,
+     128,
+     -786.4,
+     -745,
+     -397,
+     -370
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_SUP1d": {
+    "bbox": [
+     120,
+     130,
+     -786.4,
+     -776.4,
+     -360,
+     -265
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_SUP1e": {
+    "bbox": [
+     106.6,
+     130,
+     -786.4,
+     -752.4,
+     -283,
+     -265
+    ],
+    "unit": "MAT_Y",
+    "use": "-> K_T17_SUP1"
+   },
+   "K_T16_SUP2a": {
+    "bbox": [
+     -128,
+     -117,
+     -795,
+     -688,
+     -452,
+     -371
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_SUP2b": {
+    "bbox": [
+     -130,
+     -120,
+     -698,
+     -688,
+     -360,
+     -265
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_SUP2c": {
+    "bbox": [
+     -130,
+     -106.6,
+     -698,
+     -663.6,
+     -283,
+     -265
+    ],
+    "unit": "MAT_Y",
+    "use": "-> K_T17_SUP2"
+   },
+   "K_T16_DGM1": {
+    "bbox": [
+     -20,
+     20,
+     -865,
+     -837,
+     -452,
+     -419.5
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_DGM2": {
+    "bbox": [
+     -30,
+     -16,
+     -865,
+     -620,
+     -452,
+     -442
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_MV": {
+    "bbox": [
+     -110,
+     -90,
+     -757,
+     -632,
+     -452,
+     -440
+    ],
+    "unit": "MAT_Y",
+    "use": "공급 Ø6 + 밸브 다심 8C"
+   },
+   "K_T16_DGM3": {
+    "bbox": [
+     -128,
+     -16,
+     -645,
+     -620,
+     -452,
+     -440
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_UP": {
+    "bbox": [
+     -128,
+     -118,
+     -645,
+     -620,
+     -452,
+     -379
+    ],
+    "unit": "MAT_Y"
+   },
+   "K_T16_YX": {
+    "bbox": [
+     -215,
+     -176,
+     -645,
+     -605,
+     -398,
+     -381.5
+    ],
+    "unit": "MAT_Y",
+    "use": "YCLIP -> Y 캐리어 이동단. 위 끝 Z -381.5 = YMEND CB5-16 머리(Z -381) 밑 0.5 (지시 -377에서 내림, DEV-9)"
+   },
+   "K_T16_MX1": {
+    "bbox": [
+     -176,
+     128,
+     -340,
+     -322,
+     -500,
+     -484
+    ],
+    "unit": "MAT_X"
+   },
+   "K_T16_MX2": {
+    "bbox": [
+     100,
+     128,
+     -340,
+     -270,
+     -570,
+     -484
+    ],
+    "unit": "MAT_X"
+   },
+   "K_T16_YSV1": {
+    "bbox": [
+     45,
+     125,
+     440,
+     470,
+     -470,
+     -450
+    ],
+    "unit": "MAT_X"
+   },
+   "K_T16_YSV2": {
+    "bbox": [
+     -45,
+     45,
+     440,
+     470,
+     -470,
+     -450
+    ],
+    "unit": "MAT_X"
+   },
+   "K_T16_YSV3": {
+    "bbox": [
+     -45,
+     -17,
+     190,
+     470,
+     -476,
+     -450
+    ],
+    "unit": "MAT_X"
+   },
+   "K_T16_YSV4": {
+    "bbox": [
+     -45,
+     -17,
+     180,
+     200,
+     -500,
+     -450
+    ],
+    "unit": "MAT_X"
+   },
+   "K_T16_YSV5": {
+    "bbox": [
+     -45,
+     -17,
+     -340,
+     200,
+     -500,
+     -484
+    ],
+    "unit": "MAT_X"
+   },
+   "K_T16_YCAR_ENV": {
+    "bbox": [
+     -215,
+     -176,
+     -782,
+     202.5,
+     -504,
+     -376
+    ],
+    "unit": "MAT_X",
+    "use": "Y 캐리어 쓸림 외곽(대기 MAT_X 좌표, MAT_Y 상대 행정 전 구간)"
+   },
+   "K_T16_XCAR_ENV": {
+    "bbox": [
+     -492,
+     846,
+     -280,
+     -94,
+     -598,
+     -538
+    ],
+    "unit": "BASE",
+    "use": "X 캐리어 쓸림 외곽(BASE, J_MAT_X 전 구간)"
+   },
+   "K_T16_XEXIT": {
+    "bbox": [
+     85,
+     115,
+     -127,
+     -97,
+     -680,
+     -598
+    ],
+    "unit": "BASE",
+    "use": "XGLIDE Ø30 아래로, 제어함 쪽은 U-09"
+   }
+  }
+ }
+}

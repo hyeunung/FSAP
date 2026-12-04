@@ -1,0 +1,5 @@
+{
+ "base": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/3D_Modeling/FSAP_v2.12.1.sc",
+ "result": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/3D_Modeling/FSAP_v2.12.2.sc",
+ "note": "RX-08 수정 2회차, 앱(MCP). v2.12.1을 v2.12.2로 다른 이름 저장(형상 그대로) 뒤 Remove86(97923) 대상을 없는 이름 SSEB13-220_RX06_RAIL에서 Chamfer2(STEP 원본 레일)로 바꿈. 앞 기록은 model1/·model/"
+}

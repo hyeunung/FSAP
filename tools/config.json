@@ -1,0 +1,33 @@
+{
+  "cad": "solidcraft",
+  "doc": "../3D_Modeling/FSAP_v2.33.3.sc",
+  "out": "out",
+  "step_dir": "../purchased-step",
+  "made_prefix": "P",
+  "bolt_prefixes": [
+    "CB",
+    "LCB",
+    "MSB",
+    "MS",
+    "NETW",
+    "SMSB"
+  ],
+  "nut_prefixes": [
+    "HNTT",
+    "PUSS"
+  ],
+  "skip_tops": [
+    "REF"
+  ],
+  "intended_hidden": [],
+  "port_parts": [],
+  "sheet_thickness": {},
+  "bom_made": "../docs/bom/*made*.csv",
+  "bom_columns": {
+    "part": "품번",
+    "qty": "수량",
+    "material": "재질"
+  },
+  "modules": [],
+  "machine": "machine.json"
+}

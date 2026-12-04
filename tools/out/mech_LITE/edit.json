@@ -1,0 +1,791 @@
+[
+{
+"command": "timeline.delete",
+"params": {
+"features": [
+"Combine40",
+"Cylinder1179",
+"Cylinder1180",
+"Cylinder1181",
+"Cylinder1182",
+"Cylinder1183",
+"Cylinder1184",
+"Cylinder1185",
+"Cylinder1186",
+"Cylinder1187",
+"Cylinder1188",
+"Cylinder1189",
+"Cylinder1190",
+"Cylinder1191",
+"Cylinder1192",
+"Cylinder1193",
+"Cylinder1194",
+"Cylinder1195",
+"Cylinder1196",
+"Cylinder1197",
+"Cylinder1198",
+"Cylinder1199",
+"Cylinder1200",
+"Cylinder1201",
+"Cylinder1202",
+"Cylinder1203",
+"Cylinder1204",
+"Cylinder1205",
+"Cylinder1206",
+"Cylinder1207",
+"Cylinder1208",
+"Cylinder1213",
+"Cylinder1214",
+"Cylinder1215",
+"Cylinder1216",
+"Cylinder1217",
+"Cylinder1218",
+"Cylinder1219",
+"Cylinder1220",
+"Cylinder1281",
+"Cylinder1283",
+"Cylinder1284",
+"Cylinder1285",
+"Cylinder1289",
+"Cylinder1290",
+"Cylinder1292",
+"Cylinder989",
+"Cylinder782",
+"Cylinder783",
+"Cylinder784",
+"Cylinder785",
+"Cylinder786",
+"Cylinder787",
+"Cylinder788",
+"Cylinder789",
+"Cylinder794",
+"Cylinder795",
+"Cylinder796",
+"Cylinder797",
+"Cylinder798",
+"Cylinder799",
+"Cylinder800",
+"Cylinder801"
+]
+}
+},
+{
+"command": "timeline.roll_to",
+"params": {
+"feature": "Cylinder221"
+}
+},
+{
+"command": "timeline.edit",
+"params": {
+"feature": "Cylinder65",
+"set": {
+"radius": "2.1"
+}
+}
+},
+{
+"command": "timeline.edit",
+"params": {
+"feature": "Cylinder66",
+"set": {
+"radius": "2.1"
+}
+}
+},
+{
+"command": "timeline.edit",
+"params": {
+"feature": "Cylinder67",
+"set": {
+"radius": "2.1"
+}
+}
+},
+{
+"command": "timeline.edit",
+"params": {
+"feature": "Cylinder68",
+"set": {
+"radius": "2.1"
+}
+}
+},
+{
+"command": "timeline.edit",
+"params": {
+"feature": "Cylinder214",
+"set": {
+"radius": "2.1"
+}
+}
+},
+{
+"command": "timeline.edit",
+"params": {
+"feature": "Cylinder215",
+"set": {
+"radius": "2.1"
+}
+}
+},
+{
+"command": "timeline.edit",
+"params": {
+"feature": "Cylinder216",
+"set": {
+"radius": "2.1"
+}
+}
+},
+{
+"command": "timeline.edit",
+"params": {
+"feature": "Cylinder217",
+"set": {
+"radius": "2.1"
+}
+}
+},
+{
+"command": "timeline.roll_to",
+"params": {
+"feature": "Box16"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": {
+"origin": [
+0,
+119,
+0
+],
+"x_dir": [
+0,
+0,
+1
+],
+"y_dir": [
+1,
+0,
+0
+]
+}
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462.0,
+944.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462.0,
+956.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462.0,
+644.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462.0,
+656.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462.0,
+344.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462.0,
+356.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462.0,
+44.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462.0,
+56.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462,
+-106
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+462,
+-94
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+296.0,
+1094.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+296.0,
+1106.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+296.0,
+794.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+296.0,
+806.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+276.0,
+494.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+276.0,
+506.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+276.0,
+194.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+276.0,
+206.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+276.0,
+-106.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+276.0,
+-94.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+276.0,
+-256.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+276.0,
+-244.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+422.0,
+1046.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+422.0,
+1106.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+314.0,
+715.1
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+314.0,
+743.1
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+314.0,
+913.94
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+314.0,
+941.94
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+632.0,
+-80.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+632.0,
+-16.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.extrude",
+"params": {
+"distance": "11",
+"operation": "cut",
+"targets": [
+"P_M07_BEAM"
+]
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": {
+"origin": [
+0,
+119,
+0
+],
+"x_dir": [
+0,
+0,
+1
+],
+"y_dir": [
+1,
+0,
+0
+]
+}
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+299,
+1159
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.extrude",
+"params": {
+"distance": "13",
+"operation": "cut",
+"targets": [
+"P_M07_BEAM"
+]
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": {
+"origin": [
+0,
+0,
+650.1
+],
+"x_dir": [
+1,
+0,
+0
+],
+"y_dir": [
+0,
+-1,
+0
+]
+}
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+950.0,
+-166.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+450.0,
+-166.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+50.0,
+-166.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+-650.0,
+-166.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+-100.0,
+-166.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+-1245.0,
+-166.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.circle.center",
+"params": {
+"center": [
+1000.0,
+-166.0
+],
+"radius": 2.1
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.extrude",
+"params": {
+"distance": "10",
+"operation": "cut",
+"targets": [
+"P_M07_BEAM"
+]
+}
+},
+{
+"command": "timeline.roll_to",
+"params": {
+"feature": "Extrude52"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-126,
+124,
+462
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": "2.4",
+"height": "6.5",
+"operation": "join",
+"targets": [
+"P_M07_BEAM"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-114,
+124,
+462
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": "2.4",
+"height": "6.5",
+"operation": "join",
+"targets": [
+"P_M07_BEAM"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+1159,
+124,
+273
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": "2.4",
+"height": "8.5",
+"operation": "join",
+"targets": [
+"P_M07_BEAM"
+]
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+1159,
+124,
+287
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": "2.4",
+"height": "8.5",
+"operation": "join",
+"targets": [
+"P_M07_BEAM"
+]
+}
+},
+{
+"command": "timeline.roll_to",
+"params": {}
+},
+{
+"command": "solid.combine",
+"params": {
+"target": "P_M07_BEAM",
+"tools": [
+"TAP_P_M07_BEAM_32",
+"TAP_P_M07_BEAM_33",
+"TAP_P_M07_BEAM_34",
+"TAP_P_M07_BEAM_35"
+],
+"operation": "cut",
+"keep_tools": false
+}
+},
+{
+"command": "inspect.measure",
+"params": {
+"bodies": [
+"P_M07_BEAM",
+"P_M02_FRONT",
+"P_M03_FRONT"
+]
+}
+},
+{
+"command": "motion.play",
+"params": {
+"study": "REST",
+"step": 0,
+"quiet": true
+}
+},
+{
+"command": "browser.visibility",
+"params": {
+"visible": false,
+"folder": "joints"
+}
+},
+{
+"command": "browser.visibility",
+"params": {
+"visible": false,
+"folder": "sketches"
+}
+},
+{
+"command": "document.metadata.set",
+"params": {
+"key": "description",
+"value": "LITE mechanism: beam taps moved to sketch cuts after Box16, front plate X holes simplified; geometry unchanged"
+}
+}
+]
