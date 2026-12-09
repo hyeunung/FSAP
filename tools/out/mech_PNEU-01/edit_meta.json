@@ -1,6 +1,6 @@
 {
- "base": "3D_Modeling/FSAP_v2.35.0.sc",
- "result": "3D_Modeling/FSAP_v2.35.1.sc",
- "round": "PNEU-01 fix1 (2026-12-10)",
- "note": "MCP live order = edit.json order (file.save_as to v2.35.1 first, edits, save). r3 record kept in fix1/edit_r3.json (base v2.34.1 -> v2.35.0)."
+ "base": "3D_Modeling/FSAP_v2.35.1.sc",
+ "result": "3D_Modeling/FSAP_v2.35.2.sc",
+ "round": "PNEU-01 fix2 (2026-12-10)",
+ "note": "MCP live order: metadata, file.save_as v2.35.2, edits, save. fix1 record kept in fix1/edit_fix1.json."
 }

@@ -1,9 +1,6 @@
 [
- {"command": "solid.cylinder", "params": {"base": [913.94, 120, 314], "axis": [0, 1, 0], "radius": 2.1, "height": 8, "operation": "join", "targets": ["P_M07_BEAM"], "name": "PNEU01F1_BEAM_PLUG_SO3_1"}},
- {"command": "solid.cylinder", "params": {"base": [941.94, 120, 314], "axis": [0, 1, 0], "radius": 2.1, "height": 8, "operation": "join", "targets": ["P_M07_BEAM"], "name": "PNEU01F1_BEAM_PLUG_SO3_2"}},
- {"command": "material.assign", "params": {"bodies": ["P_M08_RISER_COMB_1"], "material": "PET-CF"}},
- {"command": "document.metadata.set", "params": {"key": "description", "value": "PNEU-01 mechanism fix1: plug empty SO_3 beam taps, riser comb 1 to PET-CF (KM-560-7 modification assumed)"}},
- {"command": "component.metadata.set", "params": {"component": "P_M08_RISER_COMB_1", "description": "Riser tube comb over valve manifold, PET-CF 3D printed L (plate t8 + ear to beam front), 2x CB5-16"}},
+ {"command": "document.metadata.set", "params": {"key": "description", "value": "PNEU-01 mechanism fix2: move T2 guide sheet into U4_XCAR so it follows J_U4_X (KM-560-7 modification assumed)"}},
+ {"command": "component.move_bodies", "params": {"bodies": ["P_RXDC03_T2_GUIDE_판금"], "component": "U4_XCAR"}},
  {"command": "motion.play", "params": {"study": "REST", "step": 0, "quiet": true}},
  {"command": "browser.visibility", "params": {"visible": false, "folder": "joints"}},
  {"command": "browser.visibility", "params": {"visible": false, "folder": "sketches"}}
