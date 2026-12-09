@@ -2,8 +2,8 @@
  "date": "2026-11-28",
  "pose": "REST step 0",
  "source": "RGSEE 모델링부 저장본 FSAP_v2.30.6 전수 측정(SolidCraft 0.50.0 헤드리스 inspect.measure, 3,759바디)",
- "doc": "C:\\Users\\hyeun\\OneDrive\\Documents\\workspace\\FSAP\\3D_Modeling\\FSAP_v2.35.0.sc",
- "doc_hash": "d4fc1dced39e947b",
+ "doc": "C:\\Users\\hyeun\\OneDrive\\Documents\\workspace\\FSAP\\3D_Modeling\\FSAP_v2.35.1.sc",
+ "doc_hash": "6f3fac4876464750",
  "parts": {
   "U1_FRAME/REF_NEEDLE_AXIS_MARK": {
    "name": "REF_NEEDLE_AXIS_MARK",
@@ -35,8 +35,8 @@
     250.0,
     650.0
    ],
-   "volume": 34425585.374,
-   "mass": 270240.845,
+   "volume": 34425807.045,
+   "mass": 270242.585,
    "material": "STKR400",
    "bolt": false,
    "spec": ""
@@ -10242,8 +10242,8 @@
     432.0
    ],
    "volume": 100705.345,
-   "mass": 269.89,
-   "material": "A5052",
+   "mass": 135.952,
+   "material": "PET-CF",
    "bolt": false,
    "spec": ""
   },
