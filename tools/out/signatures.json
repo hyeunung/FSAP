@@ -2,8 +2,8 @@
  "date": "2026-11-28",
  "pose": "REST step 0",
  "source": "RGSEE 모델링부 저장본 FSAP_v2.30.6 전수 측정(SolidCraft 0.50.0 헤드리스 inspect.measure, 3,759바디)",
- "doc": "C:\\Users\\hyeun\\OneDrive\\Documents\\workspace\\FSAP\\3D_Modeling\\FSAP_v2.34.1.sc",
- "doc_hash": "2e2495c05a6854d1",
+ "doc": "C:\\Users\\hyeun\\OneDrive\\Documents\\workspace\\FSAP\\3D_Modeling\\FSAP_v2.35.0.sc",
+ "doc_hash": "d4fc1dced39e947b",
  "parts": {
   "U1_FRAME/REF_NEEDLE_AXIS_MARK": {
    "name": "REF_NEEDLE_AXIS_MARK",
@@ -35,8 +35,8 @@
     250.0,
     650.0
    ],
-   "volume": 34426139.551,
-   "mass": 270245.195,
+   "volume": 34425585.374,
+   "mass": 270240.845,
    "material": "STKR400",
    "bolt": false,
    "spec": ""
@@ -9149,24 +9149,6 @@
    "bolt": true,
    "spec": "CB4-12"
   },
-  "U8_PNEU/KQ2L08-01AS_M08R_NX": {
-   "name": "KQ2L08-01AS_M08R_NX",
-   "unit": "U8_PNEU",
-   "component": "U8_PNEU",
-   "bbox": [
-    864.31,
-    889.6,
-    88.41,
-    101.59,
-    465.6,
-    487.774
-   ],
-   "volume": 2545.552,
-   "mass": 3.284,
-   "material": "Default",
-   "bolt": false,
-   "spec": ""
-  },
   "U8_PNEU/TU0805_M08P_MAIN_1": {
    "name": "TU0805_M08P_MAIN_1",
    "unit": "U8_PNEU",
@@ -9202,42 +9184,6 @@
    "spec": "",
    "unit": "U8_PNEU",
    "component": "TU0604_M08P_REG1_SUP"
-  },
-  "U8_PNEU/TU0805_M08P_REG3_IN": {
-   "name": "TU0805_M08P_REG3_IN",
-   "unit": "U8_PNEU",
-   "component": "TU0805_M08P_REG3_IN",
-   "bbox": [
-    866.9,
-    874.9,
-    91.0,
-    112.0,
-    298.0,
-    465.6
-   ],
-   "volume": 8491.166,
-   "mass": 10.954,
-   "material": "Default",
-   "bolt": false,
-   "spec": ""
-  },
-  "U8_PNEU/TU0604_M08P_REG3_OUT": {
-   "name": "TU0604_M08P_REG3_OUT",
-   "unit": "U8_PNEU",
-   "component": "TU0604_M08P_REG3_OUT",
-   "bbox": [
-    924.94,
-    1073.75,
-    92.0,
-    98.0,
-    225.0,
-    465.6
-   ],
-   "volume": 11639.084,
-   "mass": 15.014,
-   "material": "Default",
-   "bolt": false,
-   "spec": ""
   },
   "U8_PNEU/TU0604_M08P_U4_A1": {
    "name": "TU0604_M08P_U4_A1",
@@ -9299,14 +9245,14 @@
    "component": "TU0805_M08P_P",
    "bbox": [
     976.001,
-    1020.089,
+    1019.937,
     103.5,
-    112.0,
-    297.905,
+    111.5,
+    298.063,
     354.999
    ],
-   "volume": 3810.604,
-   "mass": 4.916,
+   "volume": 3798.977,
+   "mass": 4.901,
    "material": "Default",
    "bolt": false,
    "spec": ""
@@ -9694,15 +9640,15 @@
    "unit": "U8_PNEU",
    "component": "P_M08_TUBE_CLAMP_F_1",
    "bbox": [
-    938.0,
-    962.0,
+    938,
+    962,
     102.0,
     120.0,
-    420.0,
+    351.0,
     470.0
    ],
-   "volume": 18209.436,
-   "mass": 24.583,
+   "volume": 43932.973,
+   "mass": 59.31,
    "material": "PET-CF",
    "bolt": false,
    "spec": ""
@@ -9748,15 +9694,15 @@
    "unit": "U8_PNEU",
    "component": "P_M08_TUBE_CLAMP_F_2",
    "bbox": [
-    638.0,
-    662.0,
+    638,
+    662,
     102.0,
     120.0,
-    420.0,
+    351.0,
     470.0
    ],
-   "volume": 18209.436,
-   "mass": 24.583,
+   "volume": 43932.973,
+   "mass": 59.31,
    "material": "PET-CF",
    "bolt": false,
    "spec": ""
@@ -9802,15 +9748,15 @@
    "unit": "U8_PNEU",
    "component": "P_M08_TUBE_CLAMP_F_3",
    "bbox": [
-    338.0,
-    362.0,
+    338,
+    362,
     102.0,
     120.0,
-    420.0,
+    351.0,
     470.0
    ],
-   "volume": 18209.436,
-   "mass": 24.583,
+   "volume": 43932.973,
+   "mass": 59.31,
    "material": "PET-CF",
    "bolt": false,
    "spec": ""
@@ -9856,15 +9802,15 @@
    "unit": "U8_PNEU",
    "component": "P_M08_TUBE_CLAMP_F_4",
    "bbox": [
-    38.0,
-    62.0,
+    38,
+    62,
     102.0,
     120.0,
-    420.0,
+    351.0,
     470.0
    ],
-   "volume": 18209.436,
-   "mass": 24.583,
+   "volume": 43932.973,
+   "mass": 59.31,
    "material": "PET-CF",
    "bolt": false,
    "spec": ""
@@ -10289,14 +10235,14 @@
    "component": "P_M08_RISER_COMB_1",
    "bbox": [
     1040.0,
-    1112.0,
+    1122.0,
     -15.0,
     120.0,
     396.0,
     432.0
    ],
-   "volume": 90810.81,
-   "mass": 243.373,
+   "volume": 100705.345,
+   "mass": 269.89,
    "material": "A5052",
    "bolt": false,
    "spec": ""
@@ -10403,8 +10349,8 @@
     232.0,
     272.0
    ],
-   "volume": 70265.432,
-   "mass": 94.858,
+   "volume": 69734.503,
+   "mass": 94.143,
    "material": "PET-CF",
    "bolt": false,
    "spec": ""
@@ -10459,60 +10405,6 @@
    ],
    "volume": 13754.403,
    "mass": 18.568,
-   "material": "PET-CF",
-   "bolt": false,
-   "spec": ""
-  },
-  "U8_PNEU/CB5-16_M08_PY (U8_PNEU:1/CB5-16_M08_PY:40)": {
-   "name": "CB5-16_M08_PY (U8_PNEU:1/CB5-16_M08_PY:40)",
-   "unit": "U8_PNEU",
-   "component": "CB5-16_M08_PY",
-   "bbox": [
-    909.69,
-    918.19,
-    107.0,
-    128.0,
-    309.75,
-    318.25
-   ],
-   "volume": 555.003,
-   "mass": 4.357,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-16"
-  },
-  "U8_PNEU/CB5-16_M08_PY (U8_PNEU:1/CB5-16_M08_PY:41)": {
-   "name": "CB5-16_M08_PY (U8_PNEU:1/CB5-16_M08_PY:41)",
-   "unit": "U8_PNEU",
-   "component": "CB5-16_M08_PY",
-   "bbox": [
-    937.69,
-    946.19,
-    107.0,
-    128.0,
-    309.75,
-    318.25
-   ],
-   "volume": 555.003,
-   "mass": 4.357,
-   "material": "SCM435",
-   "bolt": true,
-   "spec": "CB5-16"
-  },
-  "U8_PNEU/P_M08_TUBE_CLAMP_SO_3": {
-   "name": "P_M08_TUBE_CLAMP_SO_3",
-   "unit": "U8_PNEU",
-   "component": "P_M08_TUBE_CLAMP_SO_3",
-   "bbox": [
-    907.94,
-    947.94,
-    87.0,
-    120.0,
-    296.0,
-    322.0
-   ],
-   "volume": 11674.403,
-   "mass": 15.76,
    "material": "PET-CF",
    "bolt": false,
    "spec": ""
@@ -10628,15 +10520,15 @@
   "U8_PNEU/P_M08_TUBE_CLAMP_F_6": {
    "name": "P_M08_TUBE_CLAMP_F_6",
    "bbox": [
-    788.0,
-    812.0,
+    788,
+    812,
     102.0,
     120.0,
-    420.0,
+    351.0,
     470.0
    ],
-   "volume": 18209.436,
-   "mass": 24.583,
+   "volume": 43932.973,
+   "mass": 59.31,
    "material": "PET-CF",
    "bolt": false,
    "spec": "",
@@ -50021,8 +49913,8 @@
     230.5,
     340.0
    ],
-   "volume": 4495.099,
-   "mass": 5.799,
+   "volume": 4362.091,
+   "mass": 5.627,
    "material": "Default",
    "bolt": false,
    "spec": ""
@@ -50039,8 +49931,8 @@
     230.5,
     340.0
    ],
-   "volume": 3947.776,
-   "mass": 5.093,
+   "volume": 3593.762,
+   "mass": 4.636,
    "material": "Default",
    "bolt": false,
    "spec": ""
@@ -52985,14 +52877,14 @@
    "component": "TU0604_M08P_U4_A2_U4",
    "bbox": [
     -225.5,
-    -156.506,
+    -156.51,
     14.02,
     82.0,
     208.5,
     340.0
    ],
-   "volume": 6766.219,
-   "mass": 8.728,
+   "volume": 6415.281,
+   "mass": 8.276,
    "material": "Default",
    "bolt": false,
    "spec": ""
@@ -53003,14 +52895,14 @@
    "component": "TU0604_M08P_U4_B_U4",
    "bbox": [
     -299.0,
-    -156.506,
+    -156.51,
     -29.48,
-    73.0,
+    74.124,
     208.5,
     340.0
    ],
-   "volume": 10787.056,
-   "mass": 13.915,
+   "volume": 10375.264,
+   "mass": 13.384,
    "material": "Default",
    "bolt": false,
    "spec": ""
@@ -68091,8 +67983,8 @@
     125.0,
     340.0
    ],
-   "volume": 445843.963,
-   "mass": 3535.543,
+   "volume": 445622.292,
+   "mass": 3533.785,
    "material": "SUS304",
    "unit": "U3_HEAD",
    "component": "P_RX20_APRON_SHT",
@@ -69070,6 +68962,258 @@
    "material": "Default",
    "bolt": false,
    "spec": ""
+  },
+  "U8_PNEU/TU0604_M08P_U6P_V7A": {
+   "name": "TU0604_M08P_U6P_V7A",
+   "unit": "U8_PNEU",
+   "component": "TU0604_M08P_U6P_V7A",
+   "material": "Default",
+   "bolt": false,
+   "spec": "",
+   "bbox": [
+    869.06,
+    1115.75,
+    20.0,
+    113.0,
+    293.4,
+    465.7
+   ],
+   "volume": 14664.454,
+   "mass": 18.917
+  },
+  "U8_PNEU/TU0604_M08P_U6P_A_FIX": {
+   "name": "TU0604_M08P_U6P_A_FIX",
+   "unit": "U8_PNEU",
+   "component": "TU0604_M08P_U6P_A_FIX",
+   "material": "Default",
+   "bolt": false,
+   "spec": "",
+   "bbox": [
+    -143.0,
+    930.94,
+    -204.5,
+    113.0,
+    212.0,
+    465.7
+   ],
+   "volume": 45650.817,
+   "mass": 58.89
+  },
+  "U8_PNEU/TU0604_M08P_U6P_B_FIX": {
+   "name": "TU0604_M08P_U6P_B_FIX",
+   "unit": "U8_PNEU",
+   "component": "TU0604_M08P_U6P_B_FIX",
+   "material": "Default",
+   "bolt": false,
+   "spec": "",
+   "bbox": [
+    -143.0,
+    1115.75,
+    -189.0,
+    113.0,
+    212.0,
+    394.0
+   ],
+   "volume": 49235.96,
+   "mass": 63.514
+  },
+  "U8_PNEU/TU0604_M08P_REG3_SUP": {
+   "name": "TU0604_M08P_REG3_SUP",
+   "unit": "U8_PNEU",
+   "component": "TU0604_M08P_REG3_SUP",
+   "material": "Default",
+   "bolt": false,
+   "spec": "",
+   "bbox": [
+    867.9,
+    1073.75,
+    57.0,
+    111.0,
+    241.0,
+    352.0
+   ],
+   "volume": 11658.923,
+   "mass": 15.04
+  },
+  "U8_PNEU/P_M08_TUBE_CLAMP_AP": {
+   "name": "P_M08_TUBE_CLAMP_AP",
+   "unit": "U8_PNEU",
+   "component": "P_M08_TUBE_CLAMP_AP",
+   "material": "PET-CF",
+   "bolt": false,
+   "spec": "",
+   "bbox": [
+    -78.0,
+    -52.0,
+    -82.0,
+    -64.0,
+    306.0,
+    381.0
+   ],
+   "volume": 32060.509,
+   "mass": 43.282
+  },
+  "U8_PNEU/STEP대기_KQ2R06-08A_3": {
+   "name": "STEP대기_KQ2R06-08A_3",
+   "unit": "U8_PNEU",
+   "component": "STEP대기_KQ2R06-08A_3",
+   "material": "Default",
+   "bolt": false,
+   "spec": "",
+   "bbox": [
+    864.5,
+    877.3,
+    101.6,
+    114.4,
+    298.0,
+    317.0
+   ],
+   "volume": 2444.913,
+   "mass": 3.154
+  },
+  "U8_PNEU/KQ2L06-01AS_M08R_IN_3": {
+   "name": "KQ2L06-01AS_M08R_IN_3",
+   "unit": "U8_PNEU",
+   "component": "KQ2L06-01AS_M08R_IN_3",
+   "material": "Default",
+   "bolt": false,
+   "spec": "",
+   "bbox": [
+    866.87,
+    889.36,
+    89.81,
+    100.19,
+    465.7,
+    486.974
+   ],
+   "volume": 2033.506,
+   "mass": 2.623
+  },
+  "U8_PNEU/SHCS_M5x16 (6)": {
+   "name": "SHCS_M5x16 (6)",
+   "unit": "U8_PNEU",
+   "component": "육각홀 M5x16",
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "M5x16",
+   "bbox": [
+    945.75,
+    954.25,
+    107.0,
+    128.0,
+    401.75,
+    410.25
+   ],
+   "volume": 563.243,
+   "mass": 4.421
+  },
+  "U8_PNEU/SHCS_M5x16 (7)": {
+   "name": "SHCS_M5x16 (7)",
+   "unit": "U8_PNEU",
+   "component": "육각홀 M5x16",
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "M5x16",
+   "bbox": [
+    645.75,
+    654.25,
+    107.0,
+    128.0,
+    401.75,
+    410.25
+   ],
+   "volume": 563.243,
+   "mass": 4.421
+  },
+  "U8_PNEU/SHCS_M5x16 (8)": {
+   "name": "SHCS_M5x16 (8)",
+   "unit": "U8_PNEU",
+   "component": "육각홀 M5x16",
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "M5x16",
+   "bbox": [
+    345.75,
+    354.25,
+    107.0,
+    128.0,
+    401.75,
+    410.25
+   ],
+   "volume": 563.243,
+   "mass": 4.421
+  },
+  "U8_PNEU/SHCS_M5x16 (9)": {
+   "name": "SHCS_M5x16 (9)",
+   "unit": "U8_PNEU",
+   "component": "육각홀 M5x16",
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "M5x16",
+   "bbox": [
+    45.75,
+    54.25,
+    107.0,
+    128.0,
+    401.75,
+    410.25
+   ],
+   "volume": 563.243,
+   "mass": 4.421
+  },
+  "U8_PNEU/SHCS_M5x16 (10)": {
+   "name": "SHCS_M5x16 (10)",
+   "unit": "U8_PNEU",
+   "component": "육각홀 M5x16",
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "M5x16",
+   "bbox": [
+    795.75,
+    804.25,
+    107.0,
+    128.0,
+    401.75,
+    410.25
+   ],
+   "volume": 563.243,
+   "mass": 4.421
+  },
+  "U8_PNEU/SHCS_M5x16 (11)": {
+   "name": "SHCS_M5x16 (11)",
+   "unit": "U8_PNEU",
+   "component": "육각홀 M5x16",
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "M5x16",
+   "bbox": [
+    -69.25,
+    -60.75,
+    -90.5,
+    -69.5,
+    311.75,
+    320.25
+   ],
+   "volume": 563.243,
+   "mass": 4.421
+  },
+  "U8_PNEU/SHCS_M5x16 (12)": {
+   "name": "SHCS_M5x16 (12)",
+   "unit": "U8_PNEU",
+   "component": "육각홀 M5x16",
+   "material": "SCM435",
+   "bolt": true,
+   "spec": "M5x16",
+   "bbox": [
+    -69.25,
+    -60.75,
+    -90.5,
+    -69.5,
+    325.75,
+    334.25
+   ],
+   "volume": 563.243,
+   "mass": 4.421
   }
  }
 }
