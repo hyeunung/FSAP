@@ -8,6 +8,7 @@ This project follows Semantic Versioning.
 
 # [Unreleased]
 
+- v2.36.1 PNEU-01 수정 1회차(기준 v2.36.0, 모델링 — 검도 전, 보고서 docs/reports/mechanism/mech_PNEU-01_model1.md): 문서 설명(description) 메타데이터를 넣고 다른 이름 저장. 형상 · 부품 · 조인트 변화 0(r4 결과 그대로)
 - v2.36.0 PNEU-01 모델링 r4(기준 v2.35.2, 모델링 — 검도 전, 보고서 docs/reports/mechanism/mech_PNEU-01_model.md): 설계안 design2 4절(fix6.json)대로 관 고정품을 추가. 고친 것: `P_M08_TUBE_CLAMP_L_1`·`_SO_1`·`_L_2`·`_L_3` 관 구멍 덧붙임, 행어 M5 탭 4 · 보 M5 탭 7. 새 PET-CF 15: TCOMB3_1/2 · TCOMB2_1 · CUT_A · CUT_E_1/2 · CUT_P · CUT_S · COL_COMB · NOZ_N3 · U5A1_ARM · ML_10 · RX08_BLK · L_7 · U6_TAIL_ARM. 육각홀 M5x16 ×19 · M5x20 ×1 · HNTT8-5 ×9. 자유 구간 직선 기준 300 초과 0줄(방법 A · B, U5_A1 289/298 · TUCK 273/282 · U5_A2 286/296 · U6 269/277), 고리 4줄은 고리 표 그대로. REST · 31자세 겹침은 나사 물림뿐. 관 경로 · 조인트 그대로. 컴포넌트가 생겨 가운데 자리(E-05)
 - v2.35.2 PNEU-01 수정 2회차(기준 v2.35.1, 모델링 — 검도 전, 보고서 docs/reports/mechanism/mech_PNEU-01_model2.md): root에 남아 J_U4_X를 따라가지 않던 `P_RXDC03_T2_GUIDE_판금`을 `U4_XCAR`로 옮김(component.move_bodies, 형상 · 재질 · BOM 그대로). J_U4_X 0~95 5점에서 판이 볼트와 함께 움직이고 U4 관 4줄 · 이웃 ↔ 판 겹침 0(검도 84.82 mm³ ×2 해소). 고정 간격 > 300 관 9줄(PNEU01-E04)은 기구설계부 자리표가 없어 미완.
 - v2.35.1 PNEU-01 수정 1회차(기준 v2.35.0, 모델링 — 검도 전, 보고서 docs/reports/mechanism/mech_PNEU-01_model1.md): SO_3를 걷고 남은 보 `P_M07_BEAM` 빈 M5 탭 2곳(X 913.94 · 941.94, Z 314) 메움(부피 +221.67 mm³). 세움 빗 `P_M08_RISER_COMB_1` 재질 A5052 → PET-CF(설계안 5번, 269.9 → 136.0 g). 관 · 조인트 · 행정 그대로. 기록 재실행(edit.json → v2.35.0, r3 고친 기록 + fix1 → v2.34.1): 바디 3,845개 이름 · 부피 일치. 고정 간격 > 300 관 10줄은 디테일(E-02)로 예외 요청

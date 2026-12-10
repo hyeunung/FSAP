@@ -1,6 +1,6 @@
 {
- "base": "3D_Modeling/FSAP_v2.35.2.sc",
- "result": "3D_Modeling/FSAP_v2.36.0.sc",
- "round": "PNEU-01 model r4 (2026-12-11)",
- "note": "MCP headless order: stage_a(L_1·SO_1·L_2·L_3 extend, hanger·beam taps) → stage_b(15 new PET-CF parts) → stage_c(20 SHCS + 9 HNTT8-5 insert_step) → stage_d(metadata·rename·material) → rigid_group → CP·CC nuts re-turned 90 deg about the face normal (live: joint.delete 102312·102314, occurrence.move, rigid_group again; folded into insert matrices here) → hide joints·sketches → REST → save new file. fix2 record kept in fix2/edit_fix2.json. Document description metadata not set (save came first; no edit after save)."
+ "base": "3D_Modeling/FSAP_v2.36.0.sc",
+ "result": "3D_Modeling/FSAP_v2.36.1.sc",
+ "round": "PNEU-01 model fix1 (2026-12-11)",
+ "note": "Geometry unchanged. Only document description metadata set, then save_as. r4 record kept in fix1/edit_r4.json, fix1/edit_meta_r4.json."
 }
