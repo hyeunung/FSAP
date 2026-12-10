@@ -1,0 +1,1064 @@
+{
+ "run": "unrecorded_wf_b02b52c0-63f",
+ "status": "중단(기록부 없음)",
+ "engine": "",
+ "machine": "",
+ "cad": "",
+ "ai": "claude",
+ "models": [],
+ "date": "",
+ "journal": "wf_b02b52c0-63f",
+ "totals": {
+  "agents": 77,
+  "agent_sec": 96371,
+  "input": 30361521,
+  "cache_read": 476855519,
+  "output": 3454958,
+  "tools": 3462,
+  "wall_sec": 95893
+ },
+ "phases": {
+  "과제 정리": {
+   "sec": 694,
+   "agents": 5,
+   "output": 75907
+  },
+  "▸ modeling-round": {
+   "sec": 95676,
+   "agents": 71,
+   "output": 3379051
+  },
+  "최종 보고": {
+   "sec": 1,
+   "agents": 1,
+   "output": 0
+  }
+ },
+ "agents": [
+  {
+   "label": "규칙 파일 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 80,
+   "tokens": {
+    "input": 81007,
+    "cache_read": 146621,
+    "output": 11469
+   },
+   "tools": 3,
+   "turns": 3
+  },
+  {
+   "label": "구동 개념 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 51,
+   "tokens": {
+    "input": 88183,
+    "cache_read": 159592,
+    "output": 6866
+   },
+   "tools": 3,
+   "turns": 3
+  },
+  {
+   "label": "과제 정리부 1",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 561,
+   "tokens": {
+    "input": 272845,
+    "cache_read": 7159948,
+    "output": 57572
+   },
+   "tools": 64,
+   "turns": 40
+  },
+  {
+   "label": "규칙 파일 확인",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 79,
+   "tokens": {
+    "input": 80910,
+    "cache_read": 146665,
+    "output": 11329
+   },
+   "tools": 3,
+   "turns": 3
+  },
+  {
+   "label": "준비 점검부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 218,
+   "tokens": {
+    "input": 162091,
+    "cache_read": 2287511,
+    "output": 21981
+   },
+   "tools": 51,
+   "turns": 19
+  },
+  {
+   "label": "STEP 대기 재시도",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 102,
+   "tokens": {
+    "input": 138101,
+    "cache_read": 1379109,
+    "output": 8923
+   },
+   "tools": 31,
+   "turns": 13
+  },
+  {
+   "label": "STEPLITE 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 77,
+   "tokens": {
+    "input": 114707,
+    "cache_read": 509786,
+    "output": 8384
+   },
+   "tools": 18,
+   "turns": 6
+  },
+  {
+   "label": "RX-07 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 3767,
+   "tokens": {
+    "input": 502154,
+    "cache_read": 16176466,
+    "output": 67107
+   },
+   "tools": 116,
+   "turns": 72
+  },
+  {
+   "label": "RX-07 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 54,
+   "tokens": {
+    "input": 98518,
+    "cache_read": 371393,
+    "output": 5855
+   },
+   "tools": 4,
+   "turns": 5
+  },
+  {
+   "label": "M02R 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 5252,
+   "tokens": {
+    "input": 771730,
+    "cache_read": 40309851,
+    "output": 143171
+   },
+   "tools": 183,
+   "turns": 113
+  },
+  {
+   "label": "M02R 검도·체결",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 4857,
+   "tokens": {
+    "input": 1077554,
+    "cache_read": 23209873,
+    "output": 74421
+   },
+   "tools": 129,
+   "turns": 98
+  },
+  {
+   "label": "M02R 해석",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 803,
+   "tokens": {
+    "input": 231352,
+    "cache_read": 4808489,
+    "output": 79954
+   },
+   "tools": 55,
+   "turns": 26
+  },
+  {
+   "label": "M02R 예외 판정",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 258,
+   "tokens": {
+    "input": 158958,
+    "cache_read": 2469538,
+    "output": 25835
+   },
+   "tools": 36,
+   "turns": 21
+  },
+  {
+   "label": "M02R 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 354,
+   "tokens": {
+    "input": 202049,
+    "cache_read": 2919124,
+    "output": 38722
+   },
+   "tools": 23,
+   "turns": 20
+  },
+  {
+   "label": "RX-06R 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1321,
+   "tokens": {
+    "input": 654833,
+    "cache_read": 11975912,
+    "output": 78964
+   },
+   "tools": 108,
+   "turns": 50
+  },
+  {
+   "label": "RX-06R 카탈로그부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 134,
+   "tokens": {
+    "input": 118450,
+    "cache_read": 385642,
+    "output": 9268
+   },
+   "tools": 19,
+   "turns": 5
+  },
+  {
+   "label": "RX-06R 기구설계부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1941,
+   "tokens": {
+    "input": 574108,
+    "cache_read": 13308519,
+    "output": 125574
+   },
+   "tools": 76,
+   "turns": 50
+  },
+  {
+   "label": "RX-06R 완료 판정 확인",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 235,
+   "tokens": {
+    "input": 160155,
+    "cache_read": 912485,
+    "output": 21900
+   },
+   "tools": 17,
+   "turns": 8
+  },
+  {
+   "label": "RX-06R 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 10332,
+   "tokens": {
+    "input": 1211354,
+    "cache_read": 49616024,
+    "output": 150988
+   },
+   "tools": 221,
+   "turns": 138
+  },
+  {
+   "label": "RX-06R 모델링부 수정1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 2086,
+   "tokens": {
+    "input": 730573,
+    "cache_read": 4344689,
+    "output": 33373
+   },
+   "tools": 55,
+   "turns": 30
+  },
+  {
+   "label": "RX-06R 검도·체결 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1742,
+   "tokens": {
+    "input": 759650,
+    "cache_read": 6375416,
+    "output": 52275
+   },
+   "tools": 67,
+   "turns": 35
+  },
+  {
+   "label": "RX-06R 해석 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1029,
+   "tokens": {
+    "input": 237572,
+    "cache_read": 5704901,
+    "output": 103120
+   },
+   "tools": 49,
+   "turns": 32
+  },
+  {
+   "label": "RX-06R 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 295,
+   "tokens": {
+    "input": 215779,
+    "cache_read": 2191077,
+    "output": 32690
+   },
+   "tools": 24,
+   "turns": 15
+  },
+  {
+   "label": "RX-06-C2 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 5891,
+   "tokens": {
+    "input": 649922,
+    "cache_read": 29032111,
+    "output": 117208
+   },
+   "tools": 172,
+   "turns": 103
+  },
+  {
+   "label": "RX-06-C2 검도·체결",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 6518,
+   "tokens": {
+    "input": 2389700,
+    "cache_read": 15726197,
+    "output": 83449
+   },
+   "tools": 106,
+   "turns": 83
+  },
+  {
+   "label": "RX-06-C2 모델링부 수정1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 2657,
+   "tokens": {
+    "input": 1496844,
+    "cache_read": 11490375,
+    "output": 64336
+   },
+   "tools": 101,
+   "turns": 53
+  },
+  {
+   "label": "RX-06-C2 검도·체결 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 340,
+   "tokens": {
+    "input": 146332,
+    "cache_read": 1443332,
+    "output": 15093
+   },
+   "tools": 32,
+   "turns": 13
+  },
+  {
+   "label": "RX-06-C2 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 166,
+   "tokens": {
+    "input": 147966,
+    "cache_read": 1068388,
+    "output": 17617
+   },
+   "tools": 13,
+   "turns": 10
+  },
+  {
+   "label": "RX-12 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1009,
+   "tokens": {
+    "input": 337262,
+    "cache_read": 11004072,
+    "output": 82601
+   },
+   "tools": 85,
+   "turns": 50
+  },
+  {
+   "label": "RX-12 카탈로그부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 16,
+   "tokens": {
+    "input": 85469,
+    "cache_read": 0,
+    "output": 1344
+   },
+   "tools": 2,
+   "turns": 1
+  },
+  {
+   "label": "RX-12 기구설계부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1316,
+   "tokens": {
+    "input": 374622,
+    "cache_read": 10889730,
+    "output": 115202
+   },
+   "tools": 79,
+   "turns": 42
+  },
+  {
+   "label": "RX-12 완료 판정 확인",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 184,
+   "tokens": {
+    "input": 139874,
+    "cache_read": 1054525,
+    "output": 16714
+   },
+   "tools": 14,
+   "turns": 10
+  },
+  {
+   "label": "RX-12 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 6420,
+   "tokens": {
+    "input": 3077684,
+    "cache_read": 27762800,
+    "output": 137115
+   },
+   "tools": 131,
+   "turns": 103
+  },
+  {
+   "label": "RX-12 검도·체결",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1662,
+   "tokens": {
+    "input": 582475,
+    "cache_read": 6052136,
+    "output": 42498
+   },
+   "tools": 58,
+   "turns": 39
+  },
+  {
+   "label": "RX-12 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 198,
+   "tokens": {
+    "input": 163906,
+    "cache_read": 1184425,
+    "output": 20725
+   },
+   "tools": 16,
+   "turns": 10
+  },
+  {
+   "label": "RX-11 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 591,
+   "tokens": {
+    "input": 314148,
+    "cache_read": 6600418,
+    "output": 55764
+   },
+   "tools": 66,
+   "turns": 31
+  },
+  {
+   "label": "RX-11 카탈로그부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 170,
+   "tokens": {
+    "input": 137440,
+    "cache_read": 1171125,
+    "output": 12316
+   },
+   "tools": 23,
+   "turns": 11
+  },
+  {
+   "label": "RX-11 기구설계부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1899,
+   "tokens": {
+    "input": 1185257,
+    "cache_read": 9435899,
+    "output": 163077
+   },
+   "tools": 64,
+   "turns": 36
+  },
+  {
+   "label": "RX-11 완료 판정 확인",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 152,
+   "tokens": {
+    "input": 137813,
+    "cache_read": 456175,
+    "output": 13898
+   },
+   "tools": 11,
+   "turns": 5
+  },
+  {
+   "label": "RX-11 구매부 STEP",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 92,
+   "tokens": {
+    "input": 110687,
+    "cache_read": 928010,
+    "output": 6186
+   },
+   "tools": 23,
+   "turns": 10
+  },
+  {
+   "label": "RX-11 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 5472,
+   "tokens": {
+    "input": 754526,
+    "cache_read": 29831044,
+    "output": 123119
+   },
+   "tools": 144,
+   "turns": 98
+  },
+  {
+   "label": "RX-11 검도·체결",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 825,
+   "tokens": {
+    "input": 291748,
+    "cache_read": 6937610,
+    "output": 56684
+   },
+   "tools": 60,
+   "turns": 33
+  },
+  {
+   "label": "RX-11 해석",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 894,
+   "tokens": {
+    "input": 212394,
+    "cache_read": 4121757,
+    "output": 92017
+   },
+   "tools": 40,
+   "turns": 25
+  },
+  {
+   "label": "RX-11 모델링부 수정1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1410,
+   "tokens": {
+    "input": 272604,
+    "cache_read": 10345528,
+    "output": 53257
+   },
+   "tools": 80,
+   "turns": 50
+  },
+  {
+   "label": "RX-11 검도·체결 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 356,
+   "tokens": {
+    "input": 148838,
+    "cache_read": 1822450,
+    "output": 19203
+   },
+   "tools": 23,
+   "turns": 16
+  },
+  {
+   "label": "RX-11 해석 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 420,
+   "tokens": {
+    "input": 129089,
+    "cache_read": 1958653,
+    "output": 41502
+   },
+   "tools": 24,
+   "turns": 15
+  },
+  {
+   "label": "RX-11 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 391,
+   "tokens": {
+    "input": 199539,
+    "cache_read": 1857745,
+    "output": 33049
+   },
+   "tools": 25,
+   "turns": 13
+  },
+  {
+   "label": "RX-10 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 660,
+   "tokens": {
+    "input": 278257,
+    "cache_read": 4438461,
+    "output": 51757
+   },
+   "tools": 61,
+   "turns": 24
+  },
+  {
+   "label": "RX-10 기구설계부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 2491,
+   "tokens": {
+    "input": 1067974,
+    "cache_read": 19903948,
+    "output": 182638
+   },
+   "tools": 108,
+   "turns": 69
+  },
+  {
+   "label": "RX-10 완료 판정 확인",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 147,
+   "tokens": {
+    "input": 140279,
+    "cache_read": 322501,
+    "output": 14170
+   },
+   "tools": 13,
+   "turns": 4
+  },
+  {
+   "label": "RX-10 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 6804,
+   "tokens": {
+    "input": 2757460,
+    "cache_read": 21647274,
+    "output": 119232
+   },
+   "tools": 116,
+   "turns": 83
+  },
+  {
+   "label": "RX-10 검도·체결",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 4454,
+   "tokens": {
+    "input": 1508403,
+    "cache_read": 7280631,
+    "output": 53704
+   },
+   "tools": 74,
+   "turns": 47
+  },
+  {
+   "label": "RX-10 해석",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1266,
+   "tokens": {
+    "input": 220300,
+    "cache_read": 3519155,
+    "output": 99288
+   },
+   "tools": 42,
+   "turns": 21
+  },
+  {
+   "label": "RX-10 모델링부 수정1",
+   "phase": "▸ modeling-round",
+   "status": "failed",
+   "sec": 218,
+   "tokens": {
+    "input": 94827,
+    "cache_read": 0,
+    "output": 596
+   },
+   "tools": 4,
+   "turns": 2
+  },
+  {
+   "label": "RX-10 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 387,
+   "tokens": {
+    "input": 182334,
+    "cache_read": 1571462,
+    "output": 28697
+   },
+   "tools": 24,
+   "turns": 12
+  },
+  {
+   "label": "RX-01 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1525,
+   "tokens": {
+    "input": 839685,
+    "cache_read": 15771989,
+    "output": 71853
+   },
+   "tools": 119,
+   "turns": 67
+  },
+  {
+   "label": "RX-01 카탈로그부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 167,
+   "tokens": {
+    "input": 140255,
+    "cache_read": 436812,
+    "output": 15763
+   },
+   "tools": 35,
+   "turns": 5
+  },
+  {
+   "label": "RX-01 기구설계부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 2405,
+   "tokens": {
+    "input": 621580,
+    "cache_read": 7975200,
+    "output": 175511
+   },
+   "tools": 62,
+   "turns": 31
+  },
+  {
+   "label": "RX-01 완료 판정 확인",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 201,
+   "tokens": {
+    "input": 142440,
+    "cache_read": 476054,
+    "output": 18716
+   },
+   "tools": 14,
+   "turns": 5
+  },
+  {
+   "label": "RX-01 기구설계부 수정1",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 952,
+   "tokens": {
+    "input": 238955,
+    "cache_read": 4468896,
+    "output": 69318
+   },
+   "tools": 43,
+   "turns": 25
+  },
+  {
+   "label": "RX-01 구매부 STEP",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "RX-01 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "RX-02 측정부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "RX-02 카탈로그부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "RX-04 측정부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "RX-04 카탈로그부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "RX-05 측정부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "RX-05 카탈로그부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "전체 회귀",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "전체 회귀 재시도",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "구동 후보 점검부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "최종 보고",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "워크플로우 회고",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "실행 기록부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "과제 정리부 2",
+   "phase": "과제 정리",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "과제 정리부 2 재시도",
+   "phase": "과제 정리",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "전체 최종 보고",
+   "phase": "최종 보고",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  }
+ ],
+ "fix_agents": [
+  "RX-06R 모델링부 수정1",
+  "RX-06-C2 모델링부 수정1",
+  "RX-11 모델링부 수정1",
+  "RX-10 모델링부 수정1",
+  "RX-01 기구설계부 수정1"
+ ],
+ "failed": [
+  {
+   "label": "RX-10 모델링부 수정1",
+   "error": ""
+  }
+ ],
+ "states": null,
+ "result": null,
+ "retro": null,
+ "final_report": false,
+ "skipped": [],
+ "_counts": {
+  "부서": 77,
+  "시간 h": 26.8,
+  "출력 토큰": 3454958,
+  "실패": 1
+ }
+}

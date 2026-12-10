@@ -1,0 +1,177 @@
+{
+ "run": "unrecorded_wf_89cdc945-a2e",
+ "status": "중단(기록부 없음)",
+ "engine": "",
+ "machine": "",
+ "cad": "",
+ "ai": "claude",
+ "models": [],
+ "date": "",
+ "journal": "wf_89cdc945-a2e",
+ "totals": {
+  "agents": 10,
+  "agent_sec": 25039,
+  "input": 4027785,
+  "cache_read": 93335137,
+  "output": 648682,
+  "tools": 503,
+  "wall_sec": 24187
+ },
+ "phases": {
+  "과제 정리": {
+   "sec": 346,
+   "agents": 3,
+   "output": 42120
+  },
+  "▸ detailing-round": {
+   "sec": 24693,
+   "agents": 7,
+   "output": 606562
+  }
+ },
+ "agents": [
+  {
+   "label": "규칙 파일 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 84,
+   "tokens": {
+    "input": 83967,
+    "cache_read": 69448,
+    "output": 12331
+   },
+   "tools": 2,
+   "turns": 2
+  },
+  {
+   "label": "구동 개념 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 59,
+   "tokens": {
+    "input": 93503,
+    "cache_read": 167539,
+    "output": 8125
+   },
+   "tools": 3,
+   "turns": 3
+  },
+  {
+   "label": "과제 정리부 1",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 203,
+   "tokens": {
+    "input": 177553,
+    "cache_read": 2348236,
+    "output": 21664
+   },
+   "tools": 36,
+   "turns": 17
+  },
+  {
+   "label": "규칙 파일 확인",
+   "phase": "▸ detailing-round",
+   "status": "done",
+   "sec": 88,
+   "tokens": {
+    "input": 84358,
+    "cache_read": 153455,
+    "output": 12641
+   },
+   "tools": 3,
+   "turns": 3
+  },
+  {
+   "label": "스냅샷부",
+   "phase": "▸ detailing-round",
+   "status": "done",
+   "sec": 1052,
+   "tokens": {
+    "input": 500946,
+    "cache_read": 8892359,
+    "output": 58958
+   },
+   "tools": 72,
+   "turns": 45
+  },
+  {
+   "label": "체결부",
+   "phase": "▸ detailing-round",
+   "status": "done",
+   "sec": 3914,
+   "tokens": {
+    "input": 1151784,
+    "cache_read": 31577505,
+    "output": 154525
+   },
+   "tools": 125,
+   "turns": 96
+  },
+  {
+   "label": "판금·가공부",
+   "phase": "▸ detailing-round",
+   "status": "done",
+   "sec": 2305,
+   "tokens": {
+    "input": 1012467,
+    "cache_read": 21580354,
+    "output": 156489
+   },
+   "tools": 89,
+   "turns": 79
+  },
+  {
+   "label": "구매원가부",
+   "phase": "▸ detailing-round",
+   "status": "done",
+   "sec": 852,
+   "tokens": {
+    "input": 328367,
+    "cache_read": 12287481,
+    "output": 91393
+   },
+   "tools": 64,
+   "turns": 47
+  },
+  {
+   "label": "해석부",
+   "phase": "▸ detailing-round",
+   "status": "running",
+   "sec": 15946,
+   "tokens": {
+    "input": 322351,
+    "cache_read": 10314028,
+    "output": 80102
+   },
+   "tools": 69,
+   "turns": 41
+  },
+  {
+   "label": "해석부",
+   "phase": "▸ detailing-round",
+   "status": "running",
+   "sec": 536,
+   "tokens": {
+    "input": 272489,
+    "cache_read": 5944732,
+    "output": 52454
+   },
+   "tools": 40,
+   "turns": 32
+  }
+ ],
+ "fix_agents": [],
+ "failed": [],
+ "states": null,
+ "result": null,
+ "retro": null,
+ "final_report": false,
+ "skipped": [],
+ "_counts": {
+  "부서": 10,
+  "시간 h": 7.0,
+  "출력 토큰": 648682,
+  "실패": 0
+ }
+}

@@ -1,0 +1,959 @@
+{
+ "run": "unrecorded_wf_199b1477-323",
+ "status": "중단(기록부 없음)",
+ "engine": "",
+ "machine": "",
+ "cad": "",
+ "ai": "claude",
+ "models": [],
+ "date": "",
+ "journal": "wf_199b1477-323",
+ "totals": {
+  "agents": 56,
+  "agent_sec": 72693,
+  "input": 18580516,
+  "cache_read": 349352722,
+  "output": 2753089,
+  "tools": 2441,
+  "wall_sec": 65170
+ },
+ "phases": {
+  "준비": {
+   "sec": 280,
+   "agents": 1,
+   "output": 14252
+  },
+  "T08 · 측정": {
+   "sec": 4887,
+   "agents": 1,
+   "output": 61072
+  },
+  "T08 · 구상": {
+   "sec": 1498,
+   "agents": 3,
+   "output": 129256
+  },
+  "T08 · 선정": {
+   "sec": 918,
+   "agents": 1,
+   "output": 70389
+  },
+  "T08 · 구매품": {
+   "sec": 281,
+   "agents": 1,
+   "output": 16669
+  },
+  "T08 · 모델링": {
+   "sec": 2212,
+   "agents": 1,
+   "output": 94925
+  },
+  "T08 · 검증": {
+   "sec": 1822,
+   "agents": 2,
+   "output": 69043
+  },
+  "T08 · 문서": {
+   "sec": 106,
+   "agents": 1,
+   "output": 9088
+  },
+  "T09 · 측정": {
+   "sec": 2822,
+   "agents": 1,
+   "output": 51412
+  },
+  "T09 · 구상": {
+   "sec": 2684,
+   "agents": 3,
+   "output": 240540
+  },
+  "T09 · 선정": {
+   "sec": 1878,
+   "agents": 1,
+   "output": 159748
+  },
+  "T09 · 구매품": {
+   "sec": 80,
+   "agents": 1,
+   "output": 4334
+  },
+  "T09 · 모델링": {
+   "sec": 11207,
+   "agents": 3,
+   "output": 338992
+  },
+  "T09 · 문서": {
+   "sec": 150,
+   "agents": 1,
+   "output": 14864
+  },
+  "T10 · 측정": {
+   "sec": 5292,
+   "agents": 1,
+   "output": 42685
+  },
+  "T10 · 구상": {
+   "sec": 616,
+   "agents": 3,
+   "output": 58138
+  },
+  "T10 · 선정": {
+   "sec": 1803,
+   "agents": 1,
+   "output": 77991
+  },
+  "T10 · 모델링": {
+   "sec": 7677,
+   "agents": 2,
+   "output": 54265
+  },
+  "T10 · 문서": {
+   "sec": 89,
+   "agents": 1,
+   "output": 8157
+  },
+  "T11 · 측정": {
+   "sec": 1841,
+   "agents": 1,
+   "output": 52295
+  },
+  "T11 · 구상": {
+   "sec": 2150,
+   "agents": 3,
+   "output": 191948
+  },
+  "T11 · 선정": {
+   "sec": 1288,
+   "agents": 1,
+   "output": 89150
+  },
+  "T11 · 구매품": {
+   "sec": 69,
+   "agents": 1,
+   "output": 4104
+  },
+  "T11 · 모델링": {
+   "sec": 2205,
+   "agents": 1,
+   "output": 87710
+  },
+  "T11 · 검증": {
+   "sec": 4356,
+   "agents": 2,
+   "output": 67054
+  },
+  "T11 · 문서": {
+   "sec": 130,
+   "agents": 1,
+   "output": 11939
+  },
+  "T12 · 측정": {
+   "sec": 1759,
+   "agents": 1,
+   "output": 42913
+  },
+  "T12 · 구상": {
+   "sec": 1991,
+   "agents": 3,
+   "output": 184971
+  },
+  "T12 · 선정": {
+   "sec": 1356,
+   "agents": 1,
+   "output": 78768
+  },
+  "T12 · 구매품": {
+   "sec": 83,
+   "agents": 1,
+   "output": 4801
+  },
+  "T12 · 모델링": {
+   "sec": 1935,
+   "agents": 1,
+   "output": 59296
+  },
+  "T12 · 검증": {
+   "sec": 2277,
+   "agents": 2,
+   "output": 62644
+  },
+  "T12 · 문서": {
+   "sec": 170,
+   "agents": 1,
+   "output": 17229
+  },
+  "T13 · 측정": {
+   "sec": 1725,
+   "agents": 1,
+   "output": 56747
+  },
+  "T13 · 구상": {
+   "sec": 1457,
+   "agents": 3,
+   "output": 136167
+  },
+  "T13 · 선정": {
+   "sec": 1447,
+   "agents": 1,
+   "output": 80968
+  },
+  "T13 · 구매품": {
+   "sec": 70,
+   "agents": 1,
+   "output": 3758
+  },
+  "T13 · 모델링": {
+   "sec": 82,
+   "agents": 1,
+   "output": 4807
+  }
+ },
+ "agents": [
+  {
+   "label": "준비 점검부",
+   "phase": "준비",
+   "status": "done",
+   "sec": 280,
+   "tokens": {
+    "input": 114044,
+    "cache_read": 1311829,
+    "output": 14252
+   },
+   "tools": 16,
+   "turns": 16
+  },
+  {
+   "label": "T08 측정부",
+   "phase": "T08 · 측정",
+   "status": "done",
+   "sec": 4887,
+   "tokens": {
+    "input": 1303116,
+    "cache_read": 9824556,
+    "output": 61072
+   },
+   "tools": 77,
+   "turns": 73
+  },
+  {
+   "label": "T08 기구설계부 1",
+   "phase": "T08 · 구상",
+   "status": "done",
+   "sec": 543,
+   "tokens": {
+    "input": 175201,
+    "cache_read": 4101881,
+    "output": 45642
+   },
+   "tools": 41,
+   "turns": 33
+  },
+  {
+   "label": "T08 기구설계부 2",
+   "phase": "T08 · 구상",
+   "status": "done",
+   "sec": 497,
+   "tokens": {
+    "input": 112658,
+    "cache_read": 2186190,
+    "output": 42587
+   },
+   "tools": 32,
+   "turns": 21
+  },
+  {
+   "label": "T08 기구설계부 3",
+   "phase": "T08 · 구상",
+   "status": "done",
+   "sec": 458,
+   "tokens": {
+    "input": 93659,
+    "cache_read": 1412715,
+    "output": 41027
+   },
+   "tools": 15,
+   "turns": 15
+  },
+  {
+   "label": "T08 PM·감사 선정",
+   "phase": "T08 · 선정",
+   "status": "done",
+   "sec": 918,
+   "tokens": {
+    "input": 233197,
+    "cache_read": 7198114,
+    "output": 70389
+   },
+   "tools": 60,
+   "turns": 43
+  },
+  {
+   "label": "T08 구매부 STEP",
+   "phase": "T08 · 구매품",
+   "status": "done",
+   "sec": 281,
+   "tokens": {
+    "input": 127069,
+    "cache_read": 4132420,
+    "output": 16669
+   },
+   "tools": 61,
+   "turns": 41
+  },
+  {
+   "label": "T08 모델링부",
+   "phase": "T08 · 모델링",
+   "status": "done",
+   "sec": 2212,
+   "tokens": {
+    "input": 373510,
+    "cache_read": 27363467,
+    "output": 94925
+   },
+   "tools": 159,
+   "turns": 120
+  },
+  {
+   "label": "T08 검도·체결",
+   "phase": "T08 · 검증",
+   "status": "done",
+   "sec": 1492,
+   "tokens": {
+    "input": 396400,
+    "cache_read": 5528925,
+    "output": 40907
+   },
+   "tools": 45,
+   "turns": 42
+  },
+  {
+   "label": "T08 해석",
+   "phase": "T08 · 검증",
+   "status": "done",
+   "sec": 330,
+   "tokens": {
+    "input": 91111,
+    "cache_read": 1988348,
+    "output": 28136
+   },
+   "tools": 24,
+   "turns": 21
+  },
+  {
+   "label": "T08 문서·커밋",
+   "phase": "T08 · 문서",
+   "status": "done",
+   "sec": 106,
+   "tokens": {
+    "input": 91336,
+    "cache_read": 801404,
+    "output": 9088
+   },
+   "tools": 11,
+   "turns": 11
+  },
+  {
+   "label": "T09 측정부",
+   "phase": "T09 · 측정",
+   "status": "done",
+   "sec": 2822,
+   "tokens": {
+    "input": 772517,
+    "cache_read": 7794238,
+    "output": 51412
+   },
+   "tools": 61,
+   "turns": 58
+  },
+  {
+   "label": "T09 기구설계부 1",
+   "phase": "T09 · 구상",
+   "status": "done",
+   "sec": 1031,
+   "tokens": {
+    "input": 263020,
+    "cache_read": 2071588,
+    "output": 94294
+   },
+   "tools": 20,
+   "turns": 17
+  },
+  {
+   "label": "T09 기구설계부 2",
+   "phase": "T09 · 구상",
+   "status": "done",
+   "sec": 447,
+   "tokens": {
+    "input": 126128,
+    "cache_read": 1050187,
+    "output": 39968
+   },
+   "tools": 15,
+   "turns": 12
+  },
+  {
+   "label": "T09 기구설계부 3",
+   "phase": "T09 · 구상",
+   "status": "done",
+   "sec": 1206,
+   "tokens": {
+    "input": 238048,
+    "cache_read": 4331917,
+    "output": 106278
+   },
+   "tools": 32,
+   "turns": 32
+  },
+  {
+   "label": "T09 PM·감사 선정",
+   "phase": "T09 · 선정",
+   "status": "done",
+   "sec": 1878,
+   "tokens": {
+    "input": 370310,
+    "cache_read": 13228862,
+    "output": 159748
+   },
+   "tools": 62,
+   "turns": 54
+  },
+  {
+   "label": "T09 구매부 STEP",
+   "phase": "T09 · 구매품",
+   "status": "done",
+   "sec": 80,
+   "tokens": {
+    "input": 82690,
+    "cache_read": 916415,
+    "output": 4334
+   },
+   "tools": 18,
+   "turns": 13
+  },
+  {
+   "label": "T09 모델링부",
+   "phase": "T09 · 모델링",
+   "status": "done",
+   "sec": 4727,
+   "tokens": {
+    "input": 932514,
+    "cache_read": 62287994,
+    "output": 175615
+   },
+   "tools": 210,
+   "turns": 198
+  },
+  {
+   "label": "T09 모델링부 수정1",
+   "phase": "T09 · 모델링",
+   "status": "done",
+   "sec": 4507,
+   "tokens": {
+    "input": 1979170,
+    "cache_read": 35990985,
+    "output": 136498
+   },
+   "tools": 165,
+   "turns": 147
+  },
+  {
+   "label": "T09 모델링부 수정2",
+   "phase": "T09 · 모델링",
+   "status": "done",
+   "sec": 1973,
+   "tokens": {
+    "input": 382411,
+    "cache_read": 4543923,
+    "output": 26879
+   },
+   "tools": 52,
+   "turns": 41
+  },
+  {
+   "label": "T09 문서·커밋",
+   "phase": "T09 · 문서",
+   "status": "done",
+   "sec": 150,
+   "tokens": {
+    "input": 113077,
+    "cache_read": 1205739,
+    "output": 14864
+   },
+   "tools": 14,
+   "turns": 14
+  },
+  {
+   "label": "T10 측정부",
+   "phase": "T10 · 측정",
+   "status": "done",
+   "sec": 5292,
+   "tokens": {
+    "input": 1231831,
+    "cache_read": 6391875,
+    "output": 42685
+   },
+   "tools": 58,
+   "turns": 58
+  },
+  {
+   "label": "T10 기구설계부 1",
+   "phase": "T10 · 구상",
+   "status": "done",
+   "sec": 160,
+   "tokens": {
+    "input": 93318,
+    "cache_read": 552479,
+    "output": 15352
+   },
+   "tools": 8,
+   "turns": 8
+  },
+  {
+   "label": "T10 기구설계부 2",
+   "phase": "T10 · 구상",
+   "status": "done",
+   "sec": 218,
+   "tokens": {
+    "input": 70097,
+    "cache_read": 812452,
+    "output": 20717
+   },
+   "tools": 10,
+   "turns": 10
+  },
+  {
+   "label": "T10 기구설계부 3",
+   "phase": "T10 · 구상",
+   "status": "done",
+   "sec": 238,
+   "tokens": {
+    "input": 50311,
+    "cache_read": 336038,
+    "output": 22069
+   },
+   "tools": 5,
+   "turns": 5
+  },
+  {
+   "label": "T10 PM·감사 선정",
+   "phase": "T10 · 선정",
+   "status": "done",
+   "sec": 1803,
+   "tokens": {
+    "input": 452782,
+    "cache_read": 7218538,
+    "output": 77991
+   },
+   "tools": 54,
+   "turns": 45
+  },
+  {
+   "label": "T10 모델링부",
+   "phase": "T10 · 모델링",
+   "status": "done",
+   "sec": 1174,
+   "tokens": {
+    "input": 241390,
+    "cache_read": 6360013,
+    "output": 30387
+   },
+   "tools": 63,
+   "turns": 57
+  },
+  {
+   "label": "T10 모델링부 수정1",
+   "phase": "T10 · 모델링",
+   "status": "done",
+   "sec": 6503,
+   "tokens": {
+    "input": 1101413,
+    "cache_read": 2911214,
+    "output": 23878
+   },
+   "tools": 44,
+   "turns": 40
+  },
+  {
+   "label": "T10 문서·커밋",
+   "phase": "T10 · 문서",
+   "status": "done",
+   "sec": 89,
+   "tokens": {
+    "input": 99738,
+    "cache_read": 848024,
+    "output": 8157
+   },
+   "tools": 12,
+   "turns": 12
+  },
+  {
+   "label": "T11 측정부",
+   "phase": "T11 · 측정",
+   "status": "done",
+   "sec": 1841,
+   "tokens": {
+    "input": 215261,
+    "cache_read": 7111921,
+    "output": 52295
+   },
+   "tools": 50,
+   "turns": 50
+  },
+  {
+   "label": "T11 기구설계부 1",
+   "phase": "T11 · 구상",
+   "status": "done",
+   "sec": 740,
+   "tokens": {
+    "input": 166895,
+    "cache_read": 3368368,
+    "output": 64321
+   },
+   "tools": 34,
+   "turns": 30
+  },
+  {
+   "label": "T11 기구설계부 2",
+   "phase": "T11 · 구상",
+   "status": "done",
+   "sec": 433,
+   "tokens": {
+    "input": 135761,
+    "cache_read": 942569,
+    "output": 39526
+   },
+   "tools": 14,
+   "turns": 11
+  },
+  {
+   "label": "T11 기구설계부 3",
+   "phase": "T11 · 구상",
+   "status": "done",
+   "sec": 977,
+   "tokens": {
+    "input": 188296,
+    "cache_read": 2165254,
+    "output": 88101
+   },
+   "tools": 22,
+   "turns": 19
+  },
+  {
+   "label": "T11 PM·감사 선정",
+   "phase": "T11 · 선정",
+   "status": "done",
+   "sec": 1288,
+   "tokens": {
+    "input": 268224,
+    "cache_read": 8358336,
+    "output": 89150
+   },
+   "tools": 56,
+   "turns": 46
+  },
+  {
+   "label": "T11 구매부 STEP",
+   "phase": "T11 · 구매품",
+   "status": "done",
+   "sec": 69,
+   "tokens": {
+    "input": 92947,
+    "cache_read": 888473,
+    "output": 4104
+   },
+   "tools": 12,
+   "turns": 12
+  },
+  {
+   "label": "T11 모델링부",
+   "phase": "T11 · 모델링",
+   "status": "done",
+   "sec": 2205,
+   "tokens": {
+    "input": 358918,
+    "cache_read": 27727909,
+    "output": 87710
+   },
+   "tools": 143,
+   "turns": 119
+  },
+  {
+   "label": "T11 검도·체결",
+   "phase": "T11 · 검증",
+   "status": "done",
+   "sec": 4069,
+   "tokens": {
+    "input": 959856,
+    "cache_read": 7197808,
+    "output": 40168
+   },
+   "tools": 65,
+   "turns": 59
+  },
+  {
+   "label": "T11 해석",
+   "phase": "T11 · 검증",
+   "status": "done",
+   "sec": 287,
+   "tokens": {
+    "input": 94287,
+    "cache_read": 2247015,
+    "output": 26886
+   },
+   "tools": 23,
+   "turns": 23
+  },
+  {
+   "label": "T11 문서·커밋",
+   "phase": "T11 · 문서",
+   "status": "done",
+   "sec": 130,
+   "tokens": {
+    "input": 93283,
+    "cache_read": 878093,
+    "output": 11939
+   },
+   "tools": 12,
+   "turns": 12
+  },
+  {
+   "label": "T12 측정부",
+   "phase": "T12 · 측정",
+   "status": "done",
+   "sec": 1759,
+   "tokens": {
+    "input": 327704,
+    "cache_read": 6393058,
+    "output": 42913
+   },
+   "tools": 57,
+   "turns": 48
+  },
+  {
+   "label": "T12 기구설계부 1",
+   "phase": "T12 · 구상",
+   "status": "done",
+   "sec": 718,
+   "tokens": {
+    "input": 255449,
+    "cache_read": 1838019,
+    "output": 68160
+   },
+   "tools": 19,
+   "turns": 16
+  },
+  {
+   "label": "T12 기구설계부 2",
+   "phase": "T12 · 구상",
+   "status": "done",
+   "sec": 462,
+   "tokens": {
+    "input": 103423,
+    "cache_read": 1077651,
+    "output": 42336
+   },
+   "tools": 13,
+   "turns": 12
+  },
+  {
+   "label": "T12 기구설계부 3",
+   "phase": "T12 · 구상",
+   "status": "done",
+   "sec": 811,
+   "tokens": {
+    "input": 235615,
+    "cache_read": 1275784,
+    "output": 74475
+   },
+   "tools": 19,
+   "turns": 13
+  },
+  {
+   "label": "T12 PM·감사 선정",
+   "phase": "T12 · 선정",
+   "status": "done",
+   "sec": 1356,
+   "tokens": {
+    "input": 497610,
+    "cache_read": 8169056,
+    "output": 78768
+   },
+   "tools": 58,
+   "turns": 45
+  },
+  {
+   "label": "T12 구매부 STEP",
+   "phase": "T12 · 구매품",
+   "status": "done",
+   "sec": 83,
+   "tokens": {
+    "input": 85890,
+    "cache_read": 1053318,
+    "output": 4801
+   },
+   "tools": 21,
+   "turns": 15
+  },
+  {
+   "label": "T12 모델링부",
+   "phase": "T12 · 모델링",
+   "status": "done",
+   "sec": 1935,
+   "tokens": {
+    "input": 526090,
+    "cache_read": 13736466,
+    "output": 59296
+   },
+   "tools": 88,
+   "turns": 68
+  },
+  {
+   "label": "T12 검도·체결",
+   "phase": "T12 · 검증",
+   "status": "done",
+   "sec": 2004,
+   "tokens": {
+    "input": 558709,
+    "cache_read": 3947926,
+    "output": 36511
+   },
+   "tools": 42,
+   "turns": 39
+  },
+  {
+   "label": "T12 해석",
+   "phase": "T12 · 검증",
+   "status": "done",
+   "sec": 273,
+   "tokens": {
+    "input": 79231,
+    "cache_read": 1459312,
+    "output": 26133
+   },
+   "tools": 16,
+   "turns": 16
+  },
+  {
+   "label": "T12 문서·커밋",
+   "phase": "T12 · 문서",
+   "status": "done",
+   "sec": 170,
+   "tokens": {
+    "input": 108394,
+    "cache_read": 1232714,
+    "output": 17229
+   },
+   "tools": 18,
+   "turns": 15
+  },
+  {
+   "label": "T13 측정부",
+   "phase": "T13 · 측정",
+   "status": "done",
+   "sec": 1725,
+   "tokens": {
+    "input": 462883,
+    "cache_read": 9914453,
+    "output": 56747
+   },
+   "tools": 72,
+   "turns": 59
+  },
+  {
+   "label": "T13 기구설계부 1",
+   "phase": "T13 · 구상",
+   "status": "done",
+   "sec": 503,
+   "tokens": {
+    "input": 148849,
+    "cache_read": 1176248,
+    "output": 48320
+   },
+   "tools": 12,
+   "turns": 12
+  },
+  {
+   "label": "T13 기구설계부 2",
+   "phase": "T13 · 구상",
+   "status": "done",
+   "sec": 339,
+   "tokens": {
+    "input": 84190,
+    "cache_read": 1267781,
+    "output": 31848
+   },
+   "tools": 20,
+   "turns": 14
+  },
+  {
+   "label": "T13 기구설계부 3",
+   "phase": "T13 · 구상",
+   "status": "done",
+   "sec": 615,
+   "tokens": {
+    "input": 118295,
+    "cache_read": 2213075,
+    "output": 55999
+   },
+   "tools": 20,
+   "turns": 20
+  },
+  {
+   "label": "T13 PM·감사 선정",
+   "phase": "T13 · 선정",
+   "status": "done",
+   "sec": 1447,
+   "tokens": {
+    "input": 498969,
+    "cache_read": 6531365,
+    "output": 80968
+   },
+   "tools": 50,
+   "turns": 36
+  },
+  {
+   "label": "T13 구매부 STEP",
+   "phase": "T13 · 구매품",
+   "status": "done",
+   "sec": 70,
+   "tokens": {
+    "input": 84225,
+    "cache_read": 853480,
+    "output": 3758
+   },
+   "tools": 16,
+   "turns": 12
+  },
+  {
+   "label": "T13 모델링부",
+   "phase": "T13 · 모델링",
+   "status": "running",
+   "sec": 82,
+   "tokens": {
+    "input": 119196,
+    "cache_read": 1624940,
+    "output": 4807
+   },
+   "tools": 25,
+   "turns": 17
+  }
+ ],
+ "fix_agents": [
+  "T09 모델링부 수정1",
+  "T09 모델링부 수정2",
+  "T10 모델링부 수정1"
+ ],
+ "failed": [],
+ "states": null,
+ "result": null,
+ "retro": null,
+ "final_report": false,
+ "skipped": [],
+ "_counts": {
+  "부서": 56,
+  "시간 h": 20.2,
+  "출력 토큰": 2753089,
+  "실패": 0
+ }
+}
