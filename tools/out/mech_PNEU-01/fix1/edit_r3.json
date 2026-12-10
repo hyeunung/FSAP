@@ -1,0 +1,3701 @@
+[
+{
+"command": "document.metadata.set",
+"params": {
+"key": "description",
+"value": "PNEU-01 mechanism: U6 shoe circuit tubes+clamps, U4 tubes R15, reducer/elbow swap (KM-560-7 modification assumed)"
+}
+},
+{
+"command": "selection.delete",
+"params": {
+"components": [
+"KQ2L08-01AS_M08R_NX",
+"TU0805_M08P_REG3_IN",
+"TU0604_M08P_REG3_OUT",
+"P_M08_TUBE_CLAMP_SO_3"
+],
+"occurrences": [
+96318,
+96320
+]
+}
+},
+{
+"command": "solid.remove",
+"params": {
+"bodies": [
+"TU0805_M08P_REG3_IN",
+"TU0604_M08P_REG3_OUT",
+"P_M08_TUBE_CLAMP_SO_3"
+],
+"name": "PNEU01R3_REMOVE_OLD"
+}
+},
+{
+"command": "solid.remove",
+"params": {
+"bodies": [
+"TU0604_M08P_RX08_A_U4",
+"TU0604_M08P_RX08_B_U4",
+"TU0604_M08P_U4_A2_U4",
+"TU0604_M08P_U4_B_U4",
+"TU0805_M08P_P"
+],
+"name": "PNEU01R3_REMOVE_OLD_TUBES"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XY",
+"name": "SK_TU0604_M08P_U6P_V7A_R3"
+}
+},
+{
+"command": "sketch.options",
+"params": {
+"sketch_3d": true
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+1112.75,
+63.0,
+331.4
+],
+[
+1112.75,
+63.0,
+316.4
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1112.75,
+63.0,
+316.4
+],
+"through": [
+1112.75,
+57.1421,
+302.2579
+],
+"end": [
+1112.75,
+43.0,
+296.4
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1112.75,
+43.0,
+296.4
+],
+"through": [
+1112.75,
+28.8579,
+302.2579
+],
+"end": [
+1112.75,
+23.0,
+316.4
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+1112.75,
+23.0,
+316.4
+],
+[
+1112.75,
+23.0,
+406.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1112.75,
+23.0,
+406.0
+],
+"through": [
+1108.3566,
+23.0,
+416.6066
+],
+"end": [
+1097.75,
+23.0,
+421.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+1097.75,
+23.0,
+421.0
+],
+[
+1030.0,
+23.0,
+421.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1030.0,
+23.0,
+421.0
+],
+"through": [
+1008.7868,
+31.7868,
+421.0
+],
+"end": [
+1000.0,
+53.0,
+421.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+1000.0,
+53.0,
+421.0
+],
+[
+1000.0,
+80.0,
+421.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1000.0,
+80.0,
+421.0
+],
+"through": [
+991.2132,
+101.2132,
+421.0
+],
+"end": [
+970.0,
+110.0,
+421.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+970.0,
+110.0,
+421.0
+],
+[
+923.2725,
+110.0,
+421.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+923.2725,
+110.0,
+421.0
+],
+"through": [
+914.6122,
+108.0278,
+421.0
+],
+"end": [
+907.66,
+102.5,
+421.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+907.66,
+102.5,
+421.0
+],
+"through": [
+900.7106,
+96.9736,
+421.0
+],
+"end": [
+892.0538,
+95.0,
+421.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+892.0538,
+95.0,
+421.0
+],
+"through": [
+877.9157,
+95.0,
+426.8601
+],
+"end": [
+872.06,
+95.0,
+441.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+872.06,
+95.0,
+441.0
+],
+[
+872.06,
+95.0,
+465.7
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.pipe",
+"params": {
+"path_sketch": "SK_TU0604_M08P_U6P_V7A_R3",
+"path": [
+"w1",
+"w2",
+"w3",
+"w4",
+"w5",
+"w6",
+"w7",
+"w8",
+"w9",
+"w10",
+"w11",
+"w12",
+"w13",
+"w14"
+],
+"diameter": 6.0,
+"operation": "new",
+"body_name": "TU0604_M08P_U6P_V7A",
+"name": "PIPE_TU0604_M08P_U6P_V7A_R3"
+}
+},
+{
+"command": "component.create",
+"params": {
+"name": "TU0604_M08P_U6P_V7A",
+"parent": "U8_PNEU",
+"activate": false
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"TU0604_M08P_U6P_V7A"
+],
+"component": "TU0604_M08P_U6P_V7A"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "TU0604_M08P_U6P_V7A",
+"part_number": "TU0604",
+"bom_type": "purchased",
+"description": "SMC TU0604 polyurethane tube OD6, cut length 518.7 (PNEU-01 r3 route, bends R>=15)"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XY",
+"name": "SK_TU0604_M08P_U6P_A_FIX_R3"
+}
+},
+{
+"command": "sketch.options",
+"params": {
+"sketch_3d": true
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+927.94,
+95.0,
+465.7
+],
+[
+927.94,
+95.0,
+391.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+927.94,
+95.0,
+391.0
+],
+"through": [
+922.0843,
+95.0,
+376.8601
+],
+"end": [
+907.9462,
+95.0,
+371.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+907.9462,
+95.0,
+371.0
+],
+"through": [
+899.2894,
+96.9736,
+371.0
+],
+"end": [
+892.34,
+102.5,
+371.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+892.34,
+102.5,
+371.0
+],
+"through": [
+885.3878,
+108.0278,
+371.0
+],
+"end": [
+876.7275,
+110.0,
+371.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+876.7275,
+110.0,
+371.0
+],
+[
+-40.0,
+110.0,
+371.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-40.0,
+110.0,
+371.0
+],
+"through": [
+-54.1421,
+104.1421,
+371.0
+],
+"end": [
+-60.0,
+90.0,
+371.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-60.0,
+90.0,
+371.0
+],
+[
+-60.0,
+-181.5,
+371.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-60.0,
+-181.5,
+371.0
+],
+"through": [
+-65.8579,
+-195.6421,
+371.0
+],
+"end": [
+-80.0,
+-201.5,
+371.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-80.0,
+-201.5,
+371.0
+],
+[
+-100.0,
+-201.5,
+371.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-100.0,
+-201.5,
+371.0
+],
+"through": [
+-128.2843,
+-201.5,
+359.2843
+],
+"end": [
+-140.0,
+-201.5,
+331.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-140.0,
+-201.5,
+331.0
+],
+[
+-140.0,
+-201.5,
+254.85
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-140.0,
+-201.5,
+254.85
+],
+"through": [
+-128.3282,
+-201.5,
+226.6718
+],
+"end": [
+-100.15,
+-201.5,
+215.0
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.pipe",
+"params": {
+"path_sketch": "SK_TU0604_M08P_U6P_A_FIX_R3",
+"path": [
+"w1",
+"w2",
+"w3",
+"w4",
+"w5",
+"w6",
+"w7",
+"w8",
+"w9",
+"w10",
+"w11",
+"w12"
+],
+"diameter": 6.0,
+"operation": "new",
+"body_name": "TU0604_M08P_U6P_A_FIX",
+"name": "PIPE_TU0604_M08P_U6P_A_FIX_R3"
+}
+},
+{
+"command": "component.create",
+"params": {
+"name": "TU0604_M08P_U6P_A_FIX",
+"parent": "U8_PNEU",
+"activate": false
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"TU0604_M08P_U6P_A_FIX"
+],
+"component": "TU0604_M08P_U6P_A_FIX"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "TU0604_M08P_U6P_A_FIX",
+"part_number": "TU0604",
+"bom_type": "purchased",
+"description": "SMC TU0604 polyurethane tube OD6, cut length 1614.6 (PNEU-01 r3 route, bends R>=20)"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XY",
+"name": "SK_TU0604_M08P_U6P_B_FIX_R3"
+}
+},
+{
+"command": "sketch.options",
+"params": {
+"sketch_3d": true
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+1112.75,
+63.0,
+370.6
+],
+[
+1112.75,
+63.0,
+376.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1112.75,
+63.0,
+376.0
+],
+"through": [
+1112.75,
+67.3934,
+386.6066
+],
+"end": [
+1112.75,
+78.0,
+391.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+1112.75,
+78.0,
+391.0
+],
+[
+1112.75,
+80.0,
+391.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1112.75,
+80.0,
+391.0
+],
+"through": [
+1108.3566,
+90.6066,
+391.0
+],
+"end": [
+1097.75,
+95.0,
+391.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+1097.75,
+95.0,
+391.0
+],
+[
+1035.9999,
+95.0,
+391.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1035.9999,
+95.0,
+391.0
+],
+"through": [
+1023.7525,
+95.0,
+386.8114
+],
+"end": [
+1016.635,
+95.0,
+376.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1016.635,
+95.0,
+376.0
+],
+"through": [
+1009.5175,
+95.0,
+365.1886
+],
+"end": [
+997.2701,
+95.0,
+361.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+997.2701,
+95.0,
+361.0
+],
+[
+995.2825,
+95.0,
+361.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+995.2825,
+95.0,
+361.0
+],
+"through": [
+986.6222,
+96.9722,
+361.0
+],
+"end": [
+979.67,
+102.5,
+361.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+979.67,
+102.5,
+361.0
+],
+"through": [
+972.7178,
+108.0278,
+361.0
+],
+"end": [
+964.0575,
+110.0,
+361.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+964.0575,
+110.0,
+361.0
+],
+[
+-50.0,
+110.0,
+361.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-50.0,
+110.0,
+361.0
+],
+"through": [
+-64.1421,
+104.1421,
+361.0
+],
+"end": [
+-70.0,
+90.0,
+361.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-70.0,
+90.0,
+361.0
+],
+[
+-70.0,
+-166.0,
+361.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-70.0,
+-166.0,
+361.0
+],
+"through": [
+-75.8579,
+-180.1421,
+361.0
+],
+"end": [
+-90.0,
+-186.0,
+361.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-90.0,
+-186.0,
+361.0
+],
+[
+-100.0,
+-186.0,
+361.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-100.0,
+-186.0,
+361.0
+],
+"through": [
+-128.2843,
+-186.0,
+349.2843
+],
+"end": [
+-140.0,
+-186.0,
+321.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-140.0,
+-186.0,
+321.0
+],
+[
+-140.0,
+-186.0,
+255.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-140.0,
+-186.0,
+255.0
+],
+"through": [
+-128.2843,
+-186.0,
+226.7157
+],
+"end": [
+-100.0,
+-186.0,
+215.0
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.pipe",
+"params": {
+"path_sketch": "SK_TU0604_M08P_U6P_B_FIX_R3",
+"path": [
+"w1",
+"w2",
+"w3",
+"w4",
+"w5",
+"w6",
+"w7",
+"w8",
+"w9",
+"w10",
+"w11",
+"w12",
+"w13",
+"w14",
+"w15",
+"w16",
+"w17",
+"w18"
+],
+"diameter": 6.0,
+"operation": "new",
+"body_name": "TU0604_M08P_U6P_B_FIX",
+"name": "PIPE_TU0604_M08P_U6P_B_FIX_R3"
+}
+},
+{
+"command": "component.create",
+"params": {
+"name": "TU0604_M08P_U6P_B_FIX",
+"parent": "U8_PNEU",
+"activate": false
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"TU0604_M08P_U6P_B_FIX"
+],
+"component": "TU0604_M08P_U6P_B_FIX"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "TU0604_M08P_U6P_B_FIX",
+"part_number": "TU0604",
+"bom_type": "purchased",
+"description": "SMC TU0604 polyurethane tube OD6, cut length 1741.4 (PNEU-01 r3 route, bends R>=15)"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XY",
+"name": "SK_TU0604_M08P_REG3_SUP_R3"
+}
+},
+{
+"command": "sketch.options",
+"params": {
+"sketch_3d": true
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+870.9,
+108.0,
+317.0
+],
+[
+870.9,
+108.0,
+325.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+870.9,
+108.0,
+325.0
+],
+"through": [
+870.9,
+100.9706,
+341.9706
+],
+"end": [
+870.9,
+84.0,
+349.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+870.9,
+84.0,
+349.0
+],
+"through": [
+870.9,
+67.0294,
+341.9706
+],
+"end": [
+870.9,
+60.0,
+325.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+870.9,
+60.0,
+325.0
+],
+[
+870.9,
+60.0,
+274.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+870.9,
+60.0,
+274.0
+],
+"through": [
+879.6868,
+60.0,
+252.7868
+],
+"end": [
+900.9,
+60.0,
+244.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+900.9,
+60.0,
+244.0
+],
+[
+1050.75,
+60.0,
+244.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1050.75,
+60.0,
+244.0
+],
+"through": [
+1064.8921,
+65.8579,
+244.0
+],
+"end": [
+1070.75,
+80.0,
+244.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1070.75,
+80.0,
+244.0
+],
+"through": [
+1070.75,
+90.6066,
+248.3934
+],
+"end": [
+1070.75,
+95.0,
+259.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+1070.75,
+95.0,
+259.0
+],
+[
+1070.75,
+95.0,
+285.0
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.pipe",
+"params": {
+"path_sketch": "SK_TU0604_M08P_REG3_SUP_R3",
+"path": [
+"w1",
+"w2",
+"w3",
+"w4",
+"w5",
+"w6",
+"w7",
+"w8",
+"w9"
+],
+"diameter": 6.0,
+"operation": "new",
+"body_name": "TU0604_M08P_REG3_SUP",
+"name": "PIPE_TU0604_M08P_REG3_SUP_R3"
+}
+},
+{
+"command": "component.create",
+"params": {
+"name": "TU0604_M08P_REG3_SUP",
+"parent": "U8_PNEU",
+"activate": false
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"TU0604_M08P_REG3_SUP"
+],
+"component": "TU0604_M08P_REG3_SUP"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "TU0604_M08P_REG3_SUP",
+"part_number": "TU0604",
+"bom_type": "purchased",
+"description": "SMC TU0604 polyurethane tube OD6, cut length 412.3 (PNEU-01 r3 route, bends R>=15)"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XY",
+"name": "SK_TU0604_M08P_RX08_A_U4_R3"
+}
+},
+{
+"command": "sketch.options",
+"params": {
+"sketch_3d": true
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-225.0,
+81.0,
+230.5
+],
+[
+-225.0,
+81.0,
+297.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-225.0,
+81.0,
+297.0
+],
+"through": [
+-220.605,
+81.0,
+307.6082
+],
+"end": [
+-209.9954,
+81.0,
+312.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-209.9954,
+81.0,
+312.0
+],
+"through": [
+-204.8824,
+81.8966,
+312.0
+],
+"end": [
+-200.3812,
+84.4823,
+312.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-200.3812,
+84.4823,
+312.0
+],
+[
+-200.3388,
+84.5177,
+312.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-200.3388,
+84.5177,
+312.0
+],
+"through": [
+-195.8398,
+87.1026,
+312.0
+],
+"end": [
+-190.7293,
+88.0,
+312.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-190.7293,
+88.0,
+312.0
+],
+[
+-184.0,
+88.0,
+312.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-184.0,
+88.0,
+312.0
+],
+"through": [
+-173.3934,
+88.0,
+316.3934
+],
+"end": [
+-169.0,
+88.0,
+327.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-169.0,
+88.0,
+327.0
+],
+[
+-169.0,
+88.0,
+340.0
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.pipe",
+"params": {
+"path_sketch": "SK_TU0604_M08P_RX08_A_U4_R3",
+"path": [
+"w1",
+"w2",
+"w3",
+"w4",
+"w5",
+"w6",
+"w7",
+"w8"
+],
+"diameter": 6.0,
+"operation": "new",
+"body_name": "TU0604_M08P_RX08_A_U4",
+"name": "PIPE_TU0604_M08P_RX08_A_U4_R3"
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"TU0604_M08P_RX08_A_U4"
+],
+"component": "TU0604_M08P_RX08_A_U4"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "TU0604_M08P_RX08_A_U4",
+"part_number": "TU0604",
+"bom_type": "purchased",
+"description": "SMC TU0604 polyurethane tube OD6, cut length 154.3 (PNEU-01 r3 route, bends R>=15)"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XY",
+"name": "SK_TU0604_M08P_RX08_B_U4_R3"
+}
+},
+{
+"command": "sketch.options",
+"params": {
+"sketch_3d": true
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-192.0,
+81.0,
+230.5
+],
+[
+-192.0,
+81.0,
+287.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-192.0,
+81.0,
+287.0
+],
+"through": [
+-188.6847,
+78.1171,
+297.6066
+],
+"end": [
+-180.6809,
+71.1573,
+302.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-180.6809,
+71.1573,
+302.0
+],
+[
+-180.3191,
+70.8427,
+302.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-180.3191,
+70.8427,
+302.0
+],
+"through": [
+-172.3153,
+63.8829,
+306.3934
+],
+"end": [
+-169.0,
+61.0,
+317.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-169.0,
+61.0,
+317.0
+],
+[
+-169.0,
+61.0,
+340.0
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.pipe",
+"params": {
+"path_sketch": "SK_TU0604_M08P_RX08_B_U4_R3",
+"path": [
+"w1",
+"w2",
+"w3",
+"w4",
+"w5"
+],
+"diameter": 6.0,
+"operation": "new",
+"body_name": "TU0604_M08P_RX08_B_U4",
+"name": "PIPE_TU0604_M08P_RX08_B_U4_R3"
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"TU0604_M08P_RX08_B_U4"
+],
+"component": "TU0604_M08P_RX08_B_U4"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "TU0604_M08P_RX08_B_U4",
+"part_number": "TU0604",
+"bom_type": "purchased",
+"description": "SMC TU0604 polyurethane tube OD6, cut length 127.1 (PNEU-01 r3 route, bends R>=15)"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XY",
+"name": "SK_TU0604_M08P_U4_A2_U4_R3"
+}
+},
+{
+"command": "sketch.options",
+"params": {
+"sketch_3d": true
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-225.5,
+17.02,
+211.5
+],
+[
+-194.51,
+17.02,
+211.5
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-194.51,
+17.02,
+211.5
+],
+"through": [
+-183.9034,
+17.02,
+215.8934
+],
+"end": [
+-179.51,
+17.02,
+226.5
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-179.51,
+17.02,
+226.5
+],
+[
+-179.51,
+17.02,
+268.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-179.51,
+17.02,
+268.0
+],
+"through": [
+-179.51,
+21.4134,
+278.6066
+],
+"end": [
+-179.51,
+32.02,
+283.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-179.51,
+32.02,
+283.0
+],
+[
+-179.51,
+58.3923,
+283.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-179.51,
+58.3923,
+283.0
+],
+"through": [
+-177.5886,
+65.7374,
+283.0
+],
+"end": [
+-172.3166,
+71.2008,
+283.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-172.3166,
+71.2008,
+283.0
+],
+"through": [
+-163.2607,
+76.7158,
+287.3953
+],
+"end": [
+-159.51,
+79.0,
+298.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-159.51,
+79.0,
+298.0
+],
+[
+-159.51,
+79.0,
+340.0
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.pipe",
+"params": {
+"path_sketch": "SK_TU0604_M08P_U4_A2_U4_R3",
+"path": [
+"w1",
+"w2",
+"w3",
+"w4",
+"w5",
+"w6",
+"w7",
+"w8"
+],
+"diameter": 6.0,
+"operation": "new",
+"body_name": "TU0604_M08P_U4_A2_U4",
+"name": "PIPE_TU0604_M08P_U4_A2_U4_R3"
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"TU0604_M08P_U4_A2_U4"
+],
+"component": "TU0604_M08P_U4_A2_U4"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "TU0604_M08P_U4_A2_U4",
+"part_number": "TU0604",
+"bom_type": "purchased",
+"description": "SMC TU0604 polyurethane tube OD6, cut length 226.9 (PNEU-01 r3 route, bends R>=15)"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XY",
+"name": "SK_TU0604_M08P_U4_B_U4_R3"
+}
+},
+{
+"command": "sketch.options",
+"params": {
+"sketch_3d": true
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-254.5,
+-26.48,
+211.5
+],
+[
+-281.0,
+-26.48,
+211.5
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-281.0,
+-26.48,
+211.5
+],
+"through": [
+-291.6066,
+-22.0866,
+211.5
+],
+"end": [
+-296.0,
+-11.48,
+211.5
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-296.0,
+-11.48,
+211.5
+],
+[
+-296.0,
+35.0,
+211.5
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-296.0,
+35.0,
+211.5
+],
+"through": [
+-296.0,
+45.6066,
+215.8934
+],
+"end": [
+-296.0,
+50.0,
+226.5
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-296.0,
+50.0,
+226.5
+],
+[
+-296.0,
+50.0,
+256.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-296.0,
+50.0,
+256.0
+],
+"through": [
+-293.7115,
+53.7517,
+266.6078
+],
+"end": [
+-288.1868,
+62.8085,
+271.0
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-288.1868,
+62.8085,
+271.0
+],
+"through": [
+-282.7236,
+68.0791,
+271.0
+],
+"end": [
+-275.3795,
+70.0,
+271.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-275.3795,
+70.0,
+271.0
+],
+[
+-174.51,
+70.0,
+271.0
+]
+]
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+-174.51,
+70.0,
+271.0
+],
+"through": [
+-163.9034,
+70.0,
+275.3934
+],
+"end": [
+-159.51,
+70.0,
+286.0
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+-159.51,
+70.0,
+286.0
+],
+[
+-159.51,
+70.0,
+340.0
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.pipe",
+"params": {
+"path_sketch": "SK_TU0604_M08P_U4_B_U4_R3",
+"path": [
+"w1",
+"w2",
+"w3",
+"w4",
+"w5",
+"w6",
+"w7",
+"w8",
+"w9",
+"w10"
+],
+"diameter": 6.0,
+"operation": "new",
+"body_name": "TU0604_M08P_U4_B_U4",
+"name": "PIPE_TU0604_M08P_U4_B_U4_R3"
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"TU0604_M08P_U4_B_U4"
+],
+"component": "TU0604_M08P_U4_B_U4"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "TU0604_M08P_U4_B_U4",
+"part_number": "TU0604",
+"bom_type": "purchased",
+"description": "SMC TU0604 polyurethane tube OD6, cut length 366.9 (PNEU-01 r3 route, bends R>=15)"
+}
+},
+{
+"command": "sketch.create",
+"params": {
+"plane": "XY",
+"name": "SK_TU0805_M08P_P_R3"
+}
+},
+{
+"command": "sketch.options",
+"params": {
+"sketch_3d": true
+}
+},
+{
+"command": "sketch.arc3d",
+"params": {
+"start": [
+1019.85,
+107.5,
+351.0
+],
+"through": [
+991.6718,
+107.5,
+339.3282
+],
+"end": [
+980.0,
+107.5,
+311.15
+]
+}
+},
+{
+"command": "sketch.line3d",
+"params": {
+"points": [
+[
+980.0,
+107.5,
+311.15
+],
+[
+980.0,
+107.5,
+298.15
+]
+]
+}
+},
+{
+"command": "sketch.finish",
+"params": {}
+},
+{
+"command": "solid.pipe",
+"params": {
+"path_sketch": "SK_TU0805_M08P_P_R3",
+"path": [
+"w1",
+"w2"
+],
+"diameter": 8.0,
+"operation": "new",
+"body_name": "TU0805_M08P_P",
+"name": "PIPE_TU0805_M08P_P_R3"
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"TU0805_M08P_P"
+],
+"component": "TU0805_M08P_P"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "TU0805_M08P_P",
+"part_number": "TU0805",
+"bom_type": "purchased",
+"description": "SMC TU0805 polyurethane tube OD8, cut length 75.6 (PNEU-01 r3 route, bends R>=39.85)"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"corner": [
+938,
+102,
+351
+],
+"length": 24,
+"width": 18,
+"height": 69,
+"operation": "join",
+"targets": [
+"P_M08_TUBE_CLAMP_F_1"
+],
+"name": "PNEU01R3_F_1_EXT"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+937.5,
+110,
+391
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_1"
+],
+"name": "PNEU01R3_F_1_TH391"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+937.5,
+110,
+381
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_1"
+],
+"name": "PNEU01R3_F_1_TH381"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+937.5,
+110,
+361
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_1"
+],
+"name": "PNEU01R3_F_1_TH361"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+937.5,
+110,
+421
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_1"
+],
+"name": "PNEU01R3_F_1_TH421"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+950,
+101.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 4.75,
+"height": 10.5,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_1"
+],
+"name": "PNEU01R3_F_1_CB"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+950,
+111.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.75,
+"height": 9,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_1"
+],
+"name": "PNEU01R3_F_1_BH"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+950,
+119.9,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.1,
+"height": 8.2,
+"operation": "cut",
+"targets": [
+"P_M07_BEAM"
+],
+"name": "PNEU01R3_BEAM_TAP_F_1"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"corner": [
+638,
+102,
+351
+],
+"length": 24,
+"width": 18,
+"height": 69,
+"operation": "join",
+"targets": [
+"P_M08_TUBE_CLAMP_F_2"
+],
+"name": "PNEU01R3_F_2_EXT"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+637.5,
+110,
+391
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_2"
+],
+"name": "PNEU01R3_F_2_TH391"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+637.5,
+110,
+381
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_2"
+],
+"name": "PNEU01R3_F_2_TH381"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+637.5,
+110,
+361
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_2"
+],
+"name": "PNEU01R3_F_2_TH361"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+637.5,
+110,
+371
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_2"
+],
+"name": "PNEU01R3_F_2_TH371"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+650,
+101.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 4.75,
+"height": 10.5,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_2"
+],
+"name": "PNEU01R3_F_2_CB"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+650,
+111.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.75,
+"height": 9,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_2"
+],
+"name": "PNEU01R3_F_2_BH"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+650,
+119.9,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.1,
+"height": 8.2,
+"operation": "cut",
+"targets": [
+"P_M07_BEAM"
+],
+"name": "PNEU01R3_BEAM_TAP_F_2"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"corner": [
+338,
+102,
+351
+],
+"length": 24,
+"width": 18,
+"height": 69,
+"operation": "join",
+"targets": [
+"P_M08_TUBE_CLAMP_F_3"
+],
+"name": "PNEU01R3_F_3_EXT"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+337.5,
+110,
+391
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_3"
+],
+"name": "PNEU01R3_F_3_TH391"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+337.5,
+110,
+381
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_3"
+],
+"name": "PNEU01R3_F_3_TH381"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+337.5,
+110,
+361
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_3"
+],
+"name": "PNEU01R3_F_3_TH361"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+337.5,
+110,
+371
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_3"
+],
+"name": "PNEU01R3_F_3_TH371"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+350,
+101.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 4.75,
+"height": 10.5,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_3"
+],
+"name": "PNEU01R3_F_3_CB"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+350,
+111.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.75,
+"height": 9,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_3"
+],
+"name": "PNEU01R3_F_3_BH"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+350,
+119.9,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.1,
+"height": 8.2,
+"operation": "cut",
+"targets": [
+"P_M07_BEAM"
+],
+"name": "PNEU01R3_BEAM_TAP_F_3"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"corner": [
+38,
+102,
+351
+],
+"length": 24,
+"width": 18,
+"height": 69,
+"operation": "join",
+"targets": [
+"P_M08_TUBE_CLAMP_F_4"
+],
+"name": "PNEU01R3_F_4_EXT"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+37.5,
+110,
+391
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_4"
+],
+"name": "PNEU01R3_F_4_TH391"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+37.5,
+110,
+381
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_4"
+],
+"name": "PNEU01R3_F_4_TH381"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+37.5,
+110,
+361
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_4"
+],
+"name": "PNEU01R3_F_4_TH361"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+37.5,
+110,
+371
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_4"
+],
+"name": "PNEU01R3_F_4_TH371"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+50,
+101.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 4.75,
+"height": 10.5,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_4"
+],
+"name": "PNEU01R3_F_4_CB"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+50,
+111.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.75,
+"height": 9,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_4"
+],
+"name": "PNEU01R3_F_4_BH"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+50,
+119.9,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.1,
+"height": 8.2,
+"operation": "cut",
+"targets": [
+"P_M07_BEAM"
+],
+"name": "PNEU01R3_BEAM_TAP_F_4"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"corner": [
+788,
+102,
+351
+],
+"length": 24,
+"width": 18,
+"height": 69,
+"operation": "join",
+"targets": [
+"P_M08_TUBE_CLAMP_F_6"
+],
+"name": "PNEU01R3_F_6_EXT"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+787.5,
+110,
+391
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_6"
+],
+"name": "PNEU01R3_F_6_TH391"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+787.5,
+110,
+381
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_6"
+],
+"name": "PNEU01R3_F_6_TH381"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+787.5,
+110,
+361
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_6"
+],
+"name": "PNEU01R3_F_6_TH361"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+787.5,
+110,
+371
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 25,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_6"
+],
+"name": "PNEU01R3_F_6_TH371"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+800,
+101.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 4.75,
+"height": 10.5,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_6"
+],
+"name": "PNEU01R3_F_6_CB"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+800,
+111.5,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.75,
+"height": 9,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_F_6"
+],
+"name": "PNEU01R3_F_6_BH"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+800,
+119.9,
+406
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 2.1,
+"height": 8.2,
+"operation": "cut",
+"targets": [
+"P_M07_BEAM"
+],
+"name": "PNEU01R3_BEAM_TAP_F_6"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"corner": [
+1112,
+-15,
+396
+],
+"length": 10,
+"width": 127,
+"height": 8,
+"operation": "join",
+"targets": [
+"P_M08_RISER_COMB_1"
+],
+"name": "PNEU01R3_COMB1_EXT"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+1112.75,
+23,
+394.5
+],
+"axis": [
+0,
+0,
+1
+],
+"radius": 3.25,
+"height": 11,
+"operation": "cut",
+"targets": [
+"P_M08_RISER_COMB_1"
+],
+"name": "PNEU01R3_COMB1_TH"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+980.5,
+60,
+244
+],
+"axis": [
+1,
+0,
+0
+],
+"radius": 3.25,
+"height": 17,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_SO_1"
+],
+"name": "PNEU01R3_SO1_TH"
+}
+},
+{
+"command": "solid.box",
+"params": {
+"corner": [
+-78,
+-82,
+306
+],
+"length": 26,
+"width": 18,
+"height": 75,
+"operation": "new",
+"body_name": "P_M08_TUBE_CLAMP_AP",
+"name": "PNEU01R3_AP_BOX"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-60,
+-82.5,
+371
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 3.25,
+"height": 19,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_AP"
+],
+"name": "PNEU01R3_AP_TH371"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-70,
+-82.5,
+361
+],
+"axis": [
+0,
+1,
+0
+],
+"radius": 3.25,
+"height": 19,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_AP"
+],
+"name": "PNEU01R3_AP_TH361"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-65,
+-63.5,
+316
+],
+"axis": [
+0,
+-1,
+0
+],
+"radius": 4.75,
+"height": 11,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_AP"
+],
+"name": "PNEU01R3_AP_CB316"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-65,
+-74,
+316
+],
+"axis": [
+0,
+-1,
+0
+],
+"radius": 2.75,
+"height": 8.5,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_AP"
+],
+"name": "PNEU01R3_AP_BH316"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-65,
+-81.9,
+316
+],
+"axis": [
+0,
+-1,
+0
+],
+"radius": 2.1,
+"height": 8.2,
+"operation": "cut",
+"targets": [
+"P_RX20_APRON_SHT"
+],
+"name": "PNEU01R3_APRON_TAP316"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-65,
+-63.5,
+330
+],
+"axis": [
+0,
+-1,
+0
+],
+"radius": 4.75,
+"height": 11,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_AP"
+],
+"name": "PNEU01R3_AP_CB330"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-65,
+-74,
+330
+],
+"axis": [
+0,
+-1,
+0
+],
+"radius": 2.75,
+"height": 8.5,
+"operation": "cut",
+"targets": [
+"P_M08_TUBE_CLAMP_AP"
+],
+"name": "PNEU01R3_AP_BH330"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+-65,
+-81.9,
+330
+],
+"axis": [
+0,
+-1,
+0
+],
+"radius": 2.1,
+"height": 8.2,
+"operation": "cut",
+"targets": [
+"P_RX20_APRON_SHT"
+],
+"name": "PNEU01R3_APRON_TAP330"
+}
+},
+{
+"command": "material.assign",
+"params": {
+"bodies": [
+"P_M08_TUBE_CLAMP_AP"
+],
+"material": "PET-CF"
+}
+},
+{
+"command": "component.create",
+"params": {
+"name": "P_M08_TUBE_CLAMP_AP",
+"parent": "U8_PNEU",
+"activate": false
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"P_M08_TUBE_CLAMP_AP"
+],
+"component": "P_M08_TUBE_CLAMP_AP"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "P_M08_TUBE_CLAMP_AP",
+"part_number": "P_M08_TUBE_CLAMP_AP",
+"bom_type": "normal",
+"description": "Tube clamp block behind head apron, PET-CF 3D print, 2 tube holes (A_FIX/B_FIX), 2x M5x16 counterbored into apron tap"
+}
+},
+{
+"command": "solid.cylinder",
+"params": {
+"base": [
+870.9,
+108,
+298
+],
+"axis": [
+0,
+0,
+1
+],
+"radius": 6.4,
+"height": 19,
+"operation": "new",
+"body_name": "STEP대기_KQ2R06-08A_3",
+"name": "PNEU01R3_KQ2R_3"
+}
+},
+{
+"command": "component.create",
+"params": {
+"name": "STEP대기_KQ2R06-08A_3",
+"parent": "U8_PNEU",
+"activate": false
+}
+},
+{
+"command": "component.move_bodies",
+"params": {
+"bodies": [
+"STEP대기_KQ2R06-08A_3"
+],
+"component": "STEP대기_KQ2R06-08A_3"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "STEP대기_KQ2R06-08A_3",
+"part_number": "KQ2R06-08A",
+"bom_type": "purchased",
+"description": "SMC KQ2R06-08A plug-in reducer OD6 tube - OD8 stem on tee 2 top port (STEP pending, E-10 placeholder D 12.8 x 19, same as _2)"
+}
+},
+{
+"command": "component.activate",
+"params": {
+"component": "U8_PNEU"
+}
+},
+{
+"command": "file.insert_step",
+"params": {
+"path": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/purchased-step/KQ2L06-01AS/KQ2L06-01AS.stp",
+"name": "KQ2L06-01AS_M08R_IN_3",
+"matrix": [
+[
+0,
+-1,
+0,
+886.26
+],
+[
+0,
+0,
+1,
+95.0
+],
+[
+-1,
+0,
+0,
+481.2
+]
+]
+}
+},
+{
+"command": "component.activate",
+"params": {
+"component": "U8_PNEU"
+}
+},
+{
+"command": "file.insert_step",
+"params": {
+"path": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/purchased-step/_standard/SHCS_M5x16.step",
+"name": "육각홀 M5x16",
+"matrix": [
+[
+0,
+0,
+1,
+950
+],
+[
+1,
+0,
+0,
+112
+],
+[
+0,
+1,
+0,
+406
+]
+]
+}
+},
+{
+"command": "component.activate",
+"params": {
+"component": "U8_PNEU"
+}
+},
+{
+"command": "file.insert_step",
+"params": {
+"path": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/purchased-step/_standard/SHCS_M5x16.step",
+"name": "육각홀 M5x16",
+"matrix": [
+[
+0,
+0,
+1,
+650
+],
+[
+1,
+0,
+0,
+112
+],
+[
+0,
+1,
+0,
+406
+]
+]
+}
+},
+{
+"command": "component.activate",
+"params": {
+"component": "U8_PNEU"
+}
+},
+{
+"command": "file.insert_step",
+"params": {
+"path": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/purchased-step/_standard/SHCS_M5x16.step",
+"name": "육각홀 M5x16",
+"matrix": [
+[
+0,
+0,
+1,
+350
+],
+[
+1,
+0,
+0,
+112
+],
+[
+0,
+1,
+0,
+406
+]
+]
+}
+},
+{
+"command": "component.activate",
+"params": {
+"component": "U8_PNEU"
+}
+},
+{
+"command": "file.insert_step",
+"params": {
+"path": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/purchased-step/_standard/SHCS_M5x16.step",
+"name": "육각홀 M5x16",
+"matrix": [
+[
+0,
+0,
+1,
+50
+],
+[
+1,
+0,
+0,
+112
+],
+[
+0,
+1,
+0,
+406
+]
+]
+}
+},
+{
+"command": "component.activate",
+"params": {
+"component": "U8_PNEU"
+}
+},
+{
+"command": "file.insert_step",
+"params": {
+"path": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/purchased-step/_standard/SHCS_M5x16.step",
+"name": "육각홀 M5x16",
+"matrix": [
+[
+0,
+0,
+1,
+800
+],
+[
+1,
+0,
+0,
+112
+],
+[
+0,
+1,
+0,
+406
+]
+]
+}
+},
+{
+"command": "component.activate",
+"params": {
+"component": "U8_PNEU"
+}
+},
+{
+"command": "file.insert_step",
+"params": {
+"path": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/purchased-step/_standard/SHCS_M5x16.step",
+"name": "육각홀 M5x16",
+"matrix": [
+[
+0,
+1,
+0,
+-65
+],
+[
+-1,
+0,
+0,
+-74.5
+],
+[
+0,
+0,
+1,
+316
+]
+]
+}
+},
+{
+"command": "component.activate",
+"params": {
+"component": "U8_PNEU"
+}
+},
+{
+"command": "file.insert_step",
+"params": {
+"path": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/purchased-step/_standard/SHCS_M5x16.step",
+"name": "육각홀 M5x16",
+"matrix": [
+[
+0,
+1,
+0,
+-65
+],
+[
+-1,
+0,
+0,
+-74.5
+],
+[
+0,
+0,
+1,
+330
+]
+]
+}
+},
+{
+"command": "material.assign",
+"params": {
+"bodies": [
+"SHCS_M5x16 (6)",
+"SHCS_M5x16 (7)",
+"SHCS_M5x16 (8)",
+"SHCS_M5x16 (9)",
+"SHCS_M5x16 (10)",
+"SHCS_M5x16 (11)",
+"SHCS_M5x16 (12)"
+],
+"material": "SCM435"
+}
+},
+{
+"command": "component.metadata.set",
+"params": {
+"component": "KQ2L06-01AS_M08R_IN_3",
+"part_number": "KQ2L06-01AS",
+"bom_type": "purchased",
+"description": "SMC KQ2L06-01AS elbow R1/8-OD6 on IR1000 (U6 shoe, IR:3) IN (PNEU-01 r3, was KQ2L08-01AS_M08R_NX)"
+}
+},
+{
+"command": "body.rename",
+"params": {
+"body": "KQ2L06-01AS",
+"name": "KQ2L06-01AS_M08R_IN_3"
+}
+},
+{
+"command": "motion.play",
+"params": {
+"study": "REST",
+"step": 0,
+"quiet": true
+}
+},
+{
+"command": "browser.visibility",
+"params": {
+"visible": false,
+"folder": "joints"
+}
+},
+{
+"command": "browser.visibility",
+"params": {
+"visible": false,
+"folder": "sketches"
+}
+}
+]

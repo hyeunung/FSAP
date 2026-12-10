@@ -1,0 +1,632 @@
+{
+ "run": "mech_2026-12-09_BMK-RX-20-RX-19-RX-13-U6S-DC-04-MOT-01-PNEU-01-FUNC-01-VGR-01-DC-01-DC-02-REG-31",
+ "status": "완료",
+ "engine": "v5.10.9",
+ "machine": "FSAP MAT-RS-001",
+ "cad": "solidcraft",
+ "ai": "claude",
+ "models": [],
+ "date": "2026-12-09",
+ "journal": "wf_6cd9857a-789",
+ "totals": {
+  "agents": 16,
+  "agent_sec": 1527,
+  "input": 1400139,
+  "cache_read": 12556715,
+  "output": 152091,
+  "tools": 168,
+  "wall_sec": 1527
+ },
+ "phases": {
+  "과제 정리": {
+   "sec": 146,
+   "agents": 3,
+   "output": 24201
+  },
+  "▸ modeling-round": {
+   "sec": 1381,
+   "agents": 13,
+   "output": 127890
+  }
+ },
+ "agents": [
+  {
+   "label": "규칙 파일 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 56,
+   "tokens": {
+    "input": 78457,
+    "cache_read": 61217,
+    "output": 12296
+   },
+   "tools": 2,
+   "turns": 2
+  },
+  {
+   "label": "구동 개념 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 38,
+   "tokens": {
+    "input": 100133,
+    "cache_read": 521336,
+    "output": 5076
+   },
+   "tools": 10,
+   "turns": 7
+  },
+  {
+   "label": "과제 정리부 1",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 52,
+   "tokens": {
+    "input": 106378,
+    "cache_read": 291886,
+    "output": 6829
+   },
+   "tools": 4,
+   "turns": 4
+  },
+  {
+   "label": "준비 점검부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 19,
+   "tokens": {
+    "input": 106032,
+    "cache_read": 376709,
+    "output": 1857
+   },
+   "tools": 5,
+   "turns": 5
+  },
+  {
+   "label": "STEP 대기 재시도",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 41,
+   "tokens": {
+    "input": 96749,
+    "cache_read": 641109,
+    "output": 2985
+   },
+   "tools": 13,
+   "turns": 8
+  },
+  {
+   "label": "STEPLITE 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 169,
+   "tokens": {
+    "input": 122986,
+    "cache_read": 1495493,
+    "output": 15864
+   },
+   "tools": 21,
+   "turns": 15
+  },
+  {
+   "label": "STEPLITE 원인 분류 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 29,
+   "tokens": {
+    "input": 91679,
+    "cache_read": 170347,
+    "output": 3051
+   },
+   "tools": 3,
+   "turns": 3
+  },
+  {
+   "label": "STEPLITE 모델링부 복구1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 299,
+   "tokens": {
+    "input": 115354,
+    "cache_read": 4704007,
+    "output": 28850
+   },
+   "tools": 45,
+   "turns": 37
+  },
+  {
+   "label": "STEPLITE 원인 분류 2",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 27,
+   "tokens": {
+    "input": 90697,
+    "cache_read": 83256,
+    "output": 3139
+   },
+   "tools": 3,
+   "turns": 2
+  },
+  {
+   "label": "STEPLITE 모델링부 복구2",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 33,
+   "tokens": {
+    "input": 59791,
+    "cache_read": 444582,
+    "output": 3523
+   },
+   "tools": 5,
+   "turns": 5
+  },
+  {
+   "label": "BMK 벤치마크 보강부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 569,
+   "tokens": {
+    "input": 220250,
+    "cache_read": 2729643,
+    "output": 52665
+   },
+   "tools": 44,
+   "turns": 18
+  },
+  {
+   "label": "RX-20 카탈로그부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 27,
+   "tokens": {
+    "input": 96477,
+    "cache_read": 82227,
+    "output": 3565
+   },
+   "tools": 3,
+   "turns": 2
+  },
+  {
+   "label": "RX-20 기구설계부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "PNEU-01 기구설계부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "DC-02 기구설계부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 0,
+   "tokens": {
+    "input": 0,
+    "cache_read": 0,
+    "output": 0
+   },
+   "tools": 0,
+   "turns": 1
+  },
+  {
+   "label": "라운드 마무리부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 166,
+   "tokens": {
+    "input": 115156,
+    "cache_read": 954903,
+    "output": 12391
+   },
+   "tools": 10,
+   "turns": 10
+  }
+ ],
+ "fix_agents": [],
+ "failed": [],
+ "states": null,
+ "result": {
+  "mode": "mechanism",
+  "results": [
+   {
+    "id": "STEPLITE",
+    "status": "구현 막힘",
+    "implemented": false,
+    "impl_missing": [],
+    "recovery_stage": 2,
+    "fea_deferred": false,
+    "scope_checked": false,
+    "batched": false,
+    "purchased_shape": false,
+    "concept_conflict": "",
+    "chosen": "지정 수정안",
+    "doc": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/3D_Modeling/FSAP_v2.33.3.sc",
+    "empty_save": true,
+    "open_problems": [
+     {
+      "kind": "동작",
+      "what": "구현 막힘",
+      "where": "저장본 구현 확인",
+      "evidence": "mech_STEPLITE_model.md: 줄인 STEP 1.90 MB, compare --tol 0.1 pass, CAD 부하 감소 0",
+      "fix": "완료 판정을 줄인 STEP heavy 가벼움 + compare pass + BOM 수량 그대로로 고쳐 닫는다(WF-278)"
+     }
+    ],
+    "detail_items": [],
+    "exception_requests": [],
+    "decisions": [],
+    "step_placeholders": [],
+    "external_blocks": [],
+    "regrade": null,
+    "concept_proposal": ""
+   },
+   {
+    "id": "BMK",
+    "size": "M",
+    "status": "벤치마크 보강 끝",
+    "doc": "",
+    "open_problems": [],
+    "detail_items": [],
+    "concept_proposal": "",
+    "report": "C:/Users/hyeun/OneDrive/Documents/workspace/FSAP/docs/reports/mechanism/mech_BMK_benchmark.md"
+   },
+   {
+    "id": "RX-20",
+    "status": "구상 실패",
+    "implemented": false
+   },
+   {
+    "id": "RX-19",
+    "size": "M",
+    "status": "선행 미구현 보류(RX-20)",
+    "implemented": false,
+    "blocked_by": [
+     "RX-20"
+    ],
+    "doc": "",
+    "open_problems": [],
+    "detail_items": []
+   },
+   {
+    "id": "RX-13",
+    "size": "M",
+    "status": "선행 미구현 보류(RX-19)",
+    "implemented": false,
+    "blocked_by": [
+     "RX-19"
+    ],
+    "doc": "",
+    "open_problems": [],
+    "detail_items": []
+   },
+   {
+    "id": "U6S",
+    "size": "M",
+    "status": "선행 미구현 보류(RX-20)",
+    "implemented": false,
+    "blocked_by": [
+     "RX-20"
+    ],
+    "doc": "",
+    "open_problems": [],
+    "detail_items": []
+   },
+   {
+    "id": "DC-04",
+    "size": "M",
+    "status": "선행 미구현 보류(RX-20)",
+    "implemented": false,
+    "blocked_by": [
+     "RX-20"
+    ],
+    "doc": "",
+    "open_problems": [],
+    "detail_items": []
+   },
+   {
+    "id": "MOT-01",
+    "size": "S",
+    "status": "선행 미구현 보류(RX-20)",
+    "implemented": false,
+    "blocked_by": [
+     "RX-20"
+    ],
+    "doc": "",
+    "open_problems": [],
+    "detail_items": []
+   },
+   {
+    "id": "PNEU-01",
+    "status": "구상 실패",
+    "implemented": false
+   },
+   {
+    "id": "FUNC-01",
+    "size": "M",
+    "status": "선행 미구현 보류(RX-20)",
+    "implemented": false,
+    "blocked_by": [
+     "RX-20"
+    ],
+    "doc": "",
+    "open_problems": [],
+    "detail_items": []
+   },
+   {
+    "id": "VGR-01",
+    "size": "M",
+    "status": "선행 미구현 보류(RX-20)",
+    "implemented": false,
+    "blocked_by": [
+     "RX-20"
+    ],
+    "doc": "",
+    "open_problems": [],
+    "detail_items": []
+   },
+   {
+    "id": "DC-01",
+    "size": "S",
+    "status": "선행 미구현 보류(VGR-01)",
+    "implemented": false,
+    "blocked_by": [
+     "VGR-01"
+    ],
+    "doc": "",
+    "open_problems": [],
+    "detail_items": []
+   },
+   {
+    "id": "DC-02",
+    "status": "구상 실패",
+    "implemented": false
+   },
+   {
+    "id": "REG-31",
+    "size": "M",
+    "status": "선행 미구현 보류(RX-20)",
+    "implemented": false,
+    "blocked_by": [
+     "RX-20"
+    ],
+    "doc": "",
+    "open_problems": [],
+    "detail_items": []
+   }
+  ],
+  "regression": null,
+  "timings": [
+   {
+    "label": "준비 점검부",
+    "phase": "준비",
+    "size": "M",
+    "timing": {
+     "elapsed_s": 120,
+     "cad_calls": 0,
+     "file_opens": 0,
+     "channel": "없음",
+     "browser_calls": 0,
+     "over_reason": "",
+     "open_s": 0,
+     "mcp_restarts": []
+    },
+    "expect_min": 0,
+    "over": false
+   },
+   {
+    "label": "STEP 대기 재시도",
+    "phase": "준비",
+    "size": "M",
+    "timing": {
+     "elapsed_s": 240,
+     "cad_calls": 0,
+     "file_opens": 0,
+     "channel": "없음",
+     "browser_calls": 3,
+     "open_s": 0,
+     "mcp_restarts": [],
+     "over_reason": ""
+    },
+    "expect_min": 0,
+    "over": false
+   },
+   {
+    "label": "STEPLITE 모델링부",
+    "phase": "STEPLITE · 모델링",
+    "size": "M",
+    "timing": {
+     "elapsed_s": 260,
+     "cad_calls": 0,
+     "file_opens": 0,
+     "channel": "없음",
+     "browser_calls": 0,
+     "open_s": 0,
+     "mcp_restarts": [],
+     "over_reason": ""
+    },
+    "expect_min": 90,
+    "over": false
+   },
+   {
+    "label": "STEPLITE 모델링부 복구1",
+    "phase": "STEPLITE · 모델링",
+    "size": "M",
+    "timing": {
+     "elapsed_s": 1500,
+     "cad_calls": 14,
+     "file_opens": 0,
+     "channel": "MCP+CLI",
+     "browser_calls": 0,
+     "open_s": 0,
+     "mcp_restarts": [],
+     "over_reason": ""
+    },
+    "expect_min": 90,
+    "over": false
+   },
+   {
+    "label": "STEPLITE 모델링부 복구2",
+    "phase": "STEPLITE · 모델링",
+    "size": "M",
+    "timing": {
+     "elapsed_s": 240,
+     "cad_calls": 0,
+     "file_opens": 0,
+     "channel": "없음",
+     "browser_calls": 0,
+     "open_s": 0,
+     "mcp_restarts": [],
+     "over_reason": ""
+    },
+    "expect_min": 90,
+    "over": false
+   },
+   {
+    "label": "RX-20 카탈로그부",
+    "phase": "RX-20 · 측정",
+    "size": "L",
+    "timing": {
+     "elapsed_s": 120,
+     "cad_calls": 0,
+     "file_opens": 0,
+     "channel": "없음",
+     "browser_calls": 0,
+     "over_reason": ""
+    },
+    "expect_min": 20,
+    "over": false
+   }
+  ],
+  "violations": [],
+  "unimplemented": [
+   {
+    "id": "STEPLITE",
+    "status": "구현 막힘",
+    "missing": [],
+    "blocked_by": []
+   },
+   {
+    "id": "RX-20",
+    "status": "구상 실패",
+    "missing": [],
+    "blocked_by": []
+   },
+   {
+    "id": "RX-19",
+    "status": "선행 미구현 보류(RX-20)",
+    "missing": [],
+    "blocked_by": [
+     "RX-20"
+    ]
+   },
+   {
+    "id": "RX-13",
+    "status": "선행 미구현 보류(RX-19)",
+    "missing": [],
+    "blocked_by": [
+     "RX-19"
+    ]
+   },
+   {
+    "id": "U6S",
+    "status": "선행 미구현 보류(RX-20)",
+    "missing": [],
+    "blocked_by": [
+     "RX-20"
+    ]
+   },
+   {
+    "id": "DC-04",
+    "status": "선행 미구현 보류(RX-20)",
+    "missing": [],
+    "blocked_by": [
+     "RX-20"
+    ]
+   },
+   {
+    "id": "MOT-01",
+    "status": "선행 미구현 보류(RX-20)",
+    "missing": [],
+    "blocked_by": [
+     "RX-20"
+    ]
+   },
+   {
+    "id": "PNEU-01",
+    "status": "구상 실패",
+    "missing": [],
+    "blocked_by": []
+   },
+   {
+    "id": "FUNC-01",
+    "status": "선행 미구현 보류(RX-20)",
+    "missing": [],
+    "blocked_by": [
+     "RX-20"
+    ]
+   },
+   {
+    "id": "VGR-01",
+    "status": "선행 미구현 보류(RX-20)",
+    "missing": [],
+    "blocked_by": [
+     "RX-20"
+    ]
+   },
+   {
+    "id": "DC-01",
+    "status": "선행 미구현 보류(VGR-01)",
+    "missing": [],
+    "blocked_by": [
+     "VGR-01"
+    ]
+   },
+   {
+    "id": "DC-02",
+    "status": "구상 실패",
+    "missing": [],
+    "blocked_by": []
+   },
+   {
+    "id": "REG-31",
+    "status": "선행 미구현 보류(RX-20)",
+    "missing": [],
+    "blocked_by": [
+     "RX-20"
+    ]
+   }
+  ]
+ },
+ "retro": {
+  "new_ids": [
+   "후보-mech_2026-12-09_BMK-RX-20-RX-19-RX-13-U6S-DC-04-MOT-01-PNEU-01-FUNC-01-VGR-01-DC-01-DC-02-REG-31-1",
+   "후보-mech_2026-12-09_BMK-RX-20-RX-19-RX-13-U6S-DC-04-MOT-01-PNEU-01-FUNC-01-VGR-01-DC-01-DC-02-REG-31-2"
+  ],
+  "repeat_ids": [],
+  "one_line": "구상 실패 3건이 이유 없이 끝나 선행 보류 9건으로 번진 것과 카탈로그 기억값 기입을 후보로 추가. WF-278은 이번 실행 STEPLITE에서 이미 반복 반영돼 다시 올리지 않음. 엔진 파일은 고치지 않음(읽기 전용)."
+ },
+ "final_report": true,
+ "skipped": [],
+ "_counts": {
+  "부서": 16,
+  "시간 h": 0.4,
+  "출력 토큰": 152091,
+  "실패": 0
+ }
+}

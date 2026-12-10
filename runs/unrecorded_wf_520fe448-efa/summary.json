@@ -1,0 +1,543 @@
+{
+ "run": "unrecorded_wf_520fe448-efa",
+ "status": "중단(기록부 없음)",
+ "engine": "",
+ "machine": "",
+ "cad": "",
+ "ai": "claude",
+ "models": [],
+ "date": "",
+ "journal": "wf_520fe448-efa",
+ "totals": {
+  "agents": 38,
+  "agent_sec": 49779,
+  "input": 13261975,
+  "cache_read": 212095536,
+  "output": 1815467,
+  "tools": 1581,
+  "wall_sec": 44804
+ },
+ "phases": {
+  "과제 정리": {
+   "sec": 505,
+   "agents": 2,
+   "output": 30096
+  },
+  "▸ modeling-round": {
+   "sec": 49274,
+   "agents": 36,
+   "output": 1785371
+  }
+ },
+ "agents": [
+  {
+   "label": "규칙 파일 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 38,
+   "tokens": {
+    "input": 61070,
+    "cache_read": 54049,
+    "output": 5065
+   },
+   "tools": 2,
+   "turns": 2
+  },
+  {
+   "label": "과제 정리부 1",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 467,
+   "tokens": {
+    "input": 150917,
+    "cache_read": 2648354,
+    "output": 25031
+   },
+   "tools": 30,
+   "turns": 27
+  },
+  {
+   "label": "규칙 파일 확인",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 37,
+   "tokens": {
+    "input": 61070,
+    "cache_read": 54049,
+    "output": 5088
+   },
+   "tools": 2,
+   "turns": 2
+  },
+  {
+   "label": "준비 점검부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 480,
+   "tokens": {
+    "input": 92969,
+    "cache_read": 677299,
+    "output": 7619
+   },
+   "tools": 10,
+   "turns": 10
+  },
+  {
+   "label": "STEP 대기 재시도",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 123,
+   "tokens": {
+    "input": 82765,
+    "cache_read": 533097,
+    "output": 3888
+   },
+   "tools": 14,
+   "turns": 8
+  },
+  {
+   "label": "STEPSWAP 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 307,
+   "tokens": {
+    "input": 113035,
+    "cache_read": 1040969,
+    "output": 8433
+   },
+   "tools": 16,
+   "turns": 13
+  },
+  {
+   "label": "T18 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1546,
+   "tokens": {
+    "input": 225194,
+    "cache_read": 8889170,
+    "output": 50484
+   },
+   "tools": 64,
+   "turns": 55
+  },
+  {
+   "label": "T18 기구설계부 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 654,
+   "tokens": {
+    "input": 162296,
+    "cache_read": 2724307,
+    "output": 58816
+   },
+   "tools": 36,
+   "turns": 25
+  },
+  {
+   "label": "T18 기구설계부 2",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 811,
+   "tokens": {
+    "input": 211494,
+    "cache_read": 1621707,
+    "output": 74214
+   },
+   "tools": 16,
+   "turns": 15
+  },
+  {
+   "label": "T18 기구설계부 3",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 588,
+   "tokens": {
+    "input": 124982,
+    "cache_read": 1836154,
+    "output": 53590
+   },
+   "tools": 23,
+   "turns": 17
+  },
+  {
+   "label": "T18 PM·감사 선정",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1685,
+   "tokens": {
+    "input": 338312,
+    "cache_read": 15710039,
+    "output": 132506
+   },
+   "tools": 94,
+   "turns": 71
+  },
+  {
+   "label": "T18 구매부 STEP",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1375,
+   "tokens": {
+    "input": 217589,
+    "cache_read": 17811618,
+    "output": 37400
+   },
+   "tools": 159,
+   "turns": 121
+  },
+  {
+   "label": "T18 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 5791,
+   "tokens": {
+    "input": 2182487,
+    "cache_read": 46446876,
+    "output": 220691
+   },
+   "tools": 156,
+   "turns": 137
+  },
+  {
+   "label": "T18 검도·체결",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 7902,
+   "tokens": {
+    "input": 2740266,
+    "cache_read": 11642910,
+    "output": 66559
+   },
+   "tools": 84,
+   "turns": 80
+  },
+  {
+   "label": "T18 해석",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 423,
+   "tokens": {
+    "input": 111557,
+    "cache_read": 1839902,
+    "output": 41617
+   },
+   "tools": 17,
+   "turns": 17
+  },
+  {
+   "label": "T18 예외 판정",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 638,
+   "tokens": {
+    "input": 173862,
+    "cache_read": 3201237,
+    "output": 38739
+   },
+   "tools": 29,
+   "turns": 26
+  },
+  {
+   "label": "T18 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 241,
+   "tokens": {
+    "input": 147681,
+    "cache_read": 2408750,
+    "output": 24069
+   },
+   "tools": 21,
+   "turns": 21
+  },
+  {
+   "label": "T15 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1507,
+   "tokens": {
+    "input": 196113,
+    "cache_read": 5144577,
+    "output": 41256
+   },
+   "tools": 45,
+   "turns": 39
+  },
+  {
+   "label": "T15 기구설계부 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 341,
+   "tokens": {
+    "input": 123236,
+    "cache_read": 848130,
+    "output": 31782
+   },
+   "tools": 10,
+   "turns": 10
+  },
+  {
+   "label": "T15 기구설계부 2",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 540,
+   "tokens": {
+    "input": 109596,
+    "cache_read": 1692282,
+    "output": 50610
+   },
+   "tools": 22,
+   "turns": 16
+  },
+  {
+   "label": "T15 기구설계부 3",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 575,
+   "tokens": {
+    "input": 120081,
+    "cache_read": 1466176,
+    "output": 54288
+   },
+   "tools": 14,
+   "turns": 14
+  },
+  {
+   "label": "T15 PM·감사 선정",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 4092,
+   "tokens": {
+    "input": 885875,
+    "cache_read": 15045015,
+    "output": 128459
+   },
+   "tools": 70,
+   "turns": 67
+  },
+  {
+   "label": "T15 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1954,
+   "tokens": {
+    "input": 268066,
+    "cache_read": 5085584,
+    "output": 28689
+   },
+   "tools": 67,
+   "turns": 48
+  },
+  {
+   "label": "T15 모델링부 수정1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 2119,
+   "tokens": {
+    "input": 269043,
+    "cache_read": 4981545,
+    "output": 22815
+   },
+   "tools": 55,
+   "turns": 49
+  },
+  {
+   "label": "T15 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 66,
+   "tokens": {
+    "input": 84423,
+    "cache_read": 449152,
+    "output": 6008
+   },
+   "tools": 10,
+   "turns": 7
+  },
+  {
+   "label": "T14 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1214,
+   "tokens": {
+    "input": 444874,
+    "cache_read": 8554680,
+    "output": 50266
+   },
+   "tools": 61,
+   "turns": 58
+  },
+  {
+   "label": "T14 기구설계부 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 385,
+   "tokens": {
+    "input": 137451,
+    "cache_read": 1921573,
+    "output": 35419
+   },
+   "tools": 23,
+   "turns": 20
+  },
+  {
+   "label": "T14 기구설계부 2",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 382,
+   "tokens": {
+    "input": 108521,
+    "cache_read": 2199157,
+    "output": 35440
+   },
+   "tools": 26,
+   "turns": 20
+  },
+  {
+   "label": "T14 기구설계부 3",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 452,
+   "tokens": {
+    "input": 110836,
+    "cache_read": 1841591,
+    "output": 40857
+   },
+   "tools": 17,
+   "turns": 17
+  },
+  {
+   "label": "T14 PM·감사 선정",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 1269,
+   "tokens": {
+    "input": 213154,
+    "cache_read": 8035312,
+    "output": 52425
+   },
+   "tools": 68,
+   "turns": 52
+  },
+  {
+   "label": "T14 모델링부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 5453,
+   "tokens": {
+    "input": 1748894,
+    "cache_read": 20171382,
+    "output": 60291
+   },
+   "tools": 166,
+   "turns": 122
+  },
+  {
+   "label": "T14 검도·체결",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 714,
+   "tokens": {
+    "input": 133829,
+    "cache_read": 2660797,
+    "output": 19623
+   },
+   "tools": 29,
+   "turns": 26
+  },
+  {
+   "label": "T14 해석",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 225,
+   "tokens": {
+    "input": 68732,
+    "cache_read": 1590737,
+    "output": 18318
+   },
+   "tools": 22,
+   "turns": 18
+  },
+  {
+   "label": "T14 문서·커밋",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 85,
+   "tokens": {
+    "input": 86792,
+    "cache_read": 546153,
+    "output": 7000
+   },
+   "tools": 11,
+   "turns": 8
+  },
+  {
+   "label": "T17 측정부",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 2845,
+   "tokens": {
+    "input": 427659,
+    "cache_read": 7491755,
+    "output": 60674
+   },
+   "tools": 58,
+   "turns": 52
+  },
+  {
+   "label": "T17 기구설계부 1",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 890,
+   "tokens": {
+    "input": 182826,
+    "cache_read": 1963624,
+    "output": 82606
+   },
+   "tools": 17,
+   "turns": 17
+  },
+  {
+   "label": "T17 기구설계부 2",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 557,
+   "tokens": {
+    "input": 96025,
+    "cache_read": 531749,
+    "output": 52591
+   },
+   "tools": 9,
+   "turns": 6
+  },
+  {
+   "label": "T17 기구설계부 3",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 1008,
+   "tokens": {
+    "input": 248403,
+    "cache_read": 734078,
+    "output": 82241
+   },
+   "tools": 8,
+   "turns": 8
+  }
+ ],
+ "fix_agents": [
+  "T15 모델링부 수정1"
+ ],
+ "failed": [],
+ "states": null,
+ "result": null,
+ "retro": null,
+ "final_report": false,
+ "skipped": [],
+ "_counts": {
+  "부서": 38,
+  "시간 h": 13.8,
+  "출력 토큰": 1815467,
+  "실패": 0
+ }
+}

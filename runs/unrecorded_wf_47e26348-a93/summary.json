@@ -1,0 +1,99 @@
+{
+ "run": "unrecorded_wf_47e26348-a93",
+ "status": "중단(기록부 없음)",
+ "engine": "",
+ "machine": "",
+ "cad": "",
+ "ai": "claude",
+ "models": [],
+ "date": "",
+ "journal": "wf_47e26348-a93",
+ "totals": {
+  "agents": 4,
+  "agent_sec": 212,
+  "input": 263089,
+  "cache_read": 748227,
+  "output": 19804,
+  "tools": 13,
+  "wall_sec": 212
+ },
+ "phases": {
+  "과제 정리": {
+   "sec": 158,
+   "agents": 3,
+   "output": 19533
+  },
+  "▸ modeling-round": {
+   "sec": 54,
+   "agents": 1,
+   "output": 271
+  }
+ },
+ "agents": [
+  {
+   "label": "규칙 파일 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 57,
+   "tokens": {
+    "input": 64156,
+    "cache_read": 54465,
+    "output": 8389
+   },
+   "tools": 2,
+   "turns": 2
+  },
+  {
+   "label": "구동 개념 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 37,
+   "tokens": {
+    "input": 75913,
+    "cache_read": 128658,
+    "output": 4670
+   },
+   "tools": 3,
+   "turns": 3
+  },
+  {
+   "label": "과제 정리부 1",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 64,
+   "tokens": {
+    "input": 100061,
+    "cache_read": 405098,
+    "output": 6474
+   },
+   "tools": 6,
+   "turns": 6
+  },
+  {
+   "label": "규칙 파일 확인",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 54,
+   "tokens": {
+    "input": 22959,
+    "cache_read": 160006,
+    "output": 271
+   },
+   "tools": 2,
+   "turns": 3
+  }
+ ],
+ "fix_agents": [],
+ "failed": [],
+ "states": null,
+ "result": null,
+ "retro": null,
+ "final_report": false,
+ "skipped": [],
+ "_counts": {
+  "부서": 4,
+  "시간 h": 0.1,
+  "출력 토큰": 19804,
+  "실패": 0
+ }
+}

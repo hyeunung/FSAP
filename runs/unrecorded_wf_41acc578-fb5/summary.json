@@ -1,0 +1,125 @@
+{
+ "run": "unrecorded_wf_41acc578-fb5",
+ "status": "중단(기록부 없음)",
+ "engine": "",
+ "machine": "",
+ "cad": "",
+ "ai": "claude",
+ "models": [],
+ "date": "",
+ "journal": "wf_41acc578-fb5",
+ "totals": {
+  "agents": 6,
+  "agent_sec": 657,
+  "input": 673358,
+  "cache_read": 5240542,
+  "output": 73784,
+  "tools": 82,
+  "wall_sec": 841
+ },
+ "phases": {
+  "과제 정리": {
+   "sec": 490,
+   "agents": 3,
+   "output": 56095
+  },
+  "▸ modeling-round": {
+   "sec": 167,
+   "agents": 3,
+   "output": 17689
+  }
+ },
+ "agents": [
+  {
+   "label": "규칙 파일 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 82,
+   "tokens": {
+    "input": 83785,
+    "cache_read": 69506,
+    "output": 11974
+   },
+   "tools": 2,
+   "turns": 2
+  },
+  {
+   "label": "구동 개념 확인",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 60,
+   "tokens": {
+    "input": 93323,
+    "cache_read": 167064,
+    "output": 8322
+   },
+   "tools": 3,
+   "turns": 3
+  },
+  {
+   "label": "과제 정리부 1",
+   "phase": "과제 정리",
+   "status": "done",
+   "sec": 348,
+   "tokens": {
+    "input": 244898,
+    "cache_read": 3279598,
+    "output": 35799
+   },
+   "tools": 44,
+   "turns": 20
+  },
+  {
+   "label": "규칙 파일 확인",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 9,
+   "tokens": {
+    "input": 83809,
+    "cache_read": 69506,
+    "output": 112
+   },
+   "tools": 1,
+   "turns": 2
+  },
+  {
+   "label": "규칙 파일 확인",
+   "phase": "▸ modeling-round",
+   "status": "done",
+   "sec": 83,
+   "tokens": {
+    "input": 29955,
+    "cache_read": 123322,
+    "output": 12002
+   },
+   "tools": 2,
+   "turns": 2
+  },
+  {
+   "label": "준비 점검부",
+   "phase": "▸ modeling-round",
+   "status": "running",
+   "sec": 75,
+   "tokens": {
+    "input": 137588,
+    "cache_read": 1531546,
+    "output": 5575
+   },
+   "tools": 30,
+   "turns": 14
+  }
+ ],
+ "fix_agents": [],
+ "failed": [],
+ "states": null,
+ "result": null,
+ "retro": null,
+ "final_report": false,
+ "skipped": [],
+ "_counts": {
+  "부서": 6,
+  "시간 h": 0.2,
+  "출력 토큰": 73784,
+  "실패": 0
+ }
+}

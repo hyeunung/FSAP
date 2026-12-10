@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-10",
+ "ok": true,
+ "checks": [
+  {"label": "fix1 edit.json on FSAP_v2.35.0 (8 cmds)", "bodies": 3845, "missing": 0, "extra": 0, "volume_mismatch": 0, "bbox_only_diff": 4, "detail": "fix1/replay_compare_fix1.json", "open_run_s": 350},
+  {"label": "r3 (corrected) + fix1 on FSAP_v2.34.1 (238 cmds)", "bodies": 3845, "missing": 0, "extra": 0, "volume_mismatch": 0, "bbox_only_diff": 4, "detail": "fix1/replay_compare_chain.json", "open_run_s": 729}
+ ],
+ "bbox_only_note": "TU0604_M08P_U6P_B, _U4_B, _REG1_SUP, _U4_A2: not edited by r3/fix1; volume equal, bbox differs <=1.25 mm between headless replay measure and the stored signature (sweep bbox looseness). Same 4 in both replays.",
+ "record_fix": "r3 edit_r3.json steps 213-219 (occurrence.copy, ambiguous component name) replaced by 6 file.insert_step + activate steps as done live in MCP (bolts (7)-(12))."
+}

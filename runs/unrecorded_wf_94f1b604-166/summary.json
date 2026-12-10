@@ -1,0 +1,511 @@
+{
+ "run": "unrecorded_wf_94f1b604-166",
+ "status": "중단(기록부 없음)",
+ "engine": "",
+ "machine": "",
+ "cad": "",
+ "ai": "claude",
+ "models": [],
+ "date": "",
+ "journal": "wf_94f1b604-166",
+ "totals": {
+  "agents": 31,
+  "agent_sec": 30795,
+  "input": 7774495,
+  "cache_read": 179678166,
+  "output": 1414544,
+  "tools": 1376,
+  "wall_sec": 27905
+ },
+ "phases": {
+  "스냅샷": {
+   "sec": 266,
+   "agents": 1,
+   "output": 19357
+  },
+  "점검": {
+   "sec": 2081,
+   "agents": 4,
+   "output": 180049
+  },
+  "묶음 선정": {
+   "sec": 1939,
+   "agents": 1,
+   "output": 179053
+  },
+  "DP-1 · 모델링": {
+   "sec": 5574,
+   "agents": 3,
+   "output": 244381
+  },
+  "DP-1 · 검증": {
+   "sec": 645,
+   "agents": 2,
+   "output": 38727
+  },
+  "DP-1 · 문서": {
+   "sec": 52,
+   "agents": 1,
+   "output": 4807
+  },
+  "DP-2 · 모델링": {
+   "sec": 7473,
+   "agents": 2,
+   "output": 185335
+  },
+  "DP-2 · 검증": {
+   "sec": 3453,
+   "agents": 6,
+   "output": 218180
+  },
+  "DP-2 · 문서": {
+   "sec": 90,
+   "agents": 1,
+   "output": 7534
+  },
+  "DP-3 · 모델링": {
+   "sec": 6288,
+   "agents": 3,
+   "output": 178967
+  },
+  "DP-3 · 검증": {
+   "sec": 1891,
+   "agents": 5,
+   "output": 114414
+  },
+  "DP-3 · 문서": {
+   "sec": 77,
+   "agents": 1,
+   "output": 7830
+  },
+  "DP-4 · 모델링": {
+   "sec": 966,
+   "agents": 1,
+   "output": 35910
+  }
+ },
+ "agents": [
+  {
+   "label": "스냅샷부",
+   "phase": "스냅샷",
+   "status": "done",
+   "sec": 266,
+   "tokens": {
+    "input": 78619,
+    "cache_read": 2393814,
+    "output": 19357
+   },
+   "tools": 27,
+   "turns": 27
+  },
+  {
+   "label": "체결부",
+   "phase": "점검",
+   "status": "done",
+   "sec": 607,
+   "tokens": {
+    "input": 177395,
+    "cache_read": 2888087,
+    "output": 50244
+   },
+   "tools": 26,
+   "turns": 26
+  },
+  {
+   "label": "해석부",
+   "phase": "점검",
+   "status": "done",
+   "sec": 556,
+   "tokens": {
+    "input": 170487,
+    "cache_read": 4782731,
+    "output": 51662
+   },
+   "tools": 37,
+   "turns": 34
+  },
+  {
+   "label": "판금·가공부",
+   "phase": "점검",
+   "status": "done",
+   "sec": 547,
+   "tokens": {
+    "input": 119198,
+    "cache_read": 2752998,
+    "output": 45484
+   },
+   "tools": 28,
+   "turns": 25
+  },
+  {
+   "label": "구매원가부",
+   "phase": "점검",
+   "status": "done",
+   "sec": 371,
+   "tokens": {
+    "input": 112243,
+    "cache_read": 3075153,
+    "output": 32659
+   },
+   "tools": 28,
+   "turns": 27
+  },
+  {
+   "label": "PM·감사 묶음 선정",
+   "phase": "묶음 선정",
+   "status": "done",
+   "sec": 1939,
+   "tokens": {
+    "input": 382648,
+    "cache_read": 11900916,
+    "output": 179053
+   },
+   "tools": 60,
+   "turns": 53
+  },
+  {
+   "label": "DP-1 모델링부",
+   "phase": "DP-1 · 모델링",
+   "status": "done",
+   "sec": 2560,
+   "tokens": {
+    "input": 318926,
+    "cache_read": 21048656,
+    "output": 132059
+   },
+   "tools": 129,
+   "turns": 101
+  },
+  {
+   "label": "DP-1 모델링부 수정1",
+   "phase": "DP-1 · 모델링",
+   "status": "done",
+   "sec": 1493,
+   "tokens": {
+    "input": 200850,
+    "cache_read": 16279007,
+    "output": 72366
+   },
+   "tools": 147,
+   "turns": 99
+  },
+  {
+   "label": "DP-1 모델링부 수정2",
+   "phase": "DP-1 · 모델링",
+   "status": "done",
+   "sec": 1521,
+   "tokens": {
+    "input": 457111,
+    "cache_read": 8272863,
+    "output": 39956
+   },
+   "tools": 77,
+   "turns": 65
+  },
+  {
+   "label": "DP-1 검도·체결 2",
+   "phase": "DP-1 · 검증",
+   "status": "done",
+   "sec": 418,
+   "tokens": {
+    "input": 120870,
+    "cache_read": 2466195,
+    "output": 17949
+   },
+   "tools": 27,
+   "turns": 27
+  },
+  {
+   "label": "DP-1 해석 2",
+   "phase": "DP-1 · 검증",
+   "status": "done",
+   "sec": 227,
+   "tokens": {
+    "input": 75346,
+    "cache_read": 1525401,
+    "output": 20778
+   },
+   "tools": 17,
+   "turns": 17
+  },
+  {
+   "label": "DP-1 문서·커밋",
+   "phase": "DP-1 · 문서",
+   "status": "done",
+   "sec": 52,
+   "tokens": {
+    "input": 80919,
+    "cache_read": 359438,
+    "output": 4807
+   },
+   "tools": 6,
+   "turns": 6
+  },
+  {
+   "label": "DP-2 모델링부",
+   "phase": "DP-2 · 모델링",
+   "status": "done",
+   "sec": 4624,
+   "tokens": {
+    "input": 1781369,
+    "cache_read": 29312266,
+    "output": 129386
+   },
+   "tools": 131,
+   "turns": 110
+  },
+  {
+   "label": "DP-2 검도·체결",
+   "phase": "DP-2 · 검증",
+   "status": "done",
+   "sec": 1110,
+   "tokens": {
+    "input": 196053,
+    "cache_read": 5698512,
+    "output": 53730
+   },
+   "tools": 49,
+   "turns": 44
+  },
+  {
+   "label": "DP-2 해석",
+   "phase": "DP-2 · 검증",
+   "status": "done",
+   "sec": 655,
+   "tokens": {
+    "input": 192024,
+    "cache_read": 2688945,
+    "output": 62242
+   },
+   "tools": 27,
+   "turns": 22
+  },
+  {
+   "label": "DP-2 예외 판정",
+   "phase": "DP-2 · 검증",
+   "status": "done",
+   "sec": 169,
+   "tokens": {
+    "input": 115971,
+    "cache_read": 1105790,
+    "output": 15064
+   },
+   "tools": 16,
+   "turns": 13
+  },
+  {
+   "label": "DP-2 모델링부 수정1",
+   "phase": "DP-2 · 모델링",
+   "status": "done",
+   "sec": 2849,
+   "tokens": {
+    "input": 790620,
+    "cache_read": 7359849,
+    "output": 55949
+   },
+   "tools": 62,
+   "turns": 53
+  },
+  {
+   "label": "DP-2 검도·체결 1",
+   "phase": "DP-2 · 검증",
+   "status": "done",
+   "sec": 947,
+   "tokens": {
+    "input": 274878,
+    "cache_read": 4575155,
+    "output": 34737
+   },
+   "tools": 46,
+   "turns": 43
+  },
+  {
+   "label": "DP-2 해석 1",
+   "phase": "DP-2 · 검증",
+   "status": "done",
+   "sec": 379,
+   "tokens": {
+    "input": 165771,
+    "cache_read": 2076587,
+    "output": 37506
+   },
+   "tools": 23,
+   "turns": 19
+  },
+  {
+   "label": "DP-2 예외 판정",
+   "phase": "DP-2 · 검증",
+   "status": "done",
+   "sec": 193,
+   "tokens": {
+    "input": 122992,
+    "cache_read": 949731,
+    "output": 14901
+   },
+   "tools": 14,
+   "turns": 11
+  },
+  {
+   "label": "DP-2 문서·커밋",
+   "phase": "DP-2 · 문서",
+   "status": "done",
+   "sec": 90,
+   "tokens": {
+    "input": 90509,
+    "cache_read": 389790,
+    "output": 7534
+   },
+   "tools": 10,
+   "turns": 6
+  },
+  {
+   "label": "DP-3 모델링부",
+   "phase": "DP-3 · 모델링",
+   "status": "done",
+   "sec": 4443,
+   "tokens": {
+    "input": 603490,
+    "cache_read": 19624927,
+    "output": 116380
+   },
+   "tools": 105,
+   "turns": 96
+  },
+  {
+   "label": "DP-3 검도·체결",
+   "phase": "DP-3 · 검증",
+   "status": "done",
+   "sec": 783,
+   "tokens": {
+    "input": 201441,
+    "cache_read": 6634664,
+    "output": 46365
+   },
+   "tools": 53,
+   "turns": 50
+  },
+  {
+   "label": "DP-3 해석",
+   "phase": "DP-3 · 검증",
+   "status": "done",
+   "sec": 303,
+   "tokens": {
+    "input": 93570,
+    "cache_read": 1877503,
+    "output": 29580
+   },
+   "tools": 24,
+   "turns": 20
+  },
+  {
+   "label": "DP-3 예외 판정",
+   "phase": "DP-3 · 검증",
+   "status": "done",
+   "sec": 99,
+   "tokens": {
+    "input": 92625,
+    "cache_read": 629848,
+    "output": 9051
+   },
+   "tools": 9,
+   "turns": 9
+  },
+  {
+   "label": "DP-3 모델링부 수정1",
+   "phase": "DP-3 · 모델링",
+   "status": "done",
+   "sec": 813,
+   "tokens": {
+    "input": 137296,
+    "cache_read": 3487117,
+    "output": 24956
+   },
+   "tools": 37,
+   "turns": 34
+  },
+  {
+   "label": "DP-3 모델링부 수정2",
+   "phase": "DP-3 · 모델링",
+   "status": "done",
+   "sec": 1032,
+   "tokens": {
+    "input": 111406,
+    "cache_read": 4939944,
+    "output": 37631
+   },
+   "tools": 49,
+   "turns": 43
+  },
+  {
+   "label": "DP-3 검도·체결 2",
+   "phase": "DP-3 · 검증",
+   "status": "done",
+   "sec": 524,
+   "tokens": {
+    "input": 127529,
+    "cache_read": 2549359,
+    "output": 14894
+   },
+   "tools": 30,
+   "turns": 27
+  },
+  {
+   "label": "DP-3 해석 2",
+   "phase": "DP-3 · 검증",
+   "status": "done",
+   "sec": 182,
+   "tokens": {
+    "input": 100866,
+    "cache_read": 973373,
+    "output": 14524
+   },
+   "tools": 13,
+   "turns": 13
+  },
+  {
+   "label": "DP-3 문서·커밋",
+   "phase": "DP-3 · 문서",
+   "status": "done",
+   "sec": 77,
+   "tokens": {
+    "input": 88398,
+    "cache_read": 532870,
+    "output": 7830
+   },
+   "tools": 11,
+   "turns": 8
+  },
+  {
+   "label": "DP-4 모델링부",
+   "phase": "DP-4 · 모델링",
+   "status": "running",
+   "sec": 966,
+   "tokens": {
+    "input": 193075,
+    "cache_read": 6526677,
+    "output": 35910
+   },
+   "tools": 58,
+   "turns": 46
+  }
+ ],
+ "fix_agents": [
+  "DP-1 모델링부 수정1",
+  "DP-1 모델링부 수정2",
+  "DP-2 모델링부 수정1",
+  "DP-3 모델링부 수정1",
+  "DP-3 모델링부 수정2"
+ ],
+ "failed": [],
+ "states": null,
+ "result": null,
+ "retro": null,
+ "final_report": false,
+ "skipped": [],
+ "_counts": {
+  "부서": 31,
+  "시간 h": 8.6,
+  "출력 토큰": 1414544,
+  "실패": 0
+ }
+}

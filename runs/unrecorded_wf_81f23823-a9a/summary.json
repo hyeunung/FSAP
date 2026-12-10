@@ -1,0 +1,55 @@
+{
+ "run": "unrecorded_wf_81f23823-a9a",
+ "status": "중단(기록부 없음)",
+ "engine": "",
+ "machine": "",
+ "cad": "",
+ "ai": "claude",
+ "models": [],
+ "date": "",
+ "journal": "wf_81f23823-a9a",
+ "totals": {
+  "agents": 1,
+  "agent_sec": 35,
+  "input": 83942,
+  "cache_read": 363707,
+  "output": 1769,
+  "tools": 5,
+  "wall_sec": 35
+ },
+ "phases": {
+  "준비": {
+   "sec": 35,
+   "agents": 1,
+   "output": 1769
+  }
+ },
+ "agents": [
+  {
+   "label": "준비 점검부",
+   "phase": "준비",
+   "status": "running",
+   "sec": 35,
+   "tokens": {
+    "input": 83942,
+    "cache_read": 363707,
+    "output": 1769
+   },
+   "tools": 5,
+   "turns": 6
+  }
+ ],
+ "fix_agents": [],
+ "failed": [],
+ "states": null,
+ "result": null,
+ "retro": null,
+ "final_report": false,
+ "skipped": [],
+ "_counts": {
+  "부서": 1,
+  "시간 h": 0.0,
+  "출력 토큰": 1769,
+  "실패": 0
+ }
+}
