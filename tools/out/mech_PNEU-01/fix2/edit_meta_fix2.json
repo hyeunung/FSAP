@@ -1,0 +1,6 @@
+{
+ "base": "3D_Modeling/FSAP_v2.35.1.sc",
+ "result": "3D_Modeling/FSAP_v2.35.2.sc",
+ "round": "PNEU-01 fix2 (2026-12-10)",
+ "note": "MCP live order: metadata, file.save_as v2.35.2, edits, save. fix1 record kept in fix1/edit_fix1.json."
+}

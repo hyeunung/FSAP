@@ -1,0 +1,7 @@
+[
+ {"command": "document.metadata.set", "params": {"key": "description", "value": "PNEU-01 mechanism fix2: move T2 guide sheet into U4_XCAR so it follows J_U4_X (KM-560-7 modification assumed)"}},
+ {"command": "component.move_bodies", "params": {"bodies": ["P_RXDC03_T2_GUIDE_판금"], "component": "U4_XCAR"}},
+ {"command": "motion.play", "params": {"study": "REST", "step": 0, "quiet": true}},
+ {"command": "browser.visibility", "params": {"visible": false, "folder": "joints"}},
+ {"command": "browser.visibility", "params": {"visible": false, "folder": "sketches"}}
+]
